@@ -1,5 +1,63 @@
 {
-  "heading": "",
-  "body": "",
-  "stats": []
+  "heading": "Hyperlink InfoSystem Bring Transformation For Global Businesses",
+  "body": "Starting from listening to your business problems to delivering accurate solutions; we make sure to follow industry-specific standards and combine them with our technical knowledge, development expertise, and extensive research.",
+  "backgroundSrc": "/assets/img/work-and-presence-bg.jpg",
+  "stats": [
+    {
+      "id": "presence-apps-developed-icon-svg",
+      "value": "4500+",
+      "label": "Apps Developed",
+      "iconSrc": "/assets/img/apps-developed-icon.svg",
+      "iconAlt": "apps developed"
+    },
+    {
+      "id": "presence-developers-icon-svg",
+      "value": "1200+",
+      "label": "Developers",
+      "iconSrc": "/assets/img/developers-icon.svg",
+      "iconAlt": "developers"
+    },
+    {
+      "id": "presence-website-designed-icon-svg",
+      "value": "2200+",
+      "label": "Websites Designed",
+      "iconSrc": "/assets/img/website-designed-icon.svg",
+      "iconAlt": "website designed"
+    },
+    {
+      "id": "presence-games-developed-icon-svg",
+      "value": "140+",
+      "label": "Games Developed",
+      "iconSrc": "/assets/img/games-developed-icon.svg",
+      "iconAlt": "games developed"
+    },
+    {
+      "id": "presence-ai-iot-solutions-icon-svg",
+      "value": "120+",
+      "label": "AI & IoT Solutions",
+      "iconSrc": "/assets/img/ai-iot-solutions-icon.svg",
+      "iconAlt": "ai and iot solutions"
+    },
+    {
+      "id": "presence-happy-clients-icon-svg",
+      "value": "2700+",
+      "label": "Happy Clients",
+      "iconSrc": "/assets/img/happy-clients-icon.svg",
+      "iconAlt": "happy clients"
+    },
+    {
+      "id": "presence-salesforce-solutions-icon-svg",
+      "value": "120+",
+      "label": "Salesforce Solutions",
+      "iconSrc": "/assets/img/salesforce-solutions-icon.svg",
+      "iconAlt": "salesforce solutions"
+    },
+    {
+      "id": "presence-data-science-icn-svg",
+      "value": "40+",
+      "label": "Data Science",
+      "iconSrc": "/assets/img/data-science-icn.svg",
+      "iconAlt": "data science"
+    }
+  ]
 }

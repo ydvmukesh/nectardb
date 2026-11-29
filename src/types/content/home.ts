@@ -403,35 +403,58 @@ export interface HomeMediaCoverage {
   logos: ContentImage[];
 }
 
+export interface HomePresenceStatItem {
+  id: string;
+  value: string;
+  label: string;
+  iconSrc: string;
+  iconAlt: string;
+}
+
 export interface HomePresenceStats {
   heading: string;
   body: string;
-  stats: Array<{ id: string; value: string; label: string; iconSrc: string }>;
+  backgroundSrc: string;
+  stats: HomePresenceStatItem[];
+}
+
+export interface HomeBlogPostItem {
+  id: string;
+  title: string;
+  href: string;
+  image: ContentImage;
+  category: string;
+  publishedAt: string;
+  excerpt: string;
+  readTime: string;
+  views: string;
 }
 
 export interface HomeBlogPosts {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  items: Array<{
-    id: string;
-    title: string;
-    href: string;
-    image: ContentImage;
-    category?: string;
-  }>;
+  ctaArrowSrc: string;
+  items: HomeBlogPostItem[];
+}
+
+export interface HomeResearchPostItem {
+  id: string;
+  title: string;
+  href: string;
+  image: ContentImage;
+  category: string;
+  excerpt: string;
+  author: string;
+  readTime: string;
 }
 
 export interface HomeResearchPosts {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  items: Array<{
-    id: string;
-    title: string;
-    href: string;
-    image: ContentImage;
-  }>;
+  ctaArrowSrc: string;
+  items: HomeResearchPostItem[];
 }
 
 export interface HomePodcasts {

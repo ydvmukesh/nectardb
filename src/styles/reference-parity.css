@@ -1012,3 +1012,20 @@
     padding: 2.1875rem !important;
   }
 }
+
+/* Reference: `.work-and-presence` stat cards */
+.work-and-presence .work-presence-card {
+  padding: 2.5rem 1.875rem;
+  background-color: #fff;
+  box-shadow: 1px 1px 2.8125rem 0 rgb(0 0 0 / 0.03);
+}
+
+/* Reference: `.blog` latest posts carousel */
+.blog .swiper-blogs-list .swiper-slide {
+  height: auto;
+}
+
+.blog .blog-post-card.card {
+  padding: 1.5625rem;
+  background-color: #fff;
+}

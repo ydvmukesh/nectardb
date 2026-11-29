@@ -1,6 +1,92 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "items": []
+  "heading": "Research",
+  "body": "Our team of dedicated developers has provided well-researched articles that help to build future-ready organizations using technology innovation.",
+  "cta": {
+    "id": "research-posts-cta",
+    "label": "Get All Insights",
+    "href": "https://www.hyperlinkinfosystem.com/research.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "items": [
+    {
+      "id": "research-azure-cloud-cost-engineering-complete-enterprise-framework",
+      "title": "How to Save 30–70% Using Reserved Instances, Sav ...",
+      "href": "https://www.hyperlinkinfosystem.com/research/azure-cloud-cost-engineering-complete-enterprise-framework",
+      "image": {
+        "id": "research-img-azure-cloud-cost-engineering-complete-enterprise-framework",
+        "src": "/assets/upload/research/thumb/azure-cloud-cost-engineering-_-complete-enterprise-framework-1.jpg",
+        "alt": "azure cloud cost engineering",
+        "width": 376,
+        "height": 526
+      },
+      "category": "Research",
+      "excerpt": "In the traditional on-premises da...",
+      "author": "-Harnil Oza",
+      "readTime": "18 Minutes Read"
+    },
+    {
+      "id": "research-how-to-reduce-aws-and-azure-costs",
+      "title": "How to Reduce AWS and Azure Costs Using Right-Sizi ...",
+      "href": "https://www.hyperlinkinfosystem.com/research/how-to-reduce-aws-and-azure-costs",
+      "image": {
+        "id": "research-img-how-to-reduce-aws-and-azure-costs",
+        "src": "/assets/upload/research/thumb/how-to-reduce-aws-and-azure-costs-using-right-sizing-auto-scaling-and-resource-scheduling-1-1.jpg",
+        "alt": "how to reduce aws and azure costs",
+        "width": 376,
+        "height": 526
+      },
+      "category": "Research",
+      "excerpt": "Cloud computing has emerged as a game-changer for modern companies. It ha...",
+      "author": "-Harnil Oza",
+      "readTime": "12 Minutes Read"
+    },
+    {
+      "id": "research-all-you-need-to-know-about-devops",
+      "title": "All You Need to Know About DevOps: A Complete Guid ...",
+      "href": "https://www.hyperlinkinfosystem.com/research/all-you-need-to-know-about-devops",
+      "image": {
+        "id": "research-img-all-you-need-to-know-about-devops",
+        "src": "/assets/upload/research/thumb/all-you-need-to-know-about-devops-2.jpg",
+        "alt": "all you need to know about devops",
+        "width": 376,
+        "height": 526
+      },
+      "category": "Research",
+      "excerpt": "In the software world, DevOps is synonymous with speed, qualit...",
+      "author": "-Harnil Oza",
+      "readTime": "22 Minutes Read"
+    },
+    {
+      "id": "research-guide-on-how-ai-is-transforming-businesses",
+      "title": "How AI Is Transforming Businesses: A Complete Guid ...",
+      "href": "https://www.hyperlinkinfosystem.com/research/guide-on-how-ai-is-transforming-businesses",
+      "image": {
+        "id": "research-img-guide-on-how-ai-is-transforming-businesses",
+        "src": "/assets/upload/research/thumb/how-ai-is-transforming-businesses_-a-complete-guide-1-4.jpg",
+        "alt": "a complete guide on how ai is transforming businesses",
+        "width": 376,
+        "height": 526
+      },
+      "category": "Research",
+      "excerpt": "Artificial Intelligence (AI) has taken the world in its embrace. Alt...",
+      "author": "-Harnil Oza",
+      "readTime": "25 Minutes Read"
+    },
+    {
+      "id": "research-hire-php-developers",
+      "title": "How to Hire PHP Developers in 2026: Everything You ...",
+      "href": "https://www.hyperlinkinfosystem.com/research/hire-php-developers",
+      "image": {
+        "id": "research-img-hire-php-developers",
+        "src": "/assets/upload/research/thumb/hire-php-developers-in-2026-2.jpg",
+        "alt": "how to hire php developers in 2026",
+        "width": 376,
+        "height": 526
+      },
+      "category": "Research",
+      "excerpt": "PHP stands for Hypertext Processor. It denotes a server-side scripting langua...",
+      "author": "-Harnil Oza",
+      "readTime": "29 Minutes Read"
+    }
+  ]
 }

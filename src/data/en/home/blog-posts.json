@@ -1,6 +1,148 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "items": []
+  "heading": "Latest Blogs",
+  "body": "Browse through the technical knowledge about latest trends and technologies our experienced team would like to share with you",
+  "cta": {
+    "id": "blog-posts-cta",
+    "label": "Get All Insights",
+    "href": "https://www.hyperlinkinfosystem.com/blog.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "items": [
+    {
+      "id": "blog-generative-ai-in-software-testing",
+      "title": "Generative AI in Software Testing: Use Cases, Benefits, and Challenges...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/generative-ai-in-software-testing",
+      "image": {
+        "id": "blog-img-generative-ai-in-software-testing",
+        "src": "/assets/upload/blog/how-generative-ai-is-transforming-software-testing.jpg",
+        "alt": "generative ai is transforming software testing",
+        "width": 376,
+        "height": 188
+      },
+      "category": "AI",
+      "publishedAt": "27 Nov 2026",
+      "excerpt": "Software validation is getting harder due to the increasing complexity of...",
+      "readTime": "12 Minutes Read",
+      "views": "3426 Views"
+    },
+    {
+      "id": "blog-how-to-prepare-enterprise-data-for-ai",
+      "title": "How to Prepare Enterprise Data for AI: Processes, Integration and Best Practices...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/how-to-prepare-enterprise-data-for-ai",
+      "image": {
+        "id": "blog-img-how-to-prepare-enterprise-data-for-ai",
+        "src": "/assets/upload/blog/ai-in-data-integration.jpg",
+        "alt": "how to prepare enterprise data for ai",
+        "width": 376,
+        "height": 188
+      },
+      "category": "AI",
+      "publishedAt": "24 Nov 2026",
+      "excerpt": "An AI application can give an immediate response to an inquiry. However, ...",
+      "readTime": "12 Minutes Read",
+      "views": "3175 Views"
+    },
+    {
+      "id": "blog-field-service-management-app-development-cost",
+      "title": "Field Service Management App Development Cost in 2027: Features, Factors and Bud...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/field-service-management-app-development-cost",
+      "image": {
+        "id": "blog-img-field-service-management-app-development-cost",
+        "src": "/assets/upload/blog/field-service-management-app-development-cost_-features-factors-and-budget.jpg",
+        "alt": "field service management app development",
+        "width": 376,
+        "height": 188
+      },
+      "category": "App Development",
+      "publishedAt": "20 Nov 2026",
+      "excerpt": "With the growth of the field service organization, the need for coord...",
+      "readTime": "11 Minutes Read",
+      "views": "3171 Views"
+    },
+    {
+      "id": "blog-insurance-app-development-cost",
+      "title": "Insurance App Development Cost in 2027: Features, Factors and Budget Breakdown...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/insurance-app-development-cost",
+      "image": {
+        "id": "blog-img-insurance-app-development-cost",
+        "src": "/assets/upload/blog/how-much-does-it-cost-to-develop-an-insurance-app.jpg",
+        "alt": "how much does it cost to develop an insurance app",
+        "width": 376,
+        "height": 188
+      },
+      "category": "App Development",
+      "publishedAt": "13 Nov 2026",
+      "excerpt": "An insurance plan is expected to give financial security in tough times. ...",
+      "readTime": "11 Minutes Read",
+      "views": "3585 Views"
+    },
+    {
+      "id": "blog-smart-ring-app-development",
+      "title": "Smart Ring App Development: SDK, Compliance & Cost...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/smart-ring-app-development",
+      "image": {
+        "id": "blog-img-smart-ring-app-development",
+        "src": "/assets/upload/blog/smart-ring-app-development.jpg",
+        "alt": "smart ring app development cost",
+        "width": 376,
+        "height": 188
+      },
+      "category": "App Development",
+      "publishedAt": "04 Nov 2026",
+      "excerpt": "Each night, the smart ring collects data on heart rate, body temperature, and...",
+      "readTime": "13 Minutes Read",
+      "views": "3482 Views"
+    },
+    {
+      "id": "blog-electronic-health-records",
+      "title": "Electronic Health Records in 2026: Key Improvements and Emerging Trends...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/electronic-health-records",
+      "image": {
+        "id": "blog-img-electronic-health-records",
+        "src": "/assets/upload/blog/electronic-health-records.jpg",
+        "alt": "electronic health records",
+        "width": 376,
+        "height": 188
+      },
+      "category": "Software Development",
+      "publishedAt": "27 Oct 2026",
+      "excerpt": "With the increasing expectations of what the system is supposed to achiev...",
+      "readTime": "9 Minutes Read",
+      "views": "3226 Views"
+    },
+    {
+      "id": "blog-contact-tracing-app-development-cost-features-technology",
+      "title": "Contact Tracing App Development: Cost, Features & Technology in 2026...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/contact-tracing-app-development-cost-features-technology",
+      "image": {
+        "id": "blog-img-contact-tracing-app-development-cost-features-technology",
+        "src": "/assets/upload/blog/contact-tracing-app-development.jpg",
+        "alt": "contact tracing app development cost",
+        "width": 376,
+        "height": 188
+      },
+      "category": "App Development",
+      "publishedAt": "23 Oct 2026",
+      "excerpt": "The findings regarding the evaluation of the use of a mobile applicatio...",
+      "readTime": "10 Minutes Read",
+      "views": "1585 Views"
+    },
+    {
+      "id": "blog-fintech-cybersecurity-risks-controls-best-practices",
+      "title": "Fintech Cybersecurity in 2026: Risks, Controls & Best Practices...",
+      "href": "https://www.hyperlinkinfosystem.com/blog/fintech-cybersecurity-risks-controls-best-practices",
+      "image": {
+        "id": "blog-img-fintech-cybersecurity-risks-controls-best-practices",
+        "src": "/assets/upload/blog/fintech-cybersecurity-in-2026.jpg",
+        "alt": "fintech cybersecurity in 2026",
+        "width": 376,
+        "height": 188
+      },
+      "category": "Technology",
+      "publishedAt": "19 Oct 2026",
+      "excerpt": "The vulnerability of one account can highlight a broader problem within a F...",
+      "readTime": "11 Minutes Read",
+      "views": "2775 Views"
+    }
+  ]
 }

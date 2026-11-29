@@ -487,6 +487,108 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid mediaCoverage logo");
     }
   }
+
+  const presenceStats = data.presenceStats;
+  if (
+    !isRecord(presenceStats) ||
+    typeof presenceStats.heading !== "string" ||
+    typeof presenceStats.body !== "string" ||
+    typeof presenceStats.backgroundSrc !== "string" ||
+    !Array.isArray(presenceStats.stats)
+  ) {
+    throw new Error("Invalid presenceStats section");
+  }
+  for (const stat of presenceStats.stats) {
+    if (
+      !isRecord(stat) ||
+      typeof stat.id !== "string" ||
+      typeof stat.value !== "string" ||
+      typeof stat.label !== "string" ||
+      typeof stat.iconSrc !== "string" ||
+      typeof stat.iconAlt !== "string"
+    ) {
+      throw new Error("Invalid presenceStats item");
+    }
+  }
+
+  const blogPosts = data.blogPosts;
+  if (
+    !isRecord(blogPosts) ||
+    typeof blogPosts.heading !== "string" ||
+    typeof blogPosts.body !== "string" ||
+    typeof blogPosts.ctaArrowSrc !== "string" ||
+    !Array.isArray(blogPosts.items)
+  ) {
+    throw new Error("Invalid blogPosts section");
+  }
+  if (blogPosts.cta != null) {
+    if (
+      !isRecord(blogPosts.cta) ||
+      typeof blogPosts.cta.id !== "string" ||
+      typeof blogPosts.cta.label !== "string" ||
+      typeof blogPosts.cta.href !== "string"
+    ) {
+      throw new Error("Invalid blogPosts cta");
+    }
+  }
+  for (const post of blogPosts.items) {
+    if (
+      !isRecord(post) ||
+      typeof post.id !== "string" ||
+      typeof post.title !== "string" ||
+      typeof post.href !== "string" ||
+      typeof post.category !== "string" ||
+      typeof post.publishedAt !== "string" ||
+      typeof post.excerpt !== "string" ||
+      typeof post.readTime !== "string" ||
+      typeof post.views !== "string" ||
+      !isRecord(post.image) ||
+      typeof post.image.id !== "string" ||
+      typeof post.image.src !== "string" ||
+      typeof post.image.alt !== "string"
+    ) {
+      throw new Error("Invalid blogPosts item");
+    }
+  }
+
+  const researchPosts = data.researchPosts;
+  if (
+    !isRecord(researchPosts) ||
+    typeof researchPosts.heading !== "string" ||
+    typeof researchPosts.body !== "string" ||
+    typeof researchPosts.ctaArrowSrc !== "string" ||
+    !Array.isArray(researchPosts.items)
+  ) {
+    throw new Error("Invalid researchPosts section");
+  }
+  if (researchPosts.cta != null) {
+    if (
+      !isRecord(researchPosts.cta) ||
+      typeof researchPosts.cta.id !== "string" ||
+      typeof researchPosts.cta.label !== "string" ||
+      typeof researchPosts.cta.href !== "string"
+    ) {
+      throw new Error("Invalid researchPosts cta");
+    }
+  }
+  for (const post of researchPosts.items) {
+    if (
+      !isRecord(post) ||
+      typeof post.id !== "string" ||
+      typeof post.title !== "string" ||
+      typeof post.href !== "string" ||
+      typeof post.category !== "string" ||
+      typeof post.excerpt !== "string" ||
+      typeof post.author !== "string" ||
+      typeof post.readTime !== "string" ||
+      !isRecord(post.image) ||
+      typeof post.image.id !== "string" ||
+      typeof post.image.src !== "string" ||
+      typeof post.image.alt !== "string"
+    ) {
+      throw new Error("Invalid researchPosts item");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {

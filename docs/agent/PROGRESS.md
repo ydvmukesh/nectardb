@@ -1,6 +1,6 @@
 # Implementation progress
 
-**Status (2026-11-29):** Homepage through Phase 19 media coverage live; presence-stats and downstream sections still stub. English-only content (`src/data/en`).
+**Status (2026-11-29):** Homepage through Phase 22 research live; podcasts/cta still stub. English-only content (`src/data/en`).
 
 | Task | Status | Evidence |
 |---|---|---|
@@ -34,11 +34,14 @@
 | Phase 17: who we work with | Done | `WhoWeWorkWithSection`; `who-we-work-with.json`; `extract-who-we-work-with.mjs`; `who-we-work-with-bg.jpg`; contact card + 2×2 segments |
 | Phase 18: testimonials | Done | `TestimonialsSection`, `TestimonialsSlider`; `testimonials.json` (14 items); `extract-testimonials.mjs --mirror`; assets under `public/assets/img/clients-say/` + `rating.svg` |
 | Phase 19: media coverage | Done | `MediaCoverageSection`; `media-coverage.json` (8 logos); `extract-media-coverage.mjs --mirror`; `bg-surface-muted` + logo grid |
+| Phase 20: work and presence | Done | `PresenceStatsSection`; `presence-stats.json` (8 stat cards); `extract-presence-stats.mjs --mirror`; `work-and-presence-bg.jpg` + icons |
+| Phase 21: latest blogs | Done | `BlogPostsSection`, `BlogPostsSlider`; `blog-posts.json` (8 items); `extract-blog-posts.mjs --mirror`; Swiper breakpoints from reference `custom.js` |
+| Phase 22: research | Done | `ResearchPostsSection`, `ResearchPostsSlider`; `research-posts.json` (5 items); `extract-research-posts.mjs --mirror`; tall thumbs + author/read-time footer |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Next:** Work/presence (`presence-stats.json`) and remaining stubs: blog-posts, research-posts, podcasts, cta.
+**Next:** Our Latest Podcast (`podcasts.json`), then homepage CTA (`cta.json`).
 
 ## Session handoff — 2026-11-28 Phase 3
 

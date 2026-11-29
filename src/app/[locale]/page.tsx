@@ -20,6 +20,9 @@ import { ServicesSection } from "@/components/sections/home/ServicesSection";
 import { WhoWeWorkWithSection } from "@/components/sections/home/WhoWeWorkWithSection";
 import { TestimonialsSection } from "@/components/sections/home/TestimonialsSection";
 import { MediaCoverageSection } from "@/components/sections/home/MediaCoverageSection";
+import { PresenceStatsSection } from "@/components/sections/home/PresenceStatsSection";
+import { BlogPostsSection } from "@/components/sections/home/BlogPostsSection";
+import { ResearchPostsSection } from "@/components/sections/home/ResearchPostsSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -105,6 +108,9 @@ export default async function HomePage({ params }: PageProps) {
         <TestimonialsSection content={home.testimonials} />
       </Suspense>
       <MediaCoverageSection content={home.mediaCoverage} />
+      <PresenceStatsSection content={home.presenceStats} />
+      <BlogPostsSection content={home.blogPosts} />
+      <ResearchPostsSection content={home.researchPosts} />
     </main>
   );
 }

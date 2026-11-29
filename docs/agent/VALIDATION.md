@@ -1,5 +1,31 @@
 # Validation and regression log
 
+## 2026-11-29 — Phase 22 research
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| TypeScript | **Pass** | `npx tsc --noEmit` |
+| Production build | **Pass** | `npm run build` |
+| Content extract | **Pass** | `node scripts/extract-research-posts.mjs --mirror` → 5 slides |
+| Assets | **Pass** | JPGs under `public/assets/upload/research/thumb/` |
+| Playwright / viewports | **Not run** | Manual QA deferred |
+
+**Notes:** Section uses `.research.blog` + top border; reuses blog card padding utilities.
+
+## 2026-11-29 — Phase 21 latest blogs
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| TypeScript | **Pass** | `npx tsc --noEmit` |
+| Production build | **Pass** | `npm run build` |
+| Content extract | **Pass** | `node scripts/extract-blog-posts.mjs --mirror` → 8 slides |
+| Assets | **Pass** | 8 JPGs under `public/assets/upload/blog/` |
+| Playwright / viewports | **Not run** | Manual QA deferred |
+
+**Notes:** Intro column `p-tb-80` + border-end; card padding in `reference-parity.css`. No external pagination (matches reference).
+
 ## 2026-11-29 — Phase 9 all services
 
 | Check | Status | Evidence |
