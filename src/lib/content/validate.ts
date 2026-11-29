@@ -456,6 +456,37 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid testimonials item");
     }
   }
+
+  const mediaCoverage = data.mediaCoverage;
+  if (
+    !isRecord(mediaCoverage) ||
+    typeof mediaCoverage.heading !== "string" ||
+    typeof mediaCoverage.body !== "string" ||
+    typeof mediaCoverage.ctaArrowSrc !== "string" ||
+    !Array.isArray(mediaCoverage.logos)
+  ) {
+    throw new Error("Invalid mediaCoverage section");
+  }
+  if (mediaCoverage.cta != null) {
+    if (
+      !isRecord(mediaCoverage.cta) ||
+      typeof mediaCoverage.cta.id !== "string" ||
+      typeof mediaCoverage.cta.label !== "string" ||
+      typeof mediaCoverage.cta.href !== "string"
+    ) {
+      throw new Error("Invalid mediaCoverage cta");
+    }
+  }
+  for (const logo of mediaCoverage.logos) {
+    if (
+      !isRecord(logo) ||
+      typeof logo.id !== "string" ||
+      typeof logo.src !== "string" ||
+      typeof logo.alt !== "string"
+    ) {
+      throw new Error("Invalid mediaCoverage logo");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {

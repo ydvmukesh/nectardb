@@ -1,13 +1,17 @@
 "use client";
 
 import Image from "next/image";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Autoplay, A11y, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
 import "swiper/css";
 import "swiper/css/pagination";
 import type { HomeTestimonials } from "@/types/content/home";
+import {
+  EXTERNAL_PAGINATION_CLASS,
+  useExternalSwiperPagination,
+} from "@/lib/swiper/use-external-swiper-pagination";
 
 type TestimonialsSliderProps = {
   content: Pick<
@@ -18,9 +22,9 @@ type TestimonialsSliderProps = {
 
 export function TestimonialsSlider({ content }: TestimonialsSliderProps) {
   const { items, ratingImageSrc, locationLabel } = content;
-  const paginationRef = useRef<HTMLDivElement>(null);
   const [reduceMotion, setReduceMotion] = useState(false);
   const [swiper, setSwiper] = useState<SwiperType | null>(null);
+  const setPaginationRef = useExternalSwiperPagination(swiper);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -29,25 +33,6 @@ export function TestimonialsSlider({ content }: TestimonialsSliderProps) {
     mq.addEventListener("change", update);
     return () => mq.removeEventListener("change", update);
   }, []);
-
-  const bindPagination = useCallback((instance: SwiperType) => {
-    const el = paginationRef.current;
-    if (!el) return;
-    instance.params.pagination = {
-      el,
-      clickable: true,
-      type: "bullets",
-    };
-    instance.pagination.destroy();
-    instance.pagination.init();
-    instance.pagination.render();
-    instance.pagination.update();
-  }, []);
-
-  useEffect(() => {
-    if (!swiper) return;
-    bindPagination(swiper);
-  }, [swiper, bindPagination]);
 
   const canLoop = items.length > 1 && !reduceMotion;
 
@@ -76,6 +61,7 @@ export function TestimonialsSlider({ content }: TestimonialsSliderProps) {
           992: { slidesPerView: 2 },
           1400: { slidesPerView: 3 },
         }}
+        pagination={false}
         onSwiper={setSwiper}
         a11y={{ enabled: true }}
       >
@@ -142,8 +128,8 @@ export function TestimonialsSlider({ content }: TestimonialsSliderProps) {
       </Swiper>
       <div className="mt-5 flex flex-wrap justify-center gap-1">
         <div
-          ref={paginationRef}
-          className="ref-dash-pagination"
+          ref={setPaginationRef}
+          className={EXTERNAL_PAGINATION_CLASS}
           aria-label="Testimonials carousel pagination"
         />
       </div>

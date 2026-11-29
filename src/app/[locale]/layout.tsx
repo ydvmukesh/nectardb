@@ -38,8 +38,15 @@ export default async function LocaleLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${poppins.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col overflow-x-clip bg-surface font-sans text-ink">
+    <html
+      lang={locale}
+      className={`${poppins.variable} h-full antialiased`}
+      suppressHydrationWarning
+    >
+      <body
+        className="flex min-h-full flex-col overflow-x-clip bg-surface font-sans text-ink"
+        suppressHydrationWarning
+      >
         <NextIntlClientProvider messages={messages}>
           <HeaderToneProvider>
             <Suspense

@@ -1,6 +1,68 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "logos": []
+  "heading": "Media Coverage",
+  "body": "Captured, covered, and reflected our proud moments in their stories.",
+  "cta": {
+    "id": "media-coverage-cta",
+    "label": "Explore",
+    "href": "https://www.hyperlinkinfosystem.com/media-coverage.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "logos": [
+    {
+      "id": "media-logo-forbes-logo-png",
+      "src": "/assets/img/forbes-logo.png",
+      "alt": "forbes",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-cnbc-logo-png",
+      "src": "/assets/img/cnbc-logo.png",
+      "alt": "cnbc",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-marketwatch-logo-png",
+      "src": "/assets/img/marketwatch-logo.png",
+      "alt": "marketwatch",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-the-street-logo-png",
+      "src": "/assets/img/the-street-logo.png",
+      "alt": "the street",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-khaleej-times-png",
+      "src": "/assets/img/khaleej-times.png",
+      "alt": "khaleejtimes",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-et-logo-png",
+      "src": "/assets/img/et-logo.png",
+      "alt": "economic times",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-yahoo-finance-logo-png",
+      "src": "/assets/img/yahoo-finance-logo.png",
+      "alt": "yahoo finance",
+      "width": 180,
+      "height": 80
+    },
+    {
+      "id": "media-logo-entrepreneur-logo-png",
+      "src": "/assets/img/entrepreneur-logo.png",
+      "alt": "entrepreneur",
+      "width": 180,
+      "height": 80
+    }
+  ]
 }

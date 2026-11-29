@@ -19,7 +19,8 @@ function prefersReducedMotion(): boolean {
 
 export function HeroSection({ hero }: HeroSectionProps) {
   const setPhase = useSetHeaderTonePhase();
-  const [sliderVisible, setSliderVisible] = useState(prefersReducedMotion);
+  /** Always `false` on SSR + first client paint so markup matches before effects run. */
+  const [sliderVisible, setSliderVisible] = useState(false);
 
   useLayoutEffect(() => {
     setPhase?.(sliderVisible ? "slider" : "video");
@@ -27,15 +28,10 @@ export function HeroSection({ hero }: HeroSectionProps) {
   }, [setPhase, sliderVisible]);
 
   useEffect(() => {
-    if (sliderVisible) {
-      return;
-    }
-    const id = window.setTimeout(
-      () => setSliderVisible(true),
-      hero.videoPhaseDurationMs,
-    );
+    const delay = prefersReducedMotion() ? 0 : hero.videoPhaseDurationMs;
+    const id = window.setTimeout(() => setSliderVisible(true), delay);
     return () => window.clearTimeout(id);
-  }, [hero.videoPhaseDurationMs, sliderVisible]);
+  }, [hero.videoPhaseDurationMs]);
 
   return (
     <section

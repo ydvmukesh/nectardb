@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useState } from "react";
 import { A11y, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
@@ -10,6 +10,10 @@ import "swiper/css";
 import "swiper/css/pagination";
 import type { HomeCaseStudies } from "@/types/content/home";
 import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
+import {
+  EXTERNAL_PAGINATION_CLASS,
+  useExternalSwiperPagination,
+} from "@/lib/swiper/use-external-swiper-pagination";
 
 type CaseStudiesSliderProps = {
   content: Pick<
@@ -34,23 +38,9 @@ function SlideTitle({ title }: { title: string }) {
 
 export function CaseStudiesSlider({ content }: CaseStudiesSliderProps) {
   const { items, prevArrowSrc, nextArrowSrc, nextCtaLabel } = content;
-  const paginationRef = useRef<HTMLDivElement>(null);
   const [swiper, setSwiper] = useState<SwiperType | null>(null);
+  const setPaginationRef = useExternalSwiperPagination(swiper);
   const canLoop = items.length > 1;
-
-  const bindPagination = (instance: SwiperType) => {
-    const el = paginationRef.current;
-    if (!el) return;
-    instance.params.pagination = {
-      el,
-      clickable: true,
-      type: "bullets",
-    };
-    instance.pagination.destroy();
-    instance.pagination.init();
-    instance.pagination.render();
-    instance.pagination.update();
-  };
 
   if (items.length === 0) {
     return null;
@@ -64,11 +54,8 @@ export function CaseStudiesSlider({ content }: CaseStudiesSliderProps) {
         slidesPerView="auto"
         spaceBetween={24}
         loop={canLoop}
-        onSwiper={(instance) => {
-          setSwiper(instance);
-          bindPagination(instance);
-        }}
-        onBeforeInit={bindPagination}
+        pagination={false}
+        onSwiper={setSwiper}
         a11y={{ enabled: true }}
       >
         {items.map((item) => {
@@ -144,8 +131,8 @@ export function CaseStudiesSlider({ content }: CaseStudiesSliderProps) {
 
       <div className="mt-3 flex w-full items-center justify-between md:mt-5">
         <div
-          ref={paginationRef}
-          className="case-study-pag ref-dash-pagination inline-flex self-center"
+          ref={setPaginationRef}
+          className={`case-study-pag ${EXTERNAL_PAGINATION_CLASS} inline-flex self-center`}
           aria-label="Case studies carousel pagination"
         />
         <div className="me-5 inline-flex shrink-0">

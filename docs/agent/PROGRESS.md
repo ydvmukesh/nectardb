@@ -1,6 +1,6 @@
 # Implementation progress
 
-**Status (2026-11-29):** Homepage through Phase 18 testimonials live; media coverage and downstream sections still stub. English-only content (`src/data/en`).
+**Status (2026-11-29):** Homepage through Phase 19 media coverage live; presence-stats and downstream sections still stub. English-only content (`src/data/en`).
 
 | Task | Status | Evidence |
 |---|---|---|
@@ -33,11 +33,12 @@
 | Phase 16: case studies | Done | `CaseStudiesSection`, `CaseStudiesSlider`; `case-studies.json`; `extract-case-studies.mjs`; 5 slides + assets; `.case-study-pag` + prev/Next nav |
 | Phase 17: who we work with | Done | `WhoWeWorkWithSection`; `who-we-work-with.json`; `extract-who-we-work-with.mjs`; `who-we-work-with-bg.jpg`; contact card + 2×2 segments |
 | Phase 18: testimonials | Done | `TestimonialsSection`, `TestimonialsSlider`; `testimonials.json` (14 items); `extract-testimonials.mjs --mirror`; assets under `public/assets/img/clients-say/` + `rating.svg` |
+| Phase 19: media coverage | Done | `MediaCoverageSection`; `media-coverage.json` (8 logos); `extract-media-coverage.mjs --mirror`; `bg-surface-muted` + logo grid |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Next:** Media coverage (`media-coverage.json`) and remaining stubs: presence-stats, blog-posts, research-posts, podcasts, cta.
+**Next:** Work/presence (`presence-stats.json`) and remaining stubs: blog-posts, research-posts, podcasts, cta.
 
 ## Session handoff — 2026-11-28 Phase 3
 

@@ -399,6 +399,7 @@ export interface HomeMediaCoverage {
   heading: string;
   body: string;
   cta: ContentLink | null;
+  ctaArrowSrc: string;
   logos: ContentImage[];
 }
 

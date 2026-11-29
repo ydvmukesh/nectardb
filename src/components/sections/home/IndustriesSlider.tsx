@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Autoplay, A11y, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 import type { Swiper as SwiperType } from "swiper";
@@ -10,6 +10,10 @@ import "swiper/css";
 import "swiper/css/pagination";
 import { Container } from "@/components/ui/Container";
 import type { HomeIndustries } from "@/types/content/home";
+import {
+  EXTERNAL_PAGINATION_CLASS,
+  useExternalSwiperPagination,
+} from "@/lib/swiper/use-external-swiper-pagination";
 
 type IndustriesSliderProps = {
   slides: HomeIndustries["slides"];
@@ -30,7 +34,8 @@ function SlideTitle({ title }: { title: string }) {
 }
 
 export function IndustriesSlider({ slides }: IndustriesSliderProps) {
-  const paginationRef = useRef<HTMLDivElement>(null);
+  const [swiper, setSwiper] = useState<SwiperType | null>(null);
+  const setPaginationRef = useExternalSwiperPagination(swiper);
   const [reduceMotion, setReduceMotion] = useState(false);
 
   useEffect(() => {
@@ -42,20 +47,6 @@ export function IndustriesSlider({ slides }: IndustriesSliderProps) {
   }, []);
 
   const canLoop = slides.length > 1 && !reduceMotion;
-
-  const bindPagination = (swiper: SwiperType) => {
-    const el = paginationRef.current;
-    if (!el) return;
-    swiper.params.pagination = {
-      el,
-      clickable: true,
-      type: "bullets",
-    };
-    swiper.pagination.destroy();
-    swiper.pagination.init();
-    swiper.pagination.render();
-    swiper.pagination.update();
-  };
 
   if (slides.length === 0) {
     return null;
@@ -80,7 +71,8 @@ export function IndustriesSlider({ slides }: IndustriesSliderProps) {
           992: { slidesPerView: 3 },
           1200: { slidesPerView: 4 },
         }}
-        onSwiper={bindPagination}
+        pagination={false}
+        onSwiper={setSwiper}
         a11y={{ enabled: true }}
       >
         {slides.map((slide) => (
@@ -112,8 +104,8 @@ export function IndustriesSlider({ slides }: IndustriesSliderProps) {
       <Container className="min-w-0">
         <div className="mt-4 flex justify-center">
           <div
-            ref={paginationRef}
-            className="industries-pag ref-dash-pagination"
+            ref={setPaginationRef}
+            className={`industries-pag ${EXTERNAL_PAGINATION_CLASS}`}
             aria-label="Industries carousel pagination"
           />
         </div>

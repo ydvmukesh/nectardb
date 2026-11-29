@@ -81,6 +81,22 @@ Environment: Windows; `next@16.4.6`, `swiper@14.5.0`; English-only.
 
 **Known visual gaps:** CTA hover pill width vs reference `.a-btn` animation approximate; no `particles-js`; short header flash before hero mounts (`phase` null → solid until `useLayoutEffect`).
 
+## 2026-11-29 — Swiper external pagination DOMTokenList
+
+| Issue | Root cause | Fix |
+|---|---|---|
+| `classList.add/remove('')` in `pagination.init()` | `clickable: true` without `clickableClass` in custom bind (Swiper 14.5 `pagination.mjs`) | `externalPaginationParams()` with full defaults incl. `swiper-pagination-clickable`; hook `useExternalSwiperPagination` |
+
+**Checks:** `npm run lint`, `npx tsc --noEmit`, `npm run build` pass. Browser pagers on testimonials/case studies/industries: **not run** this session.
+
+## 2026-11-29 — Hydration console errors (dev)
+
+| Symptom | Root cause | App fix |
+|---|---|---|
+| `bis_skin_checked="1"` on internal Next.js `<div>` | Browser extension (e.g. Bitdefender / “Browser Security”) mutates DOM before React hydrates | Not fixable in app; test incognito or disable extension |
+| `__processed_*` on `<body>` | Same class of extension / dev tooling injection | `suppressHydrationWarning` on `<html>`/`<body>` in `[locale]/layout.tsx` |
+| Hero video vs slider mismatch | `useState(prefersReducedMotion())` differed SSR vs client | `HeroSection` — initial state `false`; read `matchMedia` in `useLayoutEffect` |
+
 ## 2026-11-29 — Phase 18 testimonials
 
 Environment: Windows; `next@16.4.6`; English-only (`src/data/en`).
