@@ -4,9 +4,9 @@
  */
 
 :root {
-  /* ── Brand (primary #4842a8) ── */
-  --brand: #4842a8;
-  --brand-dark: #032d60;
+  /* ── Brand (primary #F07601) ── */
+  --brand: #f07601;
+  --brand-dark: #c45f01;
   --brand-foreground: #ffffff;
 
   /* ── Accent (CTA / highlights) ── */

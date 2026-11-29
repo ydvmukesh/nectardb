@@ -16,7 +16,7 @@
 |---|---|
 | `assets/img/about-us-2.jpg` | Relative in HTML; not in repo |
 | `assets/img/quality-deliverance.jpg` | Relative in HTML; not in repo |
-| `assets/img/logo.svg` | Remote absolute URL only |
+| `assets/img/logo.webp` | Header/footer brand mark (153×50); **path set in** `src/data/brand-assets.json` only |
 | `assets/img/hero-sect-video.mp4` / `.webm` | Remote hero media |
 | `assets/img/clients/*` | Client logo marquee |
 | `assets/css/home.css`, `home_pg.css` | Not vendored (remote) |

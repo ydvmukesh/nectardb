@@ -19,7 +19,7 @@ export function ContactBar({ data, hidden, lightText }: ContactBarProps) {
     : "text-ink hover:text-brand";
 
   return (
-    <div className="border-b border-border/60 py-2">
+    <div className="border-b border-border/10 py-2">
       <Container className="flex flex-wrap items-center justify-between gap-3">
         <ul className="flex flex-wrap gap-x-4 gap-y-2 text-xs xl:text-sm">
           {data.phones.map((phone) => (

@@ -4,6 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { brandLogo } from "./lib/brand-assets.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const html = fs.readFileSync(
@@ -132,13 +133,7 @@ const offices = [
 ];
 
 const footer = {
-  logo: {
-    id: "footer-logo",
-    src: "/assets/img/logo.svg",
-    alt: "Hyperlink InfoSystem",
-    width: 153,
-    height: 50,
-  },
+  logo: brandLogo({ id: "footer-logo", alt: "Hyperlink InfoSystem" }),
   tagline:
     "Top IT Consulting Company Delivering Custom Innovative Solutions",
   socialHeading: "Social Media",

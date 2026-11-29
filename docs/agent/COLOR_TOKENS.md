@@ -9,7 +9,7 @@ Change primary brand once:
 
 ```css
 :root {
-  --brand: #4842a8;
+  --brand: #f07601;
 }
 ```
 
@@ -19,7 +19,7 @@ Related keys: `--brand-dark`, `--brand-foreground` (text on brand buttons).
 
 | Token | Default | Tailwind utility |
 |--------|---------|------------------|
-| `--brand` | `#4842a8` | `bg-brand`, `text-brand`, `border-brand` |
+| `--brand` | `#f07601` | `bg-brand`, `text-brand`, `border-brand` |
 | `--brand-foreground` | `#ffffff` | `text-brand-foreground` |
 | `--accent` | `#dc2e3d` | `bg-accent`, `text-accent` |
 | `--surface` | `#ffffff` | `bg-surface` |

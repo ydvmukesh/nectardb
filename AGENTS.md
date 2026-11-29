@@ -42,7 +42,7 @@ Update only relevant memory files: PROGRESS for completed/pending work and next 
 - Preserve original colors, gradients, layout structure, section order, typography hierarchy, and functionality.
 - Preserve critical responsive breakpoints and component alignment.
 - Avoid cumulative spacing differences that significantly change the overall layout.
-- Use Tailwind theme tokens for recurring project-specific design values. **All brand/UI colors live in `src/styles/tokens.css`** (`--brand` = `#4842a8`); map via `@theme` in `globals.css`—do not hardcode hex in components.
+- Use Tailwind theme tokens for recurring project-specific design values. **All brand/UI colors live in `src/styles/tokens.css`** (`--brand` = `#f07601`); map via `@theme` in `globals.css`—do not hardcode hex in components.
 - Use custom CSS only for complex animations, selectors, third-party overrides, or styling that cannot be implemented cleanly with utilities.
 - Avoid unnecessary inline styles, excessive arbitrary values, and repeated CSS.
 - Verify responsive behavior and visual consistency after implementation.

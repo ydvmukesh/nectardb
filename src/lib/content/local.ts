@@ -6,6 +6,7 @@ import path from "node:path";
 import type { AppLocale } from "@/i18n/routing";
 import type { HomePageContent } from "@/types/content/home";
 import { HOME_SECTION_FILES, type HomeSectionFile } from "./sections";
+import { withBrandLogo } from "./brand-assets";
 import { assertHomePageShape } from "./validate";
 
 const dataRoot = path.join(process.cwd(), "src", "data");
@@ -59,6 +60,15 @@ export async function loadHomePageFromDisk(locale: AppLocale): Promise<HomePageC
     podcasts: merged.podcasts as HomePageContent["podcasts"],
     cta: merged.cta as HomePageContent["cta"],
     footer: merged.footer as HomePageContent["footer"],
+  };
+
+  content.navigation = {
+    ...content.navigation,
+    logo: withBrandLogo(content.navigation.logo),
+  };
+  content.footer = {
+    ...content.footer,
+    logo: withBrandLogo(content.footer.logo),
   };
 
   assertHomePageShape(content);

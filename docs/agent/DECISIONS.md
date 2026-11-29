@@ -42,5 +42,7 @@
 | D25 | Done 2026-11-28 | Footer from `footer.json`; layout components server + `NewsletterForm` client; no subscribe POST | Phase 4; D13 reinforced |
 | D40 | Done 2026-11-29 | Phase 18 testimonials: `TestimonialsSlider` (Swiper 14 autoplay 2500ms, breakpoints from reference `custom.js`); pagination bullets brand-styled; `extract-testimonials.mjs`; thumbs swiper omitted | Reference `.swiper-what-our-clients-say`; JSON hand-filled via extract |
 | D41 | Done 2026-11-29 | Bootstrap padding map in `.cursor/rules/bootstrap-grid-tailwind.mdc`: reference `p-4` → `p-6`, `p-5` / `p-md-5` → `p-12` / `md:p-12` (no custom `@theme` spacers) | Default Tailwind `p-4`/`p-5` are 16px/20px; CTA, awards, hire, services panel updated |
+| D42 | Done 2026-11-29 | Shared brand logo paths in `src/data/brand-assets.json`; `withBrandLogo()` in loader; `scripts/lib/brand-assets.mjs` for extracts | Header/footer logo `src`/`width`/`height` single edit point |
+| D43 | Done 2026-11-29 | Rebrand primary `--brand` → `#f07601`; `--brand-dark` → `#c45f01`; parity CSS + quote SVG use token/hex | `src/styles/tokens.css` single source |
 
 New entries: date, ID, status, decision, alternatives, reason, affected files, evidence. Mark superseded decisions rather than silently deleting them.

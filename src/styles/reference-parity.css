@@ -430,7 +430,7 @@
   font-family: ui-monospace, monospace;
   font-size: 0.62rem;
   font-weight: 700;
-  color: #4842a8;
+  color: var(--brand);
 }
 
 .deliver-products .corner-num {
@@ -661,7 +661,7 @@
 }
 
 .partnership-models .partnership-models-card .color-stip-2 {
-  background-color: #4842a8;
+  background-color: var(--brand);
 }
 
 .partnership-models .partnership-models-card .color-stip-3 {
@@ -691,7 +691,7 @@
   z-index: 0;
   width: 4.8125rem;
   height: 4.8125rem;
-  background-color: #4842a8;
+  background-color: var(--brand);
 }
 
 .partnership-models .partnership-models-card:hover {
@@ -720,7 +720,7 @@
 }
 
 .partnership-models .partnership-models-explore {
-  color: #4842a8;
+  color: var(--brand);
 }
 
 @media (max-width: 1199px) {

@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { brandLogo } from "./lib/brand-assets.mjs";
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const html = fs.readFileSync(path.join(root, "..", "reference", "index.html"), "utf8");
@@ -82,13 +83,7 @@ const aiGridBlock = html.match(
 const aiLinks = richLinksFromBlock(aiGridBlock?.[1] ?? "", "ai");
 
 const navigation = {
-  logo: {
-    id: "logo",
-    src: "/assets/img/logo.svg",
-    alt: "hyperlink infosystem",
-    width: 153,
-    height: 50,
-  },
+  logo: brandLogo({ id: "logo", alt: "hyperlink infosystem" }),
   homeHref: `${base}/`,
   contactLink: {
     id: "contact",
