@@ -1,0 +1,135 @@
+{
+  "slider": {
+    "loop": true,
+    "autoplayDelayMs": 2000,
+    "spaceBetween": 0,
+    "slidesPerView": {
+      "default": 2,
+      "sm": 2,
+      "md": 4,
+      "lg": 6,
+      "xl": 7
+    }
+  },
+  "items": [
+    {
+      "id": "tata",
+      "src": "/assets/img/clients/tata.png",
+      "alt": "tata",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "viacom-media",
+      "src": "/assets/img/clients/viacom-media.png",
+      "alt": "viacom media",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "zydus-life",
+      "src": "/assets/img/clients/zydus-life.png",
+      "alt": "zydus life",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "google",
+      "src": "/assets/img/clients/google.png",
+      "alt": "google",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "astral",
+      "src": "/assets/img/clients/astral.png",
+      "alt": "astral",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "art-of-living",
+      "src": "/assets/img/clients/art-of-living.png",
+      "alt": "art of living",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "npci",
+      "src": "/assets/img/clients/npci.png",
+      "alt": "npci",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "emaar",
+      "src": "/assets/img/clients/emaar.png",
+      "alt": "emaar",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "bbc",
+      "src": "/assets/img/clients/bbc.png",
+      "alt": "bbc",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "disney",
+      "src": "/assets/img/clients/disney.png",
+      "alt": "disney",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "ceat",
+      "src": "/assets/img/clients/ceat.png",
+      "alt": "ceat",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "dhl",
+      "src": "/assets/img/clients/dhl.png",
+      "alt": "dhl",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "hitachi",
+      "src": "/assets/img/clients/hitachi.png",
+      "alt": "hitachi",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "uttarakhand-government",
+      "src": "/assets/img/clients/uttarakhand-government.png",
+      "alt": "uttarakhand government",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "kantar-media",
+      "src": "/assets/img/clients/kantar-media.png",
+      "alt": "kantar media",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "arunachal-pradesh",
+      "src": "/assets/img/clients/arunachal-pradesh.png",
+      "alt": "arunachal pradesh",
+      "width": 120,
+      "height": 60
+    },
+    {
+      "id": "gmr-group",
+      "src": "/assets/img/gmr-group.png",
+      "alt": "gmr group",
+      "width": 120,
+      "height": 60
+    }
+  ]
+}

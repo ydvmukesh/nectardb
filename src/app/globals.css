@@ -1,26 +1,212 @@
 @import "tailwindcss";
+@import "../styles/tokens.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Bootstrap vs Tailwind Preflight (verified for implementation):
+ * — Preflight removes default list styles; reference uses .list-unstyled / .list-gp-circle — restore in components.
+ * — Preflight sets border-style solid on *; reference uses selective borders — use explicit border utilities.
+ * — Reference body 16px/32px and heading sizes come from .desc / .title-h* — map via @utility below.
+ */
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+
+  /* Colors → utilities: bg-*, text-*, border-* (values only in src/styles/tokens.css) */
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-soft: var(--surface-soft);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-border: var(--border);
+  --color-neutral-999: var(--neutral-999);
+  --color-neutral-eded: var(--neutral-eded);
+  --color-footer: var(--footer);
+  --color-footer-foreground: var(--footer-foreground);
+  --color-footer-edge: var(--footer-edge);
+
+  --spacing-section-y: 5rem;
+
+  --radius-card: var(--radius-card);
+  --radius-pill: var(--radius-pill);
+  --radius-menu: var(--radius-menu);
+  --radius-banner: var(--radius-banner);
+
+  --shadow-menu: var(--shadow-menu);
+  --shadow-card-sm: var(--shadow-card-sm);
+  --shadow-card: var(--shadow-card);
+
+  --breakpoint-nav: 75rem;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@utility text-desc {
+  font-size: 1rem;
+  line-height: 2rem;
+}
+
+@utility text-title-1 {
+  font-size: 4.5rem;
+  line-height: 1.1;
+}
+
+@utility text-title-4 {
+  font-size: 2.625rem;
+  line-height: 1.15;
+}
+
+@utility text-title-6 {
+  font-size: 1.375rem;
+  line-height: 1.35;
+}
+
+/** Mega menu center-column headings (About, Services tabs, AI grid). */
+@utility text-mega-title {
+  font-size: 1.875rem;
+  line-height: 2.5rem;
+  font-weight: 600;
+}
+
+
+@utility rounded-card {
+  border-radius: var(--radius-card);
+}
+
+@utility shadow-card-sm {
+  box-shadow: var(--shadow-card-sm);
+}
+
+@utility shadow-menu {
+  box-shadow: var(--shadow-menu);
+}
+
+@utility max-w-layout {
+  max-width: var(--layout-max-width);
+}
+
+@layer base {
+  a[href],
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  [role="menuitem"] {
+    cursor: pointer;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+/* Reference footer: all dividers use #202020 (see reference/style.css footer .border-*) */
+footer :is(
+    .border,
+    .border-b,
+    .border-t,
+    .border-x,
+    .border-s,
+    .border-e,
+    .border-y
+  ) {
+  border-color: var(--footer-edge);
+}
+
+@keyframes header-in {
+  from {
+    transform: translateY(-0.75rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1280px) {
+  html {
+    overflow-x: clip;
+  }
+}
+
+/* Homepage hero video overlay (reference .hero-section.black-overlay:before) */
+.hero-video-overlay {
+  background: linear-gradient(
+    45deg,
+    #000 0%,
+    rgb(0 0 0 / 0.7) 50%,
+    rgb(0 0 0 / 0) 100%
+  );
+}
+
+/* Homepage hero (reference .hero-section, slide ::before gradients, .animate-txt) */
+@keyframes hero-text-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0%);
+  }
+}
+
+@keyframes hero-text-out {
+  from {
+    transform: translateY(0%);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+.hero-animate-txt-in {
+  animation: hero-text-in 0.5s ease;
+}
+
+.hero-animate-txt-out {
+  animation: hero-text-out 0.5s ease;
+}
+
+.hero-slide-shell::before {
+  content: "";
+  position: absolute;
+  bottom: 310px;
+  right: -140px;
+  z-index: 0;
+  height: 750px;
+  width: 800px;
+  transform: rotate(-50deg);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  pointer-events: none;
+}
+
+.hero-slide-shell[data-theme="mobile-app"]::before {
+  background: linear-gradient(to right, #00c8ff 40%, #92fe9d 88%, #92fe9d 100%);
+}
+
+.hero-slide-shell[data-theme="web"]::before {
+  background: radial-gradient(ellipse at left, #f54ea2 0, #ff7676 60%);
+}
+
+.hero-slide-shell[data-theme="metaverse"]::before {
+  background: radial-gradient(ellipse at left, #fcd4a5 0, #ce6fbb 60%);
+}
+
+.hero-slide-shell[data-theme="blockchain"]::before {
+  background: radial-gradient(ellipse at left, #fff38e 0, #ffb852 60%);
+}
+
+.hero-slide-shell[data-theme="ai"]::before {
+  background: radial-gradient(ellipse at left, #36d1dc 0, #5b86e5 60%);
+}
+
+@media (max-width: 767px) {
+  .hero-slide-shell::before {
+    bottom: 180px;
+    height: 420px;
+    width: 520px;
+    right: -200px;
+    opacity: 0.85;
+  }
 }

@@ -1,0 +1,40 @@
+{
+  "phones": [
+    {
+      "id": "in",
+      "countryCode": "IN",
+      "number": "+91 8000-161-161",
+      "tel": "+918000161161",
+      "flagSrc": "/assets/img/ind-flag.svg",
+      "flagAlt": "india"
+    },
+    {
+      "id": "us",
+      "countryCode": "US",
+      "number": "+1 (309)791-4105",
+      "tel": "+13097914105",
+      "flagSrc": "/assets/img/us-flag.svg",
+      "flagAlt": "usa"
+    },
+    {
+      "id": "uk",
+      "countryCode": "UK",
+      "number": "+44 20 3287 9060",
+      "tel": "+442032879060",
+      "flagSrc": "/assets/img/uk-flag.svg",
+      "flagAlt": "uk"
+    }
+  ],
+  "actions": [
+    {
+      "id": "press-release",
+      "label": "Press Release",
+      "href": "https://www.hyperlinkinfosystem.com/press-releases.html"
+    },
+    {
+      "id": "book-call",
+      "label": "Book A Call",
+      "href": "https://www.hyperlinkinfosystem.com/book-a-call"
+    }
+  ]
+}

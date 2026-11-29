@@ -1,0 +1,8 @@
+{
+  "Foundation": {
+    "statusTitle": "Foundation",
+    "statusBody": "Core architecture is ready. Homepage sections are not implemented yet.",
+    "contentTitle": "Content layer",
+    "sectionsLoaded": "{count} content sections loaded."
+  }
+}

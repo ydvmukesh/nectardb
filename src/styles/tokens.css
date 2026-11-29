@@ -1,0 +1,48 @@
+/**
+ * Design tokens — single source of truth.
+ * Rebrand: change --brand (and related primitives) here; @theme maps them to Tailwind utilities.
+ */
+
+:root {
+  /* ── Brand (primary #4842a8) ── */
+  --brand: #4842a8;
+  --brand-dark: #032d60;
+  --brand-foreground: #ffffff;
+
+  /* ── Accent (CTA / highlights) ── */
+  --accent: #dc2e3d;
+  --accent-foreground: #ffffff;
+
+  /* ── Surfaces ── */
+  --surface: #ffffff;
+  --surface-muted: #fcfcfc;
+  --surface-soft: #f6f8ff;
+
+  /* ── Text ── */
+  --ink: #191919;
+  --ink-muted: #585858;
+
+  /* ── Borders & neutrals ── */
+  --border: #ececec;
+  --neutral-999: #999999;
+  --neutral-eded: #ededed;
+
+  /* ── Footer / dark regions ── */
+  --footer: #1f1f1f;
+  --footer-foreground: #ffffff;
+  --footer-edge: #202020;
+
+  /* ── Layout (non-color) ── */
+  --layout-max-width: 1320px;
+
+  /* ── Elevation ── */
+  --shadow-menu: 0 0 20px 0 rgb(0 0 0 / 0.06);
+  --shadow-card-sm: 0 0 30px 0 rgb(0 0 0 / 0.1);
+  --shadow-card: 0 4px 25px 0 rgb(0 0 0 / 0.06);
+
+  /* ── Radius ── */
+  --radius-card: 0.375rem;
+  --radius-pill: 9999px;
+  --radius-menu: 0.375rem;
+  --radius-banner: 1.25rem;
+}

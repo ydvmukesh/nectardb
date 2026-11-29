@@ -1,0 +1,177 @@
+{
+  "headline": "Building Tech Future With AI Innovation!",
+  "rotatingCategories": [
+    "Mobile App",
+    "Website",
+    "Software",
+    "Game",
+    "Blockchain"
+  ],
+  "categorySubline": "Development company in 2026",
+  "cta": {
+    "id": "hero-cta",
+    "label": "Drop Your Queries",
+    "href": "https://www.hyperlinkinfosystem.com/contact.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow-white.svg",
+  "partnersLabel": "official partner of :",
+  "partners": [
+    {
+      "id": "partner-google",
+      "src": "/assets/img/partner-google.png",
+      "alt": "google",
+      "height": 55
+    },
+    {
+      "id": "partner-salesforce",
+      "src": "/assets/img/partner-salesforce-1.png",
+      "alt": "salesforce",
+      "height": 55
+    },
+    {
+      "id": "partner-cmmi",
+      "src": "/assets/img/cmmi-level-3.png",
+      "alt": "cmmi level 3",
+      "height": 55
+    },
+    {
+      "id": "partner-aws",
+      "src": "/assets/img/partner-aws.png",
+      "alt": "aws",
+      "height": 55
+    },
+    {
+      "id": "partner-oracle",
+      "src": "/assets/img/partner-oracle.png",
+      "alt": "oracle",
+      "height": 55
+    }
+  ],
+  "video": {
+    "poster": "/assets/img/hero-sect-video-banner.jpg",
+    "mp4": "/assets/img/hero-sect-video.mp4",
+    "webm": "/assets/img/hero-sect-video.webm"
+  },
+  "videoPhaseDurationMs": 18000,
+  "slides": [
+    {
+      "id": "slide-metaverse",
+      "theme": "metaverse",
+      "titleAccent": "Metaverse",
+      "titleSuffix": "Development Company",
+      "rankLine": {
+        "before": "Ranked as ",
+        "emphasis": "#1 Top Metaverse",
+        "after": " Company in USA and India"
+      },
+      "cta": {
+        "id": "slide-metaverse-cta",
+        "label": "Drop Your Queries",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      "image": {
+        "id": "slide-metaverse-img",
+        "src": "/assets/img/main-banner/metaverse-development.png",
+        "alt": "metaverse development",
+        "width": 558,
+        "height": 600
+      }
+    },
+    {
+      "id": "slide-mobile",
+      "theme": "mobile-app",
+      "titleAccent": "Mobile App",
+      "titleSuffix": "Development Company",
+      "rankLine": {
+        "before": "Ranked as ",
+        "emphasis": "#1 Top App Development",
+        "after": " Company in USA and India"
+      },
+      "cta": {
+        "id": "slide-mobile-cta",
+        "label": "Drop Your Queries",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      "image": {
+        "id": "slide-mobile-img",
+        "src": "/assets/img/main-banner/mobile-app-development.png",
+        "alt": "mobile app development",
+        "width": 594,
+        "height": 640
+      }
+    },
+    {
+      "id": "slide-web",
+      "theme": "web",
+      "titleAccent": "Web",
+      "titleSuffix": "Development Company",
+      "rankLine": {
+        "before": "Ranked as ",
+        "emphasis": "#1 Top Web Development",
+        "after": " Company in USA and India"
+      },
+      "cta": {
+        "id": "slide-web-cta",
+        "label": "Drop Your Queries",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      "image": {
+        "id": "slide-web-img",
+        "src": "/assets/img/main-banner/web-development.png",
+        "alt": "web development",
+        "width": 643,
+        "height": 604
+      }
+    },
+    {
+      "id": "slide-blockchain",
+      "theme": "blockchain",
+      "titleAccent": "Blockchain",
+      "titleSuffix": "Development Company",
+      "rankLine": {
+        "before": "Ranked as ",
+        "emphasis": "#1 Top Blockchain Development",
+        "after": " Company in USA and India"
+      },
+      "cta": {
+        "id": "slide-blockchain-cta",
+        "label": "Drop Your Queries",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      "image": {
+        "id": "slide-blockchain-img",
+        "src": "/assets/img/main-banner/blockchain-development.png",
+        "alt": "blockchain development",
+        "width": 553,
+        "height": 580
+      }
+    },
+    {
+      "id": "slide-ai",
+      "theme": "ai",
+      "titleAccent": "Artificial Intelligence(AI)",
+      "titleSuffix": "Development Company",
+      "rankLine": {
+        "before": "Ranked as ",
+        "emphasis": "#1 Top AI Development",
+        "after": " Company in USA and India"
+      },
+      "cta": {
+        "id": "slide-ai-cta",
+        "label": "Drop Your Queries",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      "image": {
+        "id": "slide-ai-img",
+        "src": "/assets/img/main-banner/ai-development.png",
+        "alt": "ai development",
+        "width": 643,
+        "height": 501
+      }
+    }
+  ],
+  "slider": {
+    "autoplayDelayMs": 5000,
+    "loop": true
+  }
+}

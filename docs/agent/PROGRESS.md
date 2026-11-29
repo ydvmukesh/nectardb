@@ -1,0 +1,34 @@
+# Implementation progress
+
+**Status (2026-11-28):** Phase 6 client logos complete on homepage; Company Overview and downstream sections not started. English-only content (`src/data/en`).
+
+| Task | Status | Evidence |
+|---|---|---|
+| Phase 1 source analysis | Done | `SOURCE_ANALYSIS.md` |
+| Phase 2: next-intl + `[locale]` | Done | `src/i18n/*`, `src/proxy.ts` |
+| Phase 2: content loader + 72 JSON stubs | Done | `src/lib/content/*`, `src/data/{en,mn,bn-BD}/home/` |
+| Phase 2: Tailwind `@theme` tokens | Done | `src/app/globals.css` |
+| Phase 2: validation | Done | `VALIDATION.md` (Phase 2) |
+| Phase 3: header/nav JSON (`contact-bar`, `navigation`) | Done (partial megas) | `src/data/*/home/contact-bar.json`, `navigation.json` |
+| Phase 3: layout components | Done | `src/components/layout/*` |
+| Phase 3: wire header in locale layout | Done | `SiteHeaderLoader` + `Suspense` in `layout.tsx` |
+| Phase 3: validation (tooling) | Done | `VALIDATION.md` (Phase 3) |
+| Bulk asset mirror | Partial | Header-critical assets in `public/assets/img/`; ~450+ remote URLs remain |
+| Full Services/Hire mega tabs from reference | Partial | Representative tabs/links only; extend `extract-header-content.mjs` or manual JSON |
+| mn / bn-BD header copy | Stub | English JSON copied; not native-reviewed |
+| Phase 4: footer components + `footer.json` | Done | `src/components/layout/Footer*.tsx`, `SiteFooterLoader`, `scripts/extract-footer.mjs` |
+| Footer assets (social svg + office maps) | Done | `public/assets/img/{fb,tw,in,insta,yt}.svg`, `*-map.png` |
+| Footer + homepage sections | Partial | Footer done; hero live; remaining `HOME_SECTION_FILES` stubs |
+| Phase 5: hero section | Done | `HeroSection` + Swiper slider; `hero.json`; assets mirrored |
+| Phase 6: client logos | Done | `ClientLogosSection`, `client-logos.json`, 17 PNGs in `public/assets/img/clients/` |
+| Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
+
+## Next action
+
+**Phase 7+:** Company Overview (`about-intro`) and remaining homepage sections per `HOME_SECTION_FILES`—not started.
+
+## Session handoff — 2026-11-28 Phase 3
+
+- **Changed:** Header stack (`Header`, `ContactBar`, `DesktopNavigation`, `MegaMenu`, `MobileNavigation`, `LanguageSwitcher` re-export); enriched `navigation.json`; layout integrates header with PPR-safe `Suspense`.
+- **Tests:** `tsc`, `eslint` (script warnings cleared), `build` pass; HTTP 200 on `/en`, `/mn`, `/bn-BD` via `npm run start` (port 3001).
+- **Blockers:** Playwright not installed; browser console/hydration at multiple viewports not automated; Services/Hire industry megas not fully extracted.

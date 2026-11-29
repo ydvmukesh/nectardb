@@ -1,0 +1,515 @@
+{
+  "logo": {
+    "id": "footer-logo",
+    "src": "/assets/img/logo.svg",
+    "alt": "Hyperlink InfoSystem",
+    "width": 153,
+    "height": 50
+  },
+  "tagline": "Top IT Consulting Company Delivering Custom Innovative Solutions",
+  "socialHeading": "Social Media",
+  "socialBody": "Don't Miss To Follow Us On Our Social Networks Accounts.",
+  "socialLinks": [
+    {
+      "id": "fb",
+      "src": "/assets/img/fb.svg",
+      "alt": "facebook",
+      "href": "https://www.facebook.com/Hyperlink-infosystem-140449209446270/",
+      "width": 35,
+      "height": 35
+    },
+    {
+      "id": "tw",
+      "src": "/assets/img/tw.svg",
+      "alt": "twitter",
+      "href": "https://x.com/hyperlinkinfo",
+      "width": 35,
+      "height": 35
+    },
+    {
+      "id": "in",
+      "src": "/assets/img/in.svg",
+      "alt": "linkedin",
+      "href": "https://www.linkedin.com/company/hyperlinkinfosystem",
+      "width": 35,
+      "height": 35
+    },
+    {
+      "id": "insta",
+      "src": "/assets/img/insta.svg",
+      "alt": "instagram",
+      "href": "https://www.instagram.com/hyperlinkinfosystem_/",
+      "width": 35,
+      "height": 35
+    },
+    {
+      "id": "yt",
+      "src": "/assets/img/yt.svg",
+      "alt": "youtube",
+      "href": "https://www.youtube.com/channel/UC1-3xlMsMK-47ew6WfbLqsQ",
+      "width": 35,
+      "height": 35
+    }
+  ],
+  "linkColumns": [
+    {
+      "id": "footer-col-0",
+      "title": "About",
+      "links": [
+        {
+          "id": "footer-col-0-link-0",
+          "label": "Who We Are",
+          "href": "https://www.hyperlinkinfosystem.com/who-we-are.html"
+        },
+        {
+          "id": "footer-col-0-link-1",
+          "label": "Career",
+          "href": "https://www.hyperlinkinfosystem.com/career.html"
+        },
+        {
+          "id": "footer-col-0-link-2",
+          "label": "Events",
+          "href": "https://www.hyperlinkinfosystem.com/events.html"
+        },
+        {
+          "id": "footer-col-0-link-3",
+          "label": "Services",
+          "href": "https://www.hyperlinkinfosystem.com/services.html"
+        },
+        {
+          "id": "footer-col-0-link-4",
+          "label": "Industries",
+          "href": "https://www.hyperlinkinfosystem.com/industries"
+        },
+        {
+          "id": "footer-col-0-link-5",
+          "label": "Case Study",
+          "href": "https://www.hyperlinkinfosystem.com/case-study"
+        },
+        {
+          "id": "footer-col-0-link-6",
+          "label": "Portfolio",
+          "href": "https://www.hyperlinkinfosystem.com/our-portfolio"
+        },
+        {
+          "id": "footer-col-0-link-7",
+          "label": "Sitemap",
+          "href": "https://www.hyperlinkinfosystem.com/sitemap.html"
+        },
+        {
+          "id": "footer-col-0-link-8",
+          "label": "Contact Us",
+          "href": "https://www.hyperlinkinfosystem.com/contact.html"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-1",
+      "title": "Mobile App",
+      "links": [
+        {
+          "id": "footer-col-1-link-0",
+          "label": "Android Apps",
+          "href": "https://www.hyperlinkinfosystem.com/android-app-development-india.htm"
+        },
+        {
+          "id": "footer-col-1-link-1",
+          "label": "iPhone Apps",
+          "href": "https://www.hyperlinkinfosystem.com/iphone-application-development-india.htm"
+        },
+        {
+          "id": "footer-col-1-link-2",
+          "label": "Hybrid Apps",
+          "href": "https://www.hyperlinkinfosystem.com/hybrid-app-development"
+        },
+        {
+          "id": "footer-col-1-link-3",
+          "label": "Flutter",
+          "href": "https://www.hyperlinkinfosystem.com/flutter-app-development.htm"
+        },
+        {
+          "id": "footer-col-1-link-4",
+          "label": "React Native",
+          "href": "https://www.hyperlinkinfosystem.com/react-native-app-development.htm"
+        },
+        {
+          "id": "footer-col-1-link-5",
+          "label": "Kotlin",
+          "href": "https://www.hyperlinkinfosystem.com/kotlin-app-development.htm"
+        },
+        {
+          "id": "footer-col-1-link-6",
+          "label": "Ionic",
+          "href": "https://www.hyperlinkinfosystem.com/ionic-app-development.htm"
+        },
+        {
+          "id": "footer-col-1-link-7",
+          "label": "Swift",
+          "href": "https://www.hyperlinkinfosystem.com/swift-development"
+        },
+        {
+          "id": "footer-col-1-link-8",
+          "label": "Xamarin",
+          "href": "https://www.hyperlinkinfosystem.com/xamarin-app-development"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-2",
+      "title": "Web",
+      "links": [
+        {
+          "id": "footer-col-2-link-0",
+          "label": "PHP",
+          "href": "https://www.hyperlinkinfosystem.com/php-web-application-development.htm"
+        },
+        {
+          "id": "footer-col-2-link-1",
+          "label": "Java",
+          "href": "https://www.hyperlinkinfosystem.com/java-development-service.htm"
+        },
+        {
+          "id": "footer-col-2-link-2",
+          "label": "Python",
+          "href": "https://www.hyperlinkinfosystem.com/python-web-development.htm"
+        },
+        {
+          "id": "footer-col-2-link-3",
+          "label": "WordPress",
+          "href": "https://www.hyperlinkinfosystem.com/wordpress-development-india.htm"
+        },
+        {
+          "id": "footer-col-2-link-4",
+          "label": "Drupal",
+          "href": "https://www.hyperlinkinfosystem.com/drupal-development-india.htm"
+        },
+        {
+          "id": "footer-col-2-link-5",
+          "label": "Laravel",
+          "href": "https://www.hyperlinkinfosystem.com/laravel-development.htm"
+        },
+        {
+          "id": "footer-col-2-link-6",
+          "label": "CodeIgniter",
+          "href": "https://www.hyperlinkinfosystem.com/codeigniter-development.htm"
+        },
+        {
+          "id": "footer-col-2-link-7",
+          "label": "CakePHP",
+          "href": "https://www.hyperlinkinfosystem.com/cakephp-development-india.htm"
+        },
+        {
+          "id": "footer-col-2-link-8",
+          "label": "TypeScript",
+          "href": "https://www.hyperlinkinfosystem.com/typescript"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-3",
+      "title": "Ecommerce",
+      "links": [
+        {
+          "id": "footer-col-3-link-0",
+          "label": "Magento",
+          "href": "https://www.hyperlinkinfosystem.com/magento-development-india.htm"
+        },
+        {
+          "id": "footer-col-3-link-1",
+          "label": "Shopify",
+          "href": "https://www.hyperlinkinfosystem.com/shopify-development"
+        },
+        {
+          "id": "footer-col-3-link-2",
+          "label": "Ubercart",
+          "href": "https://www.hyperlinkinfosystem.com/ubercart-development-india.htm"
+        },
+        {
+          "id": "footer-col-3-link-3",
+          "label": "Prestashop",
+          "href": "https://www.hyperlinkinfosystem.com/prestashop.htm"
+        },
+        {
+          "id": "footer-col-3-link-4",
+          "label": "CS Cart",
+          "href": "https://www.hyperlinkinfosystem.com/cs-cart-development.htm"
+        },
+        {
+          "id": "footer-col-3-link-5",
+          "label": "VirtueMart",
+          "href": "https://www.hyperlinkinfosystem.com/virtuemart-development-india.htm"
+        },
+        {
+          "id": "footer-col-3-link-6",
+          "label": "BigCommerce",
+          "href": "https://www.hyperlinkinfosystem.com/bigcommerce.htm"
+        },
+        {
+          "id": "footer-col-3-link-7",
+          "label": "WooCommerce",
+          "href": "https://www.hyperlinkinfosystem.com/woocommerce-development"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-4",
+      "title": "AI & ML",
+      "links": [
+        {
+          "id": "footer-col-4-link-0",
+          "label": "Text to Speech",
+          "href": "https://www.hyperlinkinfosystem.com/text-to-speech"
+        },
+        {
+          "id": "footer-col-4-link-1",
+          "label": "Business Intelligence",
+          "href": "https://www.hyperlinkinfosystem.com/business-intelligence"
+        },
+        {
+          "id": "footer-col-4-link-2",
+          "label": "Data Forecasting",
+          "href": "https://www.hyperlinkinfosystem.com/data-forecasting"
+        },
+        {
+          "id": "footer-col-4-link-3",
+          "label": "Natural Language Processing",
+          "href": "https://www.hyperlinkinfosystem.com/natural-language-processing"
+        },
+        {
+          "id": "footer-col-4-link-4",
+          "label": "Data Analytics",
+          "href": "https://www.hyperlinkinfosystem.com/data-analytics"
+        },
+        {
+          "id": "footer-col-4-link-5",
+          "label": "Object Recognition",
+          "href": "https://www.hyperlinkinfosystem.com/object-recognition"
+        },
+        {
+          "id": "footer-col-4-link-6",
+          "label": "Sentimental Analysis",
+          "href": "https://www.hyperlinkinfosystem.com/sentimental-analysis"
+        },
+        {
+          "id": "footer-col-4-link-7",
+          "label": "Alexa Skills Development",
+          "href": "https://www.hyperlinkinfosystem.com/alexa-skills-development.htm"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-5",
+      "title": "Game",
+      "links": [
+        {
+          "id": "footer-col-5-link-0",
+          "label": "Unity 3D",
+          "href": "https://www.hyperlinkinfosystem.com/unity3d-game-development.htm"
+        },
+        {
+          "id": "footer-col-5-link-1",
+          "label": "Unreal Engine",
+          "href": "https://www.hyperlinkinfosystem.com/unreal-engine-game-development"
+        },
+        {
+          "id": "footer-col-5-link-2",
+          "label": "Augmented Reality",
+          "href": "https://www.hyperlinkinfosystem.com/augmented-reality-app-development-company.htm"
+        },
+        {
+          "id": "footer-col-5-link-3",
+          "label": "Virtual Reality",
+          "href": "https://www.hyperlinkinfosystem.com/virtual-reality-mobile-game-application-development-company-oculus-vr.htm"
+        },
+        {
+          "id": "footer-col-5-link-4",
+          "label": "Casual Games",
+          "href": "https://www.hyperlinkinfosystem.com/casual-game-development.htm"
+        },
+        {
+          "id": "footer-col-5-link-5",
+          "label": "Metaverse",
+          "href": "https://www.hyperlinkinfosystem.com/metaverse-development-company"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-6",
+      "title": "Blockchain",
+      "links": [
+        {
+          "id": "footer-col-6-link-0",
+          "label": "Wallet",
+          "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-wallet-development"
+        },
+        {
+          "id": "footer-col-6-link-1",
+          "label": "Exchange",
+          "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-exchange-development"
+        },
+        {
+          "id": "footer-col-6-link-2",
+          "label": "Ethereum",
+          "href": "https://www.hyperlinkinfosystem.com/ethereum-app-development.htm"
+        },
+        {
+          "id": "footer-col-6-link-3",
+          "label": "Hyperledger",
+          "href": "https://www.hyperlinkinfosystem.com/hyperledger-blockchain-development.htm"
+        },
+        {
+          "id": "footer-col-6-link-4",
+          "label": "Smart Contracts",
+          "href": "https://www.hyperlinkinfosystem.com/smart-contracts-development.htm"
+        },
+        {
+          "id": "footer-col-6-link-5",
+          "label": "Private Blockchains",
+          "href": "https://www.hyperlinkinfosystem.com/private-blockchain-development.htm"
+        },
+        {
+          "id": "footer-col-6-link-6",
+          "label": "NFT Marketplace",
+          "href": "https://www.hyperlinkinfosystem.com/nft-marketplace-development-company"
+        }
+      ]
+    },
+    {
+      "id": "footer-col-7",
+      "title": "Salesforce",
+      "links": [
+        {
+          "id": "footer-col-7-link-0",
+          "label": "Salesforce Development",
+          "href": "https://www.hyperlinkinfosystem.com/salesforce-development.htm"
+        },
+        {
+          "id": "footer-col-7-link-1",
+          "label": "Salesforce Consulting",
+          "href": "https://www.hyperlinkinfosystem.com/salesforce-consulting.htm"
+        },
+        {
+          "id": "footer-col-7-link-2",
+          "label": "Salesforce Implementation",
+          "href": "https://www.hyperlinkinfosystem.com/salesforce-implementation.htm"
+        }
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "id": "in",
+      "title": "INDIA (HQ)",
+      "address": "C-106/B, Ganesh Meridian, Opp. Gujarat High Court, S. G. Highway, Ahmedabad, Gujarat, 380061",
+      "phone": "+91 8000-161161",
+      "tel": "+918000161161",
+      "mapImage": {
+        "id": "map-in",
+        "src": "/assets/img/india-map.png",
+        "alt": "india",
+        "width": 125,
+        "height": 125
+      }
+    },
+    {
+      "id": "us",
+      "title": "Usa Office",
+      "address": "One World Trade Center, 285 Fulton Street suite 8500, New York, NY 10007, United States.",
+      "phone": "+1 (309)791-4105",
+      "tel": "+13097914105",
+      "mapImage": {
+        "id": "map-us",
+        "src": "/assets/img/usa-map.png",
+        "alt": "Usa Office",
+        "width": 125,
+        "height": 125
+      }
+    },
+    {
+      "id": "uk",
+      "title": "Uk Office",
+      "address": "Level 30, The Leadenhall Building, 122 Leadenhall Street, London EC3V 4AB",
+      "phone": "+44 20 3287 9060",
+      "tel": "+442032879060",
+      "mapImage": {
+        "id": "map-uk",
+        "src": "/assets/img/uk-map.png",
+        "alt": "Uk Office",
+        "width": 125,
+        "height": 125
+      }
+    },
+    {
+      "id": "ca",
+      "title": "Canada Office",
+      "address": "151 Yonge Street, 11th Floor, Toronto, Ontario, M5C 2W7, Canada",
+      "phone": "+1 (309)791-4105",
+      "tel": "+13097914105",
+      "mapImage": {
+        "id": "map-ca",
+        "src": "/assets/img/canada-map.png",
+        "alt": "Canada Office",
+        "width": 125,
+        "height": 125
+      }
+    }
+  ],
+  "quickLinks": {
+    "id": "quick-links",
+    "title": "Quick Links",
+    "links": [
+      {
+        "id": "quick-0",
+        "label": "Blogs",
+        "href": "https://www.hyperlinkinfosystem.com/blog.html"
+      },
+      {
+        "id": "quick-1",
+        "label": "Articles",
+        "href": "https://www.hyperlinkinfosystem.com/articles.html"
+      },
+      {
+        "id": "quick-2",
+        "label": "Contact Us",
+        "href": "https://www.hyperlinkinfosystem.com/contact.html"
+      },
+      {
+        "id": "quick-3",
+        "label": "Privacy Policy",
+        "href": "https://www.hyperlinkinfosystem.com/privacy-policy.html"
+      },
+      {
+        "id": "quick-4",
+        "label": "Cyber Security Policy",
+        "href": "https://www.hyperlinkinfosystem.com/assets/img/cyber-security-policy.pdf"
+      },
+      {
+        "id": "quick-5",
+        "label": "Sitemap",
+        "href": "https://www.hyperlinkinfosystem.com/sitemap.html"
+      },
+      {
+        "id": "quick-6",
+        "label": "Global",
+        "href": "https://www.hyperlinkinfosystem.com/global"
+      }
+    ]
+  },
+  "newsletter": {
+    "heading": "Subscribe To Our Newsletter",
+    "body": "Stay updated with latest technology trends.",
+    "placeholder": "Enter Your Email",
+    "submitLabel": "Submit",
+    "emailRequired": "Please enter your email",
+    "emailInvalid": "Please enter a valid email"
+  },
+  "copyright": {
+    "year": 2026,
+    "brand": {
+      "id": "brand",
+      "label": "Hyperlink InfoSystem",
+      "href": "https://www.hyperlinkinfosystem.com/"
+    },
+    "rightsSuffix": " | All Rights Reserved."
+  }
+}

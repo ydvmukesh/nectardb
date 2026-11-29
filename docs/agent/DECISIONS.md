@@ -1,0 +1,35 @@
+# Decision log
+
+| ID | Status | Decision | Reason / condition |
+|---|---|---|---|
+| D01 | User requirement | Next.js App Router, TypeScript, Tailwind v4 | Requested stack |
+| D02 | User requirement | Section-wise local JSON, three languages, future API readiness | Requested content architecture |
+| D03 | Recommended baseline | next-intl; en/mn/bn-BD prefixes; English default | Maintainable routing |
+| D04 | Recommended baseline | Server-first rendering and minimal client boundaries | Reduce client JS |
+| D05 | Recommended baseline | Typed server-side content loader | Decouple UI from source |
+| D06 | Updated 2026-11-28 | Playwright / manual checks for layout + interaction parity | High-fidelity QA, not pixel diff |
+| D07 | Pending confirmation | Mongolian Cyrillic; missing translation fallback | Await user copy/locale guidance |
+| D08 | Verified fact | Installed stack: Next 16.4.6, React 19.3.0, Tailwind 4.3.3 | `package.json` pins |
+| D09 | Done 2026-11-28 | `next-intl@4.16.2` + `src/proxy.ts` | Phase 2 |
+| D15 | Done 2026-11-28 | `localePrefix: "always"`; `/` → `/en` | Explicit three locale URLs |
+| D16 | Done 2026-11-28 | Home JSON one file per section; loader merges keys | Matches `HOME_SECTION_FILES` |
+| D17 | Done 2026-11-28 | `loadHomePageFromDisk` uses `"use cache"` + `cacheLife("max")` | Next 16 PPR + `cacheComponents` |
+| D10 | User requirement 2026-11-28 | High-fidelity Tailwind conversion; default spacing scale; limited arbitrary values | Supersedes pixel-perfect intent in early memory |
+| D11 | Phase 1 | Use npm `swiper@14` + client wrappers; no Swiper 11 CDN | Already in dependencies |
+| D12 | Phase 1 | No jQuery/Bootstrap/Parsley/AOS in production bundle | Replace with React + CSS |
+| D13 | Phase 1 | Newsletter UI without original `inquiry/subscribe` endpoint | Legal/ops boundary |
+| D14 | Done 2026-11-28 | Hero: omit `particles.js` overlay; CSS gradients + poster/video only | Performance / no new dependency; reference had decorative particles |
+| D26 | Done 2026-11-28 | `HeaderToneProvider` + hero phase drives header (`video` light nav, `slider` solid) | Mirrors `slider-active-bg` after 18s |
+| D27 | Done 2026-11-28 | Hero content in `src/data/en/home/hero.json`; `HomeHero` typed slides + video phase timer | English-only; API-ready shape |
+| D28 | Done 2026-11-28 | Swiper 14 `Autoplay` + `loop`; pause control for a11y (reference had no visible controls) | `prefers-reduced-motion` skips video phase |
+| D29 | Done 2026-11-28 | Client logos: server `ClientLogosSection` + client `ClientLogosSlider`; `Suspense` on homepage for PPR | Matches reference `swiper-client-logos` config |
+| D18 | Done 2026-11-28 | Header client boundary in `Header.tsx`; data via async `SiteHeaderLoader` | Sticky scroll, mobile drawer, hover megas |
+| D19 | Done 2026-11-28 | Desktop nav at Tailwind `xl` (1280px); mobile below | Differs from reference 1200px xl |
+| D20 | Done 2026-11-28 | `LanguageSwitcher` = `LocaleSwitcher`; mobile drawer + foundation page | Query preserved on locale change |
+| D21 | Done 2026-11-28 | Mega panel types: `about` \| `grid` \| `tabs` \| `simple` | Mirrors reference menu patterns |
+| D22 | Done 2026-11-28 | `navigation.json` shared between desktop/mobile via `children` | Single source for repeated items |
+| D23 | Done 2026-11-28 | UI icons via `@heroicons/react` (`24/outline`); brand/content imagery unchanged | `.cursor/rules/heroicons.mdc`, `AGENTS.md` |
+| D24 | Done 2026-11-28 | **English-only** content; `locales: ["en"]`, `localePrefix: "as-needed"`; removed mn/bn-BD data + switcher | User request 2026-11-28 |
+| D25 | Done 2026-11-28 | Footer from `footer.json`; layout components server + `NewsletterForm` client; no subscribe POST | Phase 4; D13 reinforced |
+
+New entries: date, ID, status, decision, alternatives, reason, affected files, evidence. Mark superseded decisions rather than silently deleting them.

@@ -1,0 +1,2305 @@
+{
+  "logo": {
+    "id": "logo",
+    "src": "/assets/img/logo.svg",
+    "alt": "hyperlink infosystem",
+    "width": 153,
+    "height": 50
+  },
+  "homeHref": "https://www.hyperlinkinfosystem.com/",
+  "contactLink": {
+    "id": "contact",
+    "label": "Contact Us",
+    "href": "https://www.hyperlinkinfosystem.com/contact.html"
+  },
+  "primaryCta": {
+    "id": "quote",
+    "label": "Get A Free Quote",
+    "href": "https://www.hyperlinkinfosystem.com/contact.html"
+  },
+  "mobilePhones": [
+    {
+      "id": "in",
+      "label": "+91 8000-161-161",
+      "tel": "+918000161161",
+      "flagSrc": "/assets/img/ind-flag.svg",
+      "flagAlt": "india"
+    },
+    {
+      "id": "us",
+      "label": "+1 (309)791-4105",
+      "tel": "+13097914105",
+      "flagSrc": "/assets/img/us-flag.svg",
+      "flagAlt": "usa"
+    },
+    {
+      "id": "uk",
+      "label": "+44 20 3287 9060",
+      "tel": "+442032879060",
+      "flagSrc": "/assets/img/uk-flag.svg",
+      "flagAlt": "uk"
+    }
+  ],
+  "mobileSocial": [
+    {
+      "id": "fb",
+      "src": "/assets/img/fb-icon.svg",
+      "alt": "facebook",
+      "href": "https://www.facebook.com/Hyperlink-infosystem-140449209446270/",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "tw",
+      "src": "/assets/img/tw-icon.svg",
+      "alt": "twitter",
+      "href": "https://twitter.com/hyperlinkinfo",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "insta",
+      "src": "/assets/img/insta-icon.svg",
+      "alt": "instagram",
+      "href": "https://www.instagram.com/hyperlink_infosystem/",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "in",
+      "src": "/assets/img/in-icon.svg",
+      "alt": "linkedin",
+      "href": "https://www.linkedin.com/company/hyperlinkinfosystem",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "yt",
+      "src": "/assets/img/yt-icon.svg",
+      "alt": "youtube",
+      "href": "https://www.youtube.com/channel/UC1-3xlMsMK-47ew6WfbLqsQ",
+      "width": 30,
+      "height": 30
+    },
+    {
+      "id": "tp",
+      "src": "/assets/img/tp-icon.svg",
+      "alt": "top app development companies",
+      "href": "https://topappdevelopmentcompanies.com/",
+      "width": 30,
+      "height": 30
+    }
+  ],
+  "items": [
+    {
+      "id": "about",
+      "label": "About Us",
+      "mega": {
+        "type": "about",
+        "sidebar": [
+          {
+            "id": "about-side-0",
+            "label": "Who We Are",
+            "href": "https://www.hyperlinkinfosystem.com/who-we-are.html",
+            "description": "Meet the trailblazers of\r\n                                                                tech."
+          },
+          {
+            "id": "about-side-1",
+            "label": "Services We Offer",
+            "href": "https://www.hyperlinkinfosystem.com/services.html",
+            "description": "Extensive portfolio of\r\n                                                                services."
+          },
+          {
+            "id": "about-side-2",
+            "label": "Industries We Serve",
+            "href": "https://www.hyperlinkinfosystem.com/industries",
+            "description": "Customizing industry\r\n                                                                solutions."
+          },
+          {
+            "id": "about-side-3",
+            "label": "What Our Client Says",
+            "href": "https://www.hyperlinkinfosystem.com/what-our-client-says",
+            "description": "Trusted Voices That Speak\r\n                                                                for Our Work."
+          },
+          {
+            "id": "about-side-4",
+            "label": "Career",
+            "href": "https://www.hyperlinkinfosystem.com/career.html",
+            "description": "Looking for a job? We got\r\n                                                                you!"
+          },
+          {
+            "id": "about-side-5",
+            "label": "Events",
+            "href": "https://www.hyperlinkinfosystem.com/events.html",
+            "description": "Glimpse of past events."
+          }
+        ],
+        "promoTitle": "We're the Top #1 IT Company Contributing towards a Smart World!",
+        "promoBody": "From websites to applications, along with the latest software technologies, we can make up all kinds of successful solutions.",
+        "emailLabel": "E-mail",
+        "email": "info@hyperlinkinfosystem.com",
+        "offices": [
+          {
+            "id": "in",
+            "label": "India Office",
+            "tel": "+918000161161",
+            "display": "+91 8000 161161",
+            "flagSrc": "/assets/img/ind-flag.svg",
+            "flagAlt": "india"
+          },
+          {
+            "id": "us",
+            "label": "USA Office",
+            "tel": "+13097914105",
+            "display": "+1 (309)791-4105",
+            "flagSrc": "/assets/img/us-flag.svg",
+            "flagAlt": "usa"
+          },
+          {
+            "id": "uk",
+            "label": "UK Office",
+            "tel": "+442032879060",
+            "display": "+44 20 3287 9060",
+            "flagSrc": "/assets/img/uk-flag.svg",
+            "flagAlt": "uk"
+          }
+        ],
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg"
+      },
+      "children": [
+        {
+          "id": "m-about-who",
+          "label": "Who We Are",
+          "href": "https://www.hyperlinkinfosystem.com/who-we-are.html"
+        },
+        {
+          "id": "m-about-ai",
+          "label": "AI",
+          "href": "https://www.hyperlinkinfosystem.com/artificial-intelligence.htm"
+        },
+        {
+          "id": "m-about-services",
+          "label": "Services",
+          "href": "https://www.hyperlinkinfosystem.com/services.html"
+        },
+        {
+          "id": "m-about-industries",
+          "label": "Industries We Serve",
+          "href": "https://www.hyperlinkinfosystem.com/industries"
+        },
+        {
+          "id": "m-about-testimonials",
+          "label": "What Our Client Says",
+          "href": "https://www.hyperlinkinfosystem.com/what-our-client-says"
+        },
+        {
+          "id": "m-about-career",
+          "label": "Career",
+          "href": "https://www.hyperlinkinfosystem.com/career.html"
+        },
+        {
+          "id": "m-about-events",
+          "label": "Events",
+          "href": "https://www.hyperlinkinfosystem.com/events.html"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "mega": {
+        "type": "grid",
+        "introTitle": "Top AI & ML Development Company | Custom AI Solutions",
+        "introBody": "AI & ML experts in Generative AI, LLMs, chatbots, predictive analytics, computer vision & MLOps.",
+        "links": [
+          {
+            "id": "ai-0",
+            "label": "AI Agent Development",
+            "href": "https://www.hyperlinkinfosystem.com/ai-agent-development",
+            "description": "Autonomous AI automation"
+          },
+          {
+            "id": "ai-1",
+            "label": "AI Integration",
+            "href": "https://www.hyperlinkinfosystem.com/ai-integration-services",
+            "description": "Seamless AI across your systems."
+          },
+          {
+            "id": "ai-2",
+            "label": "AI Staffing",
+            "href": "https://www.hyperlinkinfosystem.com/ai-staffing-agency",
+            "description": "Expert AI talent, on demand."
+          },
+          {
+            "id": "ai-3",
+            "label": "AI Consulting",
+            "href": "https://www.hyperlinkinfosystem.com/ai-consulting-services",
+            "description": "Strategic AI for business growth."
+          },
+          {
+            "id": "ai-4",
+            "label": "LLM Integration",
+            "href": "https://www.hyperlinkinfosystem.com/llm-integration-services",
+            "description": "Integrating LLMs into real workflows."
+          },
+          {
+            "id": "ai-5",
+            "label": "LLM Development",
+            "href": "https://www.hyperlinkinfosystem.com/large-language-model-development",
+            "description": "Custom large language model solutions."
+          },
+          {
+            "id": "ai-6",
+            "label": "Generative AI",
+            "href": "https://www.hyperlinkinfosystem.com/generative-ai",
+            "description": "Creative AI for smarter innovation."
+          },
+          {
+            "id": "ai-7",
+            "label": "Agentic AI Development",
+            "href": "https://www.hyperlinkinfosystem.com/agentic-ai-development",
+            "description": "Goal-driven AI with decision autonomy."
+          },
+          {
+            "id": "ai-8",
+            "label": "Enterprise AI Integration Services",
+            "href": "https://www.hyperlinkinfosystem.com/enterprise-ai-integration-services",
+            "description": "Scalable AI for enterprise systems."
+          },
+          {
+            "id": "ai-9",
+            "label": "AI Data Engineering Services",
+            "href": "https://www.hyperlinkinfosystem.com/ai-data-engineering",
+            "description": "Building strong foundations for AI."
+          },
+          {
+            "id": "ai-10",
+            "label": "Multimodal AI Development",
+            "href": "https://www.hyperlinkinfosystem.com/multimodal-ai-development",
+            "description": "AI that understands text & images"
+          },
+          {
+            "id": "ai-11",
+            "label": "AI Model Deployment & MLOps Services",
+            "href": "https://www.hyperlinkinfosystem.com/ai-model-deployment-mlops-services",
+            "description": "Secure deployment & lifecycle control"
+          }
+        ],
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg"
+      },
+      "children": [
+        {
+          "id": "m-ai-0",
+          "label": "AI Agent Development",
+          "href": "https://www.hyperlinkinfosystem.com/ai-agent-development"
+        },
+        {
+          "id": "m-ai-1",
+          "label": "AI Integration",
+          "href": "https://www.hyperlinkinfosystem.com/ai-integration-services"
+        },
+        {
+          "id": "m-ai-2",
+          "label": "AI Staffing",
+          "href": "https://www.hyperlinkinfosystem.com/ai-staffing-agency"
+        },
+        {
+          "id": "m-ai-3",
+          "label": "AI Consulting",
+          "href": "https://www.hyperlinkinfosystem.com/ai-consulting-services"
+        },
+        {
+          "id": "m-ai-4",
+          "label": "LLM Integration",
+          "href": "https://www.hyperlinkinfosystem.com/llm-integration-services"
+        },
+        {
+          "id": "m-ai-5",
+          "label": "LLM Development",
+          "href": "https://www.hyperlinkinfosystem.com/large-language-model-development"
+        },
+        {
+          "id": "m-ai-6",
+          "label": "Generative AI",
+          "href": "https://www.hyperlinkinfosystem.com/generative-ai"
+        },
+        {
+          "id": "m-ai-7",
+          "label": "Agentic AI Development",
+          "href": "https://www.hyperlinkinfosystem.com/agentic-ai-development"
+        },
+        {
+          "id": "m-ai-8",
+          "label": "Enterprise AI Integration Services",
+          "href": "https://www.hyperlinkinfosystem.com/enterprise-ai-integration-services"
+        },
+        {
+          "id": "m-ai-9",
+          "label": "AI Data Engineering Services",
+          "href": "https://www.hyperlinkinfosystem.com/ai-data-engineering"
+        },
+        {
+          "id": "m-ai-10",
+          "label": "Multimodal AI Development",
+          "href": "https://www.hyperlinkinfosystem.com/multimodal-ai-development"
+        },
+        {
+          "id": "m-ai-11",
+          "label": "AI Model Deployment & MLOps Services",
+          "href": "https://www.hyperlinkinfosystem.com/ai-model-deployment-mlops-services"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "mega": {
+        "type": "tabs",
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg",
+        "tabs": [
+          {
+            "id": "mobileapp",
+            "label": "Mobile App Development",
+            "title": "Top Mobile App Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/mobile-app-development.htm",
+            "links": [
+              {
+                "id": "svc-Mobileapptab-0",
+                "label": "Android App",
+                "href": "https://www.hyperlinkinfosystem.com/android-app-development-india.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-1",
+                "label": "iOS App",
+                "href": "https://www.hyperlinkinfosystem.com/iphone-application-development-india.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-2",
+                "label": "Hybrid App",
+                "href": "https://www.hyperlinkinfosystem.com/hybrid-app-development"
+              },
+              {
+                "id": "svc-Mobileapptab-3",
+                "label": "Flutter",
+                "href": "https://www.hyperlinkinfosystem.com/flutter-app-development.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-4",
+                "label": "React Native",
+                "href": "https://www.hyperlinkinfosystem.com/react-native-app-development.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-5",
+                "label": "Kotlin",
+                "href": "https://www.hyperlinkinfosystem.com/kotlin-app-development.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-6",
+                "label": "Ionic",
+                "href": "https://www.hyperlinkinfosystem.com/ionic-app-development.htm"
+              },
+              {
+                "id": "svc-Mobileapptab-7",
+                "label": "Swift",
+                "href": "https://www.hyperlinkinfosystem.com/swift-development"
+              },
+              {
+                "id": "svc-Mobileapptab-8",
+                "label": "Xamarin",
+                "href": "https://www.hyperlinkinfosystem.com/xamarin-app-development"
+              },
+              {
+                "id": "svc-Mobileapptab-9",
+                "label": "VisionOS",
+                "href": "https://www.hyperlinkinfosystem.com/apple-vision-pro-app-development"
+              }
+            ]
+          },
+          {
+            "id": "webdev",
+            "label": "Web And CMS Development",
+            "title": "Top Web and CMS Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/web-development.html",
+            "links": [
+              {
+                "id": "svc-Webdevtab-0",
+                "label": "PHP",
+                "href": "https://www.hyperlinkinfosystem.com/php-web-application-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-1",
+                "label": "WordPress",
+                "href": "https://www.hyperlinkinfosystem.com/wordpress-development-india.htm"
+              },
+              {
+                "id": "svc-Webdevtab-2",
+                "label": "Drupal",
+                "href": "https://www.hyperlinkinfosystem.com/drupal-development-india.htm"
+              },
+              {
+                "id": "svc-Webdevtab-3",
+                "label": "Laravel",
+                "href": "https://www.hyperlinkinfosystem.com/laravel-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-4",
+                "label": "ReactJs",
+                "href": "https://www.hyperlinkinfosystem.com/reactjs-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-5",
+                "label": "AngularJs",
+                "href": "https://www.hyperlinkinfosystem.com/angularjs-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-6",
+                "label": "NodeJs",
+                "href": "https://www.hyperlinkinfosystem.com/nodejs-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-7",
+                "label": "CodeIgniter",
+                "href": "https://www.hyperlinkinfosystem.com/codeigniter-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-8",
+                "label": "CakePHP",
+                "href": "https://www.hyperlinkinfosystem.com/cakephp-development-india.htm"
+              },
+              {
+                "id": "svc-Webdevtab-9",
+                "label": "Python",
+                "href": "https://www.hyperlinkinfosystem.com/python-web-development.htm"
+              },
+              {
+                "id": "svc-Webdevtab-10",
+                "label": "TypeScript",
+                "href": "https://www.hyperlinkinfosystem.com/typescript"
+              }
+            ]
+          },
+          {
+            "id": "ecommerce",
+            "label": "eCommerce Development",
+            "title": "Top eCommerce Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/ecommerce-development",
+            "links": [
+              {
+                "id": "svc-Ecommercetab-0",
+                "label": "Magento",
+                "href": "https://www.hyperlinkinfosystem.com/magento-development-india.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-1",
+                "label": "Bigcommerce",
+                "href": "https://www.hyperlinkinfosystem.com/bigcommerce.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-2",
+                "label": "Ubercart",
+                "href": "https://www.hyperlinkinfosystem.com/ubercart-development-india.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-3",
+                "label": "CSCart",
+                "href": "https://www.hyperlinkinfosystem.com/cs-cart-development.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-4",
+                "label": "Prestashop",
+                "href": "https://www.hyperlinkinfosystem.com/prestashop.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-5",
+                "label": "Virtuemart",
+                "href": "https://www.hyperlinkinfosystem.com/virtuemart-development-india.htm"
+              },
+              {
+                "id": "svc-Ecommercetab-6",
+                "label": "Shopify",
+                "href": "https://www.hyperlinkinfosystem.com/shopify-development"
+              },
+              {
+                "id": "svc-Ecommercetab-7",
+                "label": "WooCommerce",
+                "href": "https://www.hyperlinkinfosystem.com/woocommerce-development"
+              }
+            ]
+          },
+          {
+            "id": "blockchain",
+            "label": "Blockchain Development",
+            "title": "Top Blockchain Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/blockchain-development.htm",
+            "links": [
+              {
+                "id": "svc-Blockchaintab-0",
+                "label": "Wallet",
+                "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-wallet-development"
+              },
+              {
+                "id": "svc-Blockchaintab-1",
+                "label": "Exchange",
+                "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-exchange-development"
+              },
+              {
+                "id": "svc-Blockchaintab-2",
+                "label": "Ethereum",
+                "href": "https://www.hyperlinkinfosystem.com/ethereum-app-development.htm"
+              },
+              {
+                "id": "svc-Blockchaintab-3",
+                "label": "Hyperledger",
+                "href": "https://www.hyperlinkinfosystem.com/hyperledger-blockchain-development.htm"
+              },
+              {
+                "id": "svc-Blockchaintab-4",
+                "label": "Smart Contracts",
+                "href": "https://www.hyperlinkinfosystem.com/smart-contracts-development.htm"
+              },
+              {
+                "id": "svc-Blockchaintab-5",
+                "label": "Private Blockchain",
+                "href": "https://www.hyperlinkinfosystem.com/private-blockchain-development.htm"
+              },
+              {
+                "id": "svc-Blockchaintab-6",
+                "label": "NFT Marketplace",
+                "href": "https://www.hyperlinkinfosystem.com/nft-marketplace-development-company"
+              },
+              {
+                "id": "svc-Blockchaintab-7",
+                "label": "Blockchain Technology",
+                "href": "https://www.hyperlinkinfosystem.com/blockchain-technology.htm"
+              }
+            ]
+          },
+          {
+            "id": "game",
+            "label": "Game Development",
+            "title": "Top Game Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/game-development-company",
+            "links": [
+              {
+                "id": "svc-Gametab-0",
+                "label": "Unity 3D",
+                "href": "https://www.hyperlinkinfosystem.com/unity3d-game-development.htm"
+              },
+              {
+                "id": "svc-Gametab-1",
+                "label": "Metaverse",
+                "href": "https://www.hyperlinkinfosystem.com/metaverse-development-company"
+              },
+              {
+                "id": "svc-Gametab-2",
+                "label": "Unreal Engine",
+                "href": "https://www.hyperlinkinfosystem.com/unreal-engine-game-development"
+              },
+              {
+                "id": "svc-Gametab-3",
+                "label": "Augmented Reality",
+                "href": "https://www.hyperlinkinfosystem.com/augmented-reality-app-development-company.htm"
+              },
+              {
+                "id": "svc-Gametab-4",
+                "label": "Virtual Reality",
+                "href": "https://www.hyperlinkinfosystem.com/virtual-reality-mobile-game-application-development-company-oculus-vr.htm"
+              },
+              {
+                "id": "svc-Gametab-5",
+                "label": "Casual Games",
+                "href": "https://www.hyperlinkinfosystem.com/casual-game-development.htm"
+              }
+            ]
+          },
+          {
+            "id": "salesforce",
+            "label": "Salesforce Solutions",
+            "title": "Top Salesforce Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/salesforce-development.htm",
+            "links": [
+              {
+                "id": "svc-Salesforcetab-0",
+                "label": "Salesforce Consulting",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-consulting.htm"
+              },
+              {
+                "id": "svc-Salesforcetab-1",
+                "label": "Salesforce Implementation",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-implementation.htm"
+              },
+              {
+                "id": "svc-Salesforcetab-2",
+                "label": "Salesforce Lightning",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-lightning-development"
+              },
+              {
+                "id": "svc-Salesforcetab-3",
+                "label": "AppExchange",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-appexchange-development"
+              },
+              {
+                "id": "svc-Salesforcetab-4",
+                "label": "Sales Cloud",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-sales-cloud-development"
+              },
+              {
+                "id": "svc-Salesforcetab-5",
+                "label": "Marketing Cloud",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-marketing-cloud"
+              },
+              {
+                "id": "svc-Salesforcetab-6",
+                "label": "Commerce Cloud",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-commerce-cloud"
+              },
+              {
+                "id": "svc-Salesforcetab-7",
+                "label": "Financial Cloud",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-financial-cloud"
+              },
+              {
+                "id": "svc-Salesforcetab-8",
+                "label": "Pardot",
+                "href": "https://www.hyperlinkinfosystem.com/salesforce-pardot"
+              }
+            ]
+          },
+          {
+            "id": "aiml",
+            "label": "AI & ML",
+            "title": "Top AI & ML Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/artificial-intelligence.htm",
+            "links": [
+              {
+                "id": "svc-Aimltab-0",
+                "label": "Object Recognition",
+                "href": "https://www.hyperlinkinfosystem.com/object-recognition"
+              },
+              {
+                "id": "svc-Aimltab-1",
+                "label": "Text To Speech",
+                "href": "https://www.hyperlinkinfosystem.com/text-to-speech"
+              },
+              {
+                "id": "svc-Aimltab-2",
+                "label": "Business Intelligence",
+                "href": "https://www.hyperlinkinfosystem.com/business-intelligence"
+              },
+              {
+                "id": "svc-Aimltab-3",
+                "label": "Data Forecasting",
+                "href": "https://www.hyperlinkinfosystem.com/data-forecasting"
+              },
+              {
+                "id": "svc-Aimltab-4",
+                "label": "Natural Language Processing",
+                "href": "https://www.hyperlinkinfosystem.com/natural-language-processing"
+              },
+              {
+                "id": "svc-Aimltab-5",
+                "label": "Machine Learning",
+                "href": "https://www.hyperlinkinfosystem.com/artificial-intelligence-and-machine-learning"
+              },
+              {
+                "id": "svc-Aimltab-6",
+                "label": "Data Analytics",
+                "href": "https://www.hyperlinkinfosystem.com/data-analytics"
+              },
+              {
+                "id": "svc-Aimltab-7",
+                "label": "Recommendation Engine",
+                "href": "https://www.hyperlinkinfosystem.com/recommendation-engine"
+              },
+              {
+                "id": "svc-Aimltab-8",
+                "label": "Sentimental Analysis",
+                "href": "https://www.hyperlinkinfosystem.com/sentimental-analysis"
+              },
+              {
+                "id": "svc-Aimltab-9",
+                "label": "Conversational Ai",
+                "href": "https://www.hyperlinkinfosystem.com/conversational-ai"
+              },
+              {
+                "id": "svc-Aimltab-10",
+                "label": "Alexa Skills Development",
+                "href": "https://www.hyperlinkinfosystem.com/alexa-skills-development.htm"
+              }
+            ]
+          },
+          {
+            "id": "iot",
+            "label": "IoT & Embedded",
+            "title": "Top IoT Development Company",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/iot-development.htm",
+            "links": [
+              {
+                "id": "svc-iottab-0",
+                "label": "IoT App",
+                "href": "https://www.hyperlinkinfosystem.com/iot-app-development"
+              },
+              {
+                "id": "svc-iottab-1",
+                "label": "Embedded Software",
+                "href": "https://www.hyperlinkinfosystem.com/embedded-software"
+              },
+              {
+                "id": "svc-iottab-2",
+                "label": "IoT Hardware Prototyping",
+                "href": "https://www.hyperlinkinfosystem.com/iot-hardware-prototyping"
+              },
+              {
+                "id": "svc-iottab-3",
+                "label": "IoT Dashboard and Analytics",
+                "href": "https://www.hyperlinkinfosystem.com/iot-dashboard-and-analytics"
+              },
+              {
+                "id": "svc-iottab-4",
+                "label": "Smart Home - Home Automation",
+                "href": "https://www.hyperlinkinfosystem.com/smart-home-home-automation"
+              }
+            ]
+          },
+          {
+            "id": "devops",
+            "label": "Cloud Technologies",
+            "title": "Cloud Technologies",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/aws-services.htm",
+            "links": [
+              {
+                "id": "svc-DevOpstab-0",
+                "label": "AWS Cloud Services",
+                "href": "https://www.hyperlinkinfosystem.com/aws-services.htm"
+              },
+              {
+                "id": "svc-DevOpstab-1",
+                "label": "AWS Consulting",
+                "href": "https://www.hyperlinkinfosystem.com/aws-consulting-services"
+              },
+              {
+                "id": "svc-DevOpstab-2",
+                "label": "AWS Migration",
+                "href": "https://www.hyperlinkinfosystem.com/aws-migration-services"
+              },
+              {
+                "id": "svc-DevOpstab-3",
+                "label": "AWS Managed",
+                "href": "https://www.hyperlinkinfosystem.com/aws-managed-services"
+              },
+              {
+                "id": "svc-DevOpstab-4",
+                "label": "AWS Integration",
+                "href": "https://www.hyperlinkinfosystem.com/aws-integration-services"
+              },
+              {
+                "id": "svc-DevOpstab-5",
+                "label": "AWS Support And Maintenance",
+                "href": "https://www.hyperlinkinfosystem.com/aws-support-and-maintenance-services"
+              },
+              {
+                "id": "svc-DevOpstab-6",
+                "label": "Google Cloud Services",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-services"
+              },
+              {
+                "id": "svc-DevOpstab-7",
+                "label": "Google Cloud Consulting",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-consulting-services"
+              },
+              {
+                "id": "svc-DevOpstab-8",
+                "label": "Google Cloud Migration",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-migration-services"
+              },
+              {
+                "id": "svc-DevOpstab-9",
+                "label": "Google Cloud Support and Maintenance",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-support-and-maintenance-services"
+              },
+              {
+                "id": "svc-DevOpstab-10",
+                "label": "Google Cloud Managed",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-managed-services"
+              },
+              {
+                "id": "svc-DevOpstab-11",
+                "label": "Google Cloud Integration",
+                "href": "https://www.hyperlinkinfosystem.com/google-cloud-integration-services"
+              },
+              {
+                "id": "svc-DevOpstab-12",
+                "label": "Azure Cloud Services",
+                "href": "https://www.hyperlinkinfosystem.com/azure-cloud-services"
+              },
+              {
+                "id": "svc-DevOpstab-13",
+                "label": "Azure Consulting",
+                "href": "https://www.hyperlinkinfosystem.com/azure-consulting-services"
+              },
+              {
+                "id": "svc-DevOpstab-14",
+                "label": "Azure Migration",
+                "href": "https://www.hyperlinkinfosystem.com/azure-migration-services"
+              },
+              {
+                "id": "svc-DevOpstab-15",
+                "label": "Azure Support and Maintenance",
+                "href": "https://www.hyperlinkinfosystem.com/azure-support-and-maintenance-services"
+              },
+              {
+                "id": "svc-DevOpstab-16",
+                "label": "Azure Managed",
+                "href": "https://www.hyperlinkinfosystem.com/azure-managed-services"
+              },
+              {
+                "id": "svc-DevOpstab-17",
+                "label": "Azure Integration",
+                "href": "https://www.hyperlinkinfosystem.com/azure-integration-services"
+              },
+              {
+                "id": "svc-DevOpstab-18",
+                "label": "DevOps",
+                "href": "https://www.hyperlinkinfosystem.com/devops.htm"
+              }
+            ]
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "m-mobileapp",
+          "label": "Mobile App Development",
+          "href": "https://www.hyperlinkinfosystem.com/mobile-app-development.htm",
+          "children": [
+            {
+              "id": "m-svc-Mobileapptab-0",
+              "label": "Android App",
+              "href": "https://www.hyperlinkinfosystem.com/android-app-development-india.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-1",
+              "label": "iOS App",
+              "href": "https://www.hyperlinkinfosystem.com/iphone-application-development-india.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-2",
+              "label": "Hybrid App",
+              "href": "https://www.hyperlinkinfosystem.com/hybrid-app-development"
+            },
+            {
+              "id": "m-svc-Mobileapptab-3",
+              "label": "Flutter",
+              "href": "https://www.hyperlinkinfosystem.com/flutter-app-development.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-4",
+              "label": "React Native",
+              "href": "https://www.hyperlinkinfosystem.com/react-native-app-development.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-5",
+              "label": "Kotlin",
+              "href": "https://www.hyperlinkinfosystem.com/kotlin-app-development.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-6",
+              "label": "Ionic",
+              "href": "https://www.hyperlinkinfosystem.com/ionic-app-development.htm"
+            },
+            {
+              "id": "m-svc-Mobileapptab-7",
+              "label": "Swift",
+              "href": "https://www.hyperlinkinfosystem.com/swift-development"
+            },
+            {
+              "id": "m-svc-Mobileapptab-8",
+              "label": "Xamarin",
+              "href": "https://www.hyperlinkinfosystem.com/xamarin-app-development"
+            },
+            {
+              "id": "m-svc-Mobileapptab-9",
+              "label": "VisionOS",
+              "href": "https://www.hyperlinkinfosystem.com/apple-vision-pro-app-development"
+            }
+          ]
+        },
+        {
+          "id": "m-webdev",
+          "label": "Web And CMS Development",
+          "href": "https://www.hyperlinkinfosystem.com/web-development.html",
+          "children": [
+            {
+              "id": "m-svc-Webdevtab-0",
+              "label": "PHP",
+              "href": "https://www.hyperlinkinfosystem.com/php-web-application-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-1",
+              "label": "WordPress",
+              "href": "https://www.hyperlinkinfosystem.com/wordpress-development-india.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-2",
+              "label": "Drupal",
+              "href": "https://www.hyperlinkinfosystem.com/drupal-development-india.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-3",
+              "label": "Laravel",
+              "href": "https://www.hyperlinkinfosystem.com/laravel-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-4",
+              "label": "ReactJs",
+              "href": "https://www.hyperlinkinfosystem.com/reactjs-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-5",
+              "label": "AngularJs",
+              "href": "https://www.hyperlinkinfosystem.com/angularjs-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-6",
+              "label": "NodeJs",
+              "href": "https://www.hyperlinkinfosystem.com/nodejs-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-7",
+              "label": "CodeIgniter",
+              "href": "https://www.hyperlinkinfosystem.com/codeigniter-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-8",
+              "label": "CakePHP",
+              "href": "https://www.hyperlinkinfosystem.com/cakephp-development-india.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-9",
+              "label": "Python",
+              "href": "https://www.hyperlinkinfosystem.com/python-web-development.htm"
+            },
+            {
+              "id": "m-svc-Webdevtab-10",
+              "label": "TypeScript",
+              "href": "https://www.hyperlinkinfosystem.com/typescript"
+            }
+          ]
+        },
+        {
+          "id": "m-ecommerce",
+          "label": "eCommerce Development",
+          "href": "https://www.hyperlinkinfosystem.com/ecommerce-development",
+          "children": [
+            {
+              "id": "m-svc-Ecommercetab-0",
+              "label": "Magento",
+              "href": "https://www.hyperlinkinfosystem.com/magento-development-india.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-1",
+              "label": "Bigcommerce",
+              "href": "https://www.hyperlinkinfosystem.com/bigcommerce.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-2",
+              "label": "Ubercart",
+              "href": "https://www.hyperlinkinfosystem.com/ubercart-development-india.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-3",
+              "label": "CSCart",
+              "href": "https://www.hyperlinkinfosystem.com/cs-cart-development.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-4",
+              "label": "Prestashop",
+              "href": "https://www.hyperlinkinfosystem.com/prestashop.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-5",
+              "label": "Virtuemart",
+              "href": "https://www.hyperlinkinfosystem.com/virtuemart-development-india.htm"
+            },
+            {
+              "id": "m-svc-Ecommercetab-6",
+              "label": "Shopify",
+              "href": "https://www.hyperlinkinfosystem.com/shopify-development"
+            },
+            {
+              "id": "m-svc-Ecommercetab-7",
+              "label": "WooCommerce",
+              "href": "https://www.hyperlinkinfosystem.com/woocommerce-development"
+            }
+          ]
+        },
+        {
+          "id": "m-blockchain",
+          "label": "Blockchain Development",
+          "href": "https://www.hyperlinkinfosystem.com/blockchain-development.htm",
+          "children": [
+            {
+              "id": "m-svc-Blockchaintab-0",
+              "label": "Wallet",
+              "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-wallet-development"
+            },
+            {
+              "id": "m-svc-Blockchaintab-1",
+              "label": "Exchange",
+              "href": "https://www.hyperlinkinfosystem.com/cryptocurrency-exchange-development"
+            },
+            {
+              "id": "m-svc-Blockchaintab-2",
+              "label": "Ethereum",
+              "href": "https://www.hyperlinkinfosystem.com/ethereum-app-development.htm"
+            },
+            {
+              "id": "m-svc-Blockchaintab-3",
+              "label": "Hyperledger",
+              "href": "https://www.hyperlinkinfosystem.com/hyperledger-blockchain-development.htm"
+            },
+            {
+              "id": "m-svc-Blockchaintab-4",
+              "label": "Smart Contracts",
+              "href": "https://www.hyperlinkinfosystem.com/smart-contracts-development.htm"
+            },
+            {
+              "id": "m-svc-Blockchaintab-5",
+              "label": "Private Blockchain",
+              "href": "https://www.hyperlinkinfosystem.com/private-blockchain-development.htm"
+            },
+            {
+              "id": "m-svc-Blockchaintab-6",
+              "label": "NFT Marketplace",
+              "href": "https://www.hyperlinkinfosystem.com/nft-marketplace-development-company"
+            },
+            {
+              "id": "m-svc-Blockchaintab-7",
+              "label": "Blockchain Technology",
+              "href": "https://www.hyperlinkinfosystem.com/blockchain-technology.htm"
+            }
+          ]
+        },
+        {
+          "id": "m-game",
+          "label": "Game Development",
+          "href": "https://www.hyperlinkinfosystem.com/game-development-company",
+          "children": [
+            {
+              "id": "m-svc-Gametab-0",
+              "label": "Unity 3D",
+              "href": "https://www.hyperlinkinfosystem.com/unity3d-game-development.htm"
+            },
+            {
+              "id": "m-svc-Gametab-1",
+              "label": "Metaverse",
+              "href": "https://www.hyperlinkinfosystem.com/metaverse-development-company"
+            },
+            {
+              "id": "m-svc-Gametab-2",
+              "label": "Unreal Engine",
+              "href": "https://www.hyperlinkinfosystem.com/unreal-engine-game-development"
+            },
+            {
+              "id": "m-svc-Gametab-3",
+              "label": "Augmented Reality",
+              "href": "https://www.hyperlinkinfosystem.com/augmented-reality-app-development-company.htm"
+            },
+            {
+              "id": "m-svc-Gametab-4",
+              "label": "Virtual Reality",
+              "href": "https://www.hyperlinkinfosystem.com/virtual-reality-mobile-game-application-development-company-oculus-vr.htm"
+            },
+            {
+              "id": "m-svc-Gametab-5",
+              "label": "Casual Games",
+              "href": "https://www.hyperlinkinfosystem.com/casual-game-development.htm"
+            }
+          ]
+        },
+        {
+          "id": "m-salesforce",
+          "label": "Salesforce Solutions",
+          "href": "https://www.hyperlinkinfosystem.com/salesforce-development.htm",
+          "children": [
+            {
+              "id": "m-svc-Salesforcetab-0",
+              "label": "Salesforce Consulting",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-consulting.htm"
+            },
+            {
+              "id": "m-svc-Salesforcetab-1",
+              "label": "Salesforce Implementation",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-implementation.htm"
+            },
+            {
+              "id": "m-svc-Salesforcetab-2",
+              "label": "Salesforce Lightning",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-lightning-development"
+            },
+            {
+              "id": "m-svc-Salesforcetab-3",
+              "label": "AppExchange",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-appexchange-development"
+            },
+            {
+              "id": "m-svc-Salesforcetab-4",
+              "label": "Sales Cloud",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-sales-cloud-development"
+            },
+            {
+              "id": "m-svc-Salesforcetab-5",
+              "label": "Marketing Cloud",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-marketing-cloud"
+            },
+            {
+              "id": "m-svc-Salesforcetab-6",
+              "label": "Commerce Cloud",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-commerce-cloud"
+            },
+            {
+              "id": "m-svc-Salesforcetab-7",
+              "label": "Financial Cloud",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-financial-cloud"
+            },
+            {
+              "id": "m-svc-Salesforcetab-8",
+              "label": "Pardot",
+              "href": "https://www.hyperlinkinfosystem.com/salesforce-pardot"
+            }
+          ]
+        },
+        {
+          "id": "m-aiml",
+          "label": "AI & ML",
+          "href": "https://www.hyperlinkinfosystem.com/artificial-intelligence.htm",
+          "children": [
+            {
+              "id": "m-svc-Aimltab-0",
+              "label": "Object Recognition",
+              "href": "https://www.hyperlinkinfosystem.com/object-recognition"
+            },
+            {
+              "id": "m-svc-Aimltab-1",
+              "label": "Text To Speech",
+              "href": "https://www.hyperlinkinfosystem.com/text-to-speech"
+            },
+            {
+              "id": "m-svc-Aimltab-2",
+              "label": "Business Intelligence",
+              "href": "https://www.hyperlinkinfosystem.com/business-intelligence"
+            },
+            {
+              "id": "m-svc-Aimltab-3",
+              "label": "Data Forecasting",
+              "href": "https://www.hyperlinkinfosystem.com/data-forecasting"
+            },
+            {
+              "id": "m-svc-Aimltab-4",
+              "label": "Natural Language Processing",
+              "href": "https://www.hyperlinkinfosystem.com/natural-language-processing"
+            },
+            {
+              "id": "m-svc-Aimltab-5",
+              "label": "Machine Learning",
+              "href": "https://www.hyperlinkinfosystem.com/artificial-intelligence-and-machine-learning"
+            },
+            {
+              "id": "m-svc-Aimltab-6",
+              "label": "Data Analytics",
+              "href": "https://www.hyperlinkinfosystem.com/data-analytics"
+            },
+            {
+              "id": "m-svc-Aimltab-7",
+              "label": "Recommendation Engine",
+              "href": "https://www.hyperlinkinfosystem.com/recommendation-engine"
+            },
+            {
+              "id": "m-svc-Aimltab-8",
+              "label": "Sentimental Analysis",
+              "href": "https://www.hyperlinkinfosystem.com/sentimental-analysis"
+            },
+            {
+              "id": "m-svc-Aimltab-9",
+              "label": "Conversational Ai",
+              "href": "https://www.hyperlinkinfosystem.com/conversational-ai"
+            },
+            {
+              "id": "m-svc-Aimltab-10",
+              "label": "Alexa Skills Development",
+              "href": "https://www.hyperlinkinfosystem.com/alexa-skills-development.htm"
+            }
+          ]
+        },
+        {
+          "id": "m-iot",
+          "label": "IoT & Embedded",
+          "href": "https://www.hyperlinkinfosystem.com/iot-development.htm",
+          "children": [
+            {
+              "id": "m-svc-iottab-0",
+              "label": "IoT App",
+              "href": "https://www.hyperlinkinfosystem.com/iot-app-development"
+            },
+            {
+              "id": "m-svc-iottab-1",
+              "label": "Embedded Software",
+              "href": "https://www.hyperlinkinfosystem.com/embedded-software"
+            },
+            {
+              "id": "m-svc-iottab-2",
+              "label": "IoT Hardware Prototyping",
+              "href": "https://www.hyperlinkinfosystem.com/iot-hardware-prototyping"
+            },
+            {
+              "id": "m-svc-iottab-3",
+              "label": "IoT Dashboard and Analytics",
+              "href": "https://www.hyperlinkinfosystem.com/iot-dashboard-and-analytics"
+            },
+            {
+              "id": "m-svc-iottab-4",
+              "label": "Smart Home - Home Automation",
+              "href": "https://www.hyperlinkinfosystem.com/smart-home-home-automation"
+            }
+          ]
+        },
+        {
+          "id": "m-devops",
+          "label": "Cloud Technologies",
+          "href": "https://www.hyperlinkinfosystem.com/aws-services.htm",
+          "children": [
+            {
+              "id": "m-svc-DevOpstab-0",
+              "label": "AWS Cloud Services",
+              "href": "https://www.hyperlinkinfosystem.com/aws-services.htm"
+            },
+            {
+              "id": "m-svc-DevOpstab-1",
+              "label": "AWS Consulting",
+              "href": "https://www.hyperlinkinfosystem.com/aws-consulting-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-2",
+              "label": "AWS Migration",
+              "href": "https://www.hyperlinkinfosystem.com/aws-migration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-3",
+              "label": "AWS Managed",
+              "href": "https://www.hyperlinkinfosystem.com/aws-managed-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-4",
+              "label": "AWS Integration",
+              "href": "https://www.hyperlinkinfosystem.com/aws-integration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-5",
+              "label": "AWS Support And Maintenance",
+              "href": "https://www.hyperlinkinfosystem.com/aws-support-and-maintenance-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-6",
+              "label": "Google Cloud Services",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-7",
+              "label": "Google Cloud Consulting",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-consulting-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-8",
+              "label": "Google Cloud Migration",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-migration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-9",
+              "label": "Google Cloud Support and Maintenance",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-support-and-maintenance-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-10",
+              "label": "Google Cloud Managed",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-managed-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-11",
+              "label": "Google Cloud Integration",
+              "href": "https://www.hyperlinkinfosystem.com/google-cloud-integration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-12",
+              "label": "Azure Cloud Services",
+              "href": "https://www.hyperlinkinfosystem.com/azure-cloud-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-13",
+              "label": "Azure Consulting",
+              "href": "https://www.hyperlinkinfosystem.com/azure-consulting-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-14",
+              "label": "Azure Migration",
+              "href": "https://www.hyperlinkinfosystem.com/azure-migration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-15",
+              "label": "Azure Support and Maintenance",
+              "href": "https://www.hyperlinkinfosystem.com/azure-support-and-maintenance-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-16",
+              "label": "Azure Managed",
+              "href": "https://www.hyperlinkinfosystem.com/azure-managed-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-17",
+              "label": "Azure Integration",
+              "href": "https://www.hyperlinkinfosystem.com/azure-integration-services"
+            },
+            {
+              "id": "m-svc-DevOpstab-18",
+              "label": "DevOps",
+              "href": "https://www.hyperlinkinfosystem.com/devops.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "label": "Hire Resources",
+      "mega": {
+        "type": "tabs",
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg",
+        "tabs": [
+          {
+            "id": "hireapp",
+            "label": "Hire App Developers",
+            "sidebarDescription": "Code your destiny",
+            "title": "Hire App Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/app-developers-for-hire.htm",
+            "links": [
+              {
+                "id": "hire-hireapptab-0",
+                "label": "Hire Android Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-android-app-developer.htm"
+              },
+              {
+                "id": "hire-hireapptab-1",
+                "label": "Hire iOS Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-ios-developers"
+              },
+              {
+                "id": "hire-hireapptab-2",
+                "label": "Hire iPhone App Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-iphone-app-developer.htm"
+              },
+              {
+                "id": "hire-hireapptab-3",
+                "label": "Hire iPad Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-ipad-app-developer.htm"
+              },
+              {
+                "id": "hire-hireapptab-4",
+                "label": "Hire Flutter Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-flutter-developers"
+              },
+              {
+                "id": "hire-hireapptab-5",
+                "label": "Hire React Native Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-react-native-app-developers.htm"
+              },
+              {
+                "id": "hire-hireapptab-6",
+                "label": "Hire Swift Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-swift-developer"
+              },
+              {
+                "id": "hire-hireapptab-7",
+                "label": "Hire Ionic Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-ionic-developer"
+              },
+              {
+                "id": "hire-hireapptab-8",
+                "label": "Hire Kotlin Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-kotlin-developers.htm"
+              },
+              {
+                "id": "hire-hireapptab-9",
+                "label": "Hire Cross-platform Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-cross-platform-developer.htm"
+              },
+              {
+                "id": "hire-hireapptab-10",
+                "label": "Hire Dart Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-dart-developer"
+              },
+              {
+                "id": "hire-hireapptab-11",
+                "label": "Hire App Designers",
+                "href": "https://www.hyperlinkinfosystem.com/app-designers.htm"
+              }
+            ]
+          },
+          {
+            "id": "hirefront",
+            "label": "Hire Frontend Developers",
+            "sidebarDescription": "Curate pixel-perfect experiences",
+            "title": "Hire Frontend Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/hire-front-end-developers",
+            "links": [
+              {
+                "id": "hire-hirefronttab-0",
+                "label": "Hire AngularJS Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-angularjs-developers"
+              },
+              {
+                "id": "hire-hirefronttab-1",
+                "label": "Hire ReactJS Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-reactjs-developers"
+              },
+              {
+                "id": "hire-hirefronttab-2",
+                "label": "Hire Vue JS Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-vuejs-developers"
+              },
+              {
+                "id": "hire-hirefronttab-3",
+                "label": "Hire .NET Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-dot-net-developers"
+              },
+              {
+                "id": "hire-hirefronttab-4",
+                "label": "Hire Web App Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-web-app-developers"
+              },
+              {
+                "id": "hire-hirefronttab-5",
+                "label": "Hire Web Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-web-developers"
+              },
+              {
+                "id": "hire-hirefronttab-6",
+                "label": "Hire CakePHP Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-cakephp-developer"
+              },
+              {
+                "id": "hire-hirefronttab-7",
+                "label": "Hire Yii Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-yii-developers"
+              },
+              {
+                "id": "hire-hirefronttab-8",
+                "label": "Hire Scala Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-scala-developers.htm"
+              },
+              {
+                "id": "hire-hirefronttab-9",
+                "label": "Hire Zend Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-zend-developers.htm"
+              },
+              {
+                "id": "hire-hirefronttab-10",
+                "label": "Hire Drupal Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-drupal-developer.htm"
+              }
+            ]
+          },
+          {
+            "id": "hirebackend",
+            "label": "Hire Backend Developers",
+            "sidebarDescription": "Find geniuses beyond coding.",
+            "title": "Hire Backend Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/hire-backend-developers",
+            "links": [
+              {
+                "id": "hire-hirebackendtab-0",
+                "label": "Hire Java Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-java-developers"
+              },
+              {
+                "id": "hire-hirebackendtab-1",
+                "label": "Hire Laravel Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-laravel-developers.htm"
+              },
+              {
+                "id": "hire-hirebackendtab-2",
+                "label": "Hire Node.js Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-nodejs-developers"
+              },
+              {
+                "id": "hire-hirebackendtab-3",
+                "label": "Hire Django Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-django-developer"
+              },
+              {
+                "id": "hire-hirebackendtab-4",
+                "label": "Hire Python Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-python-developers.htm"
+              },
+              {
+                "id": "hire-hirebackendtab-5",
+                "label": "Hire Spring Boot Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-spring-boot-developers"
+              },
+              {
+                "id": "hire-hirebackendtab-6",
+                "label": "Hire PHP Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-php-developer.htm"
+              },
+              {
+                "id": "hire-hirebackendtab-7",
+                "label": "Hire Golang Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-golang-developers"
+              },
+              {
+                "id": "hire-hirebackendtab-8",
+                "label": "Hire Joomla Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-joomla-developer.htm"
+              },
+              {
+                "id": "hire-hirebackendtab-9",
+                "label": "Hire Full-stack Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-full-stack-developer"
+              },
+              {
+                "id": "hire-hirebackendtab-10",
+                "label": "Hire Codelgniter Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-codeigniter-developers.htm"
+              },
+              {
+                "id": "hire-hirebackendtab-11",
+                "label": "Hire ASP.NET Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-asp-dot-net-developers"
+              }
+            ]
+          },
+          {
+            "id": "hiregame",
+            "label": "Hire Game Developers",
+            "sidebarDescription": "Epic talents for epic visions",
+            "title": "Hire Game Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/hire-game-developers",
+            "links": [
+              {
+                "id": "hire-hiregametab-0",
+                "label": "Hire Metaverse Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-metaverse-developers"
+              },
+              {
+                "id": "hire-hiregametab-1",
+                "label": "Hire Unity 3D Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-unity-3d-developer.htm"
+              },
+              {
+                "id": "hire-hiregametab-2",
+                "label": "Hire Virtual Reality Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-virtual-reality-developers"
+              },
+              {
+                "id": "hire-hiregametab-3",
+                "label": "Hire Augmented Reality Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-augmented-reality-developers"
+              }
+            ]
+          },
+          {
+            "id": "hireecommerce",
+            "label": "Hire eCommerce Developers",
+            "sidebarDescription": "Find talents to create custom solutions",
+            "title": "Hire eCommerce Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/hire-ecommerce-developers",
+            "links": [
+              {
+                "id": "hire-hireecommercetab-0",
+                "label": "Hire Magento developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-magento-developer.htm"
+              },
+              {
+                "id": "hire-hireecommercetab-1",
+                "label": "Hire WordPress Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-wordpress-developer.htm"
+              },
+              {
+                "id": "hire-hireecommercetab-2",
+                "label": "Hire WooCommerce Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-woocommerce-developers"
+              },
+              {
+                "id": "hire-hireecommercetab-3",
+                "label": "Hire Shopify Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-shopify-developer"
+              }
+            ]
+          },
+          {
+            "id": "hireother",
+            "label": "Hire Dedicated Developers",
+            "sidebarDescription": "Your perfect match for special needs.",
+            "title": "Hire Dedicated Developers",
+            "description": "",
+            "href": "https://www.hyperlinkinfosystem.com/hire-dedicated-developers-india.htm",
+            "links": [
+              {
+                "id": "hire-hireothertab-0",
+                "label": "Hire IoT Solution Architect",
+                "href": "https://www.hyperlinkinfosystem.com/hire-iot-solution-architect"
+              },
+              {
+                "id": "hire-hireothertab-1",
+                "label": "Hire Data Scientists",
+                "href": "https://www.hyperlinkinfosystem.com/hire-data-scientist"
+              },
+              {
+                "id": "hire-hireothertab-2",
+                "label": "Hire NFT Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-nft-developers"
+              },
+              {
+                "id": "hire-hireothertab-3",
+                "label": "Hire Salesforce Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-salesforce-developers.htm"
+              },
+              {
+                "id": "hire-hireothertab-4",
+                "label": "Hire Blockchain Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-blockchain-developers.htm"
+              },
+              {
+                "id": "hire-hireothertab-5",
+                "label": "Hire Solidity Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-solidity-developer"
+              },
+              {
+                "id": "hire-hireothertab-6",
+                "label": "Hire Software Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-software-developers"
+              },
+              {
+                "id": "hire-hireothertab-7",
+                "label": "Hire UI/UX Designers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-ui-ux-designer"
+              },
+              {
+                "id": "hire-hireothertab-8",
+                "label": "Hire VisionOS Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-vision-os-developers"
+              },
+              {
+                "id": "hire-hireothertab-9",
+                "label": "Hire AI Developers",
+                "href": "https://www.hyperlinkinfosystem.com/hire-ai-developers"
+              }
+            ]
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "m-hireapp",
+          "label": "Hire App Developers",
+          "href": "https://www.hyperlinkinfosystem.com/app-developers-for-hire.htm",
+          "children": [
+            {
+              "id": "m-hire-hireapptab-0",
+              "label": "Hire Android Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-android-app-developer.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-1",
+              "label": "Hire iOS Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-ios-developers"
+            },
+            {
+              "id": "m-hire-hireapptab-2",
+              "label": "Hire iPhone App Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-iphone-app-developer.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-3",
+              "label": "Hire iPad Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-ipad-app-developer.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-4",
+              "label": "Hire Flutter Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-flutter-developers"
+            },
+            {
+              "id": "m-hire-hireapptab-5",
+              "label": "Hire React Native Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-react-native-app-developers.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-6",
+              "label": "Hire Swift Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-swift-developer"
+            },
+            {
+              "id": "m-hire-hireapptab-7",
+              "label": "Hire Ionic Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-ionic-developer"
+            },
+            {
+              "id": "m-hire-hireapptab-8",
+              "label": "Hire Kotlin Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-kotlin-developers.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-9",
+              "label": "Hire Cross-platform Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-cross-platform-developer.htm"
+            },
+            {
+              "id": "m-hire-hireapptab-10",
+              "label": "Hire Dart Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-dart-developer"
+            },
+            {
+              "id": "m-hire-hireapptab-11",
+              "label": "Hire App Designers",
+              "href": "https://www.hyperlinkinfosystem.com/app-designers.htm"
+            }
+          ]
+        },
+        {
+          "id": "m-hirefront",
+          "label": "Hire Frontend Developers",
+          "href": "https://www.hyperlinkinfosystem.com/hire-front-end-developers",
+          "children": [
+            {
+              "id": "m-hire-hirefronttab-0",
+              "label": "Hire AngularJS Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-angularjs-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-1",
+              "label": "Hire ReactJS Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-reactjs-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-2",
+              "label": "Hire Vue JS Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-vuejs-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-3",
+              "label": "Hire .NET Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-dot-net-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-4",
+              "label": "Hire Web App Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-web-app-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-5",
+              "label": "Hire Web Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-web-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-6",
+              "label": "Hire CakePHP Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-cakephp-developer"
+            },
+            {
+              "id": "m-hire-hirefronttab-7",
+              "label": "Hire Yii Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-yii-developers"
+            },
+            {
+              "id": "m-hire-hirefronttab-8",
+              "label": "Hire Scala Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-scala-developers.htm"
+            },
+            {
+              "id": "m-hire-hirefronttab-9",
+              "label": "Hire Zend Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-zend-developers.htm"
+            },
+            {
+              "id": "m-hire-hirefronttab-10",
+              "label": "Hire Drupal Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-drupal-developer.htm"
+            }
+          ]
+        },
+        {
+          "id": "m-hirebackend",
+          "label": "Hire Backend Developers",
+          "href": "https://www.hyperlinkinfosystem.com/hire-backend-developers",
+          "children": [
+            {
+              "id": "m-hire-hirebackendtab-0",
+              "label": "Hire Java Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-java-developers"
+            },
+            {
+              "id": "m-hire-hirebackendtab-1",
+              "label": "Hire Laravel Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-laravel-developers.htm"
+            },
+            {
+              "id": "m-hire-hirebackendtab-2",
+              "label": "Hire Node.js Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-nodejs-developers"
+            },
+            {
+              "id": "m-hire-hirebackendtab-3",
+              "label": "Hire Django Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-django-developer"
+            },
+            {
+              "id": "m-hire-hirebackendtab-4",
+              "label": "Hire Python Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-python-developers.htm"
+            },
+            {
+              "id": "m-hire-hirebackendtab-5",
+              "label": "Hire Spring Boot Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-spring-boot-developers"
+            },
+            {
+              "id": "m-hire-hirebackendtab-6",
+              "label": "Hire PHP Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-php-developer.htm"
+            },
+            {
+              "id": "m-hire-hirebackendtab-7",
+              "label": "Hire Golang Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-golang-developers"
+            },
+            {
+              "id": "m-hire-hirebackendtab-8",
+              "label": "Hire Joomla Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-joomla-developer.htm"
+            },
+            {
+              "id": "m-hire-hirebackendtab-9",
+              "label": "Hire Full-stack Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-full-stack-developer"
+            },
+            {
+              "id": "m-hire-hirebackendtab-10",
+              "label": "Hire Codelgniter Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-codeigniter-developers.htm"
+            },
+            {
+              "id": "m-hire-hirebackendtab-11",
+              "label": "Hire ASP.NET Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-asp-dot-net-developers"
+            }
+          ]
+        },
+        {
+          "id": "m-hiregame",
+          "label": "Hire Game Developers",
+          "href": "https://www.hyperlinkinfosystem.com/hire-game-developers",
+          "children": [
+            {
+              "id": "m-hire-hiregametab-0",
+              "label": "Hire Metaverse Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-metaverse-developers"
+            },
+            {
+              "id": "m-hire-hiregametab-1",
+              "label": "Hire Unity 3D Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-unity-3d-developer.htm"
+            },
+            {
+              "id": "m-hire-hiregametab-2",
+              "label": "Hire Virtual Reality Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-virtual-reality-developers"
+            },
+            {
+              "id": "m-hire-hiregametab-3",
+              "label": "Hire Augmented Reality Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-augmented-reality-developers"
+            }
+          ]
+        },
+        {
+          "id": "m-hireecommerce",
+          "label": "Hire eCommerce Developers",
+          "href": "https://www.hyperlinkinfosystem.com/hire-ecommerce-developers",
+          "children": [
+            {
+              "id": "m-hire-hireecommercetab-0",
+              "label": "Hire Magento developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-magento-developer.htm"
+            },
+            {
+              "id": "m-hire-hireecommercetab-1",
+              "label": "Hire WordPress Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-wordpress-developer.htm"
+            },
+            {
+              "id": "m-hire-hireecommercetab-2",
+              "label": "Hire WooCommerce Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-woocommerce-developers"
+            },
+            {
+              "id": "m-hire-hireecommercetab-3",
+              "label": "Hire Shopify Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-shopify-developer"
+            }
+          ]
+        },
+        {
+          "id": "m-hireother",
+          "label": "Hire Dedicated Developers",
+          "href": "https://www.hyperlinkinfosystem.com/hire-dedicated-developers-india.htm",
+          "children": [
+            {
+              "id": "m-hire-hireothertab-0",
+              "label": "Hire IoT Solution Architect",
+              "href": "https://www.hyperlinkinfosystem.com/hire-iot-solution-architect"
+            },
+            {
+              "id": "m-hire-hireothertab-1",
+              "label": "Hire Data Scientists",
+              "href": "https://www.hyperlinkinfosystem.com/hire-data-scientist"
+            },
+            {
+              "id": "m-hire-hireothertab-2",
+              "label": "Hire NFT Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-nft-developers"
+            },
+            {
+              "id": "m-hire-hireothertab-3",
+              "label": "Hire Salesforce Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-salesforce-developers.htm"
+            },
+            {
+              "id": "m-hire-hireothertab-4",
+              "label": "Hire Blockchain Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-blockchain-developers.htm"
+            },
+            {
+              "id": "m-hire-hireothertab-5",
+              "label": "Hire Solidity Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-solidity-developer"
+            },
+            {
+              "id": "m-hire-hireothertab-6",
+              "label": "Hire Software Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-software-developers"
+            },
+            {
+              "id": "m-hire-hireothertab-7",
+              "label": "Hire UI/UX Designers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-ui-ux-designer"
+            },
+            {
+              "id": "m-hire-hireothertab-8",
+              "label": "Hire VisionOS Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-vision-os-developers"
+            },
+            {
+              "id": "m-hire-hireothertab-9",
+              "label": "Hire AI Developers",
+              "href": "https://www.hyperlinkinfosystem.com/hire-ai-developers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "industries",
+      "label": "Industries",
+      "mega": {
+        "type": "grid",
+        "introTitle": "Top IT Company Rendering Industry Specific Solutions",
+        "introBody": "We cater to every booming industry and offer the best-in-class technology for all.",
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg",
+        "links": [
+          {
+            "id": "ind-0",
+            "label": "Education",
+            "href": "https://www.hyperlinkinfosystem.com/education-app-development.htm",
+            "description": "Building the future, one institution at a time."
+          },
+          {
+            "id": "ind-1",
+            "label": "Healthcare",
+            "href": "https://www.hyperlinkinfosystem.com/healthcare-app-development.htm",
+            "description": "Apps that care better, smarter, and faster."
+          },
+          {
+            "id": "ind-2",
+            "label": "Fintech",
+            "href": "https://www.hyperlinkinfosystem.com/app-development-for-finance-and-banking.htm",
+            "description": "Robust yet scalable tech solutions."
+          },
+          {
+            "id": "ind-3",
+            "label": "Real Estate",
+            "href": "https://www.hyperlinkinfosystem.com/real-estate",
+            "description": "Streamline your real estate business with us."
+          },
+          {
+            "id": "ind-4",
+            "label": "Retail",
+            "href": "https://www.hyperlinkinfosystem.com/retail-app-development.htm",
+            "description": "Retail revolution with omnichannel solutions."
+          },
+          {
+            "id": "ind-5",
+            "label": "Travel & Hospitality",
+            "href": "https://www.hyperlinkinfosystem.com/travel-app-development.htm",
+            "description": "Design exceptional travel experiences."
+          },
+          {
+            "id": "ind-6",
+            "label": "Logistics",
+            "href": "https://www.hyperlinkinfosystem.com/logistic-app-development.htm",
+            "description": "Optimize your Supply chain and thrive."
+          },
+          {
+            "id": "ind-7",
+            "label": "Food & Restaurant",
+            "href": "https://www.hyperlinkinfosystem.com/app-development-for-restaurant-and-food-services.htm",
+            "description": "Custom food and restaurant solutions."
+          },
+          {
+            "id": "ind-8",
+            "label": "Game",
+            "href": "https://www.hyperlinkinfosystem.com/gaming-app-development.htm",
+            "description": "Develop immersive gaming experiences."
+          },
+          {
+            "id": "ind-9",
+            "label": "Entertainment",
+            "href": "https://www.hyperlinkinfosystem.com/entertainment",
+            "description": "Crafting engaging apps for all."
+          },
+          {
+            "id": "ind-10",
+            "label": "On-Demand",
+            "href": "https://www.hyperlinkinfosystem.com/ondemand-app-development.htm",
+            "description": "Tap into the power of convenience with us."
+          },
+          {
+            "id": "ind-11",
+            "label": "Sports",
+            "href": "https://www.hyperlinkinfosystem.com/sports-app-development.htm",
+            "description": "From field to fans- on and off-field solutions."
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "m-ind-0",
+          "label": "Education",
+          "href": "https://www.hyperlinkinfosystem.com/education-app-development.htm"
+        },
+        {
+          "id": "m-ind-1",
+          "label": "Healthcare",
+          "href": "https://www.hyperlinkinfosystem.com/healthcare-app-development.htm"
+        },
+        {
+          "id": "m-ind-2",
+          "label": "Fintech",
+          "href": "https://www.hyperlinkinfosystem.com/app-development-for-finance-and-banking.htm"
+        },
+        {
+          "id": "m-ind-3",
+          "label": "Real Estate",
+          "href": "https://www.hyperlinkinfosystem.com/real-estate"
+        },
+        {
+          "id": "m-ind-4",
+          "label": "Retail",
+          "href": "https://www.hyperlinkinfosystem.com/retail-app-development.htm"
+        },
+        {
+          "id": "m-ind-5",
+          "label": "Travel & Hospitality",
+          "href": "https://www.hyperlinkinfosystem.com/travel-app-development.htm"
+        },
+        {
+          "id": "m-ind-6",
+          "label": "Logistics",
+          "href": "https://www.hyperlinkinfosystem.com/logistic-app-development.htm"
+        },
+        {
+          "id": "m-ind-7",
+          "label": "Food & Restaurant",
+          "href": "https://www.hyperlinkinfosystem.com/app-development-for-restaurant-and-food-services.htm"
+        },
+        {
+          "id": "m-ind-8",
+          "label": "Game",
+          "href": "https://www.hyperlinkinfosystem.com/gaming-app-development.htm"
+        },
+        {
+          "id": "m-ind-9",
+          "label": "Entertainment",
+          "href": "https://www.hyperlinkinfosystem.com/entertainment"
+        },
+        {
+          "id": "m-ind-10",
+          "label": "On-Demand",
+          "href": "https://www.hyperlinkinfosystem.com/ondemand-app-development.htm"
+        },
+        {
+          "id": "m-ind-11",
+          "label": "Sports",
+          "href": "https://www.hyperlinkinfosystem.com/sports-app-development.htm"
+        }
+      ]
+    },
+    {
+      "id": "case-study",
+      "label": "Case Study",
+      "href": "https://www.hyperlinkinfosystem.com/case-study"
+    },
+    {
+      "id": "resources",
+      "label": "Resources",
+      "mega": {
+        "type": "grid",
+        "introTitle": "Explore More",
+        "introBody": "We are so much more than your run-of-the-mill tech company, check out the latest & exclusive trends, discoveries, and success stories.",
+        "bannerHref": "https://www.hyperlinkinfosystem.com/contact.html",
+        "bannerImage": "/assets/img/header-right-banner.jpg",
+        "links": [
+          {
+            "id": "res-latest-blogs",
+            "label": "Latest Blogs",
+            "href": "https://www.hyperlinkinfosystem.com/blog.html",
+            "description": "Unpack the best of tech trends, and insights."
+          },
+          {
+            "id": "res-research",
+            "label": "Research",
+            "href": "https://www.hyperlinkinfosystem.com/research.html",
+            "description": "Discover brief insights and articles."
+          },
+          {
+            "id": "res-media-coverage",
+            "label": "Media Coverage",
+            "href": "https://www.hyperlinkinfosystem.com/media-coverage.html",
+            "description": "Making waves across every media platform."
+          },
+          {
+            "id": "res-press-release",
+            "label": "Press Release",
+            "href": "https://www.hyperlinkinfosystem.com/press-releases.html",
+            "description": "Explore our latest announcements."
+          },
+          {
+            "id": "res-tech-news",
+            "label": "Tech News",
+            "href": "https://www.hyperlinkinfosystem.com/technews.html",
+            "description": "Stay alert on latest tech happenings."
+          },
+          {
+            "id": "res-articles",
+            "label": "Articles",
+            "href": "https://www.hyperlinkinfosystem.com/articles.html",
+            "description": "Explore in-depth insights and knowledge."
+          },
+          {
+            "id": "res-whitepaper",
+            "label": "Whitepaper",
+            "href": "https://www.hyperlinkinfosystem.com/whitepaper.html",
+            "description": "Unveil in-depth and masterful insights."
+          },
+          {
+            "id": "res-podcast",
+            "label": "Podcast",
+            "href": "https://www.hyperlinkinfosystem.com/podcast",
+            "description": "Enjoy stimulating tech talks with field experts."
+          },
+          {
+            "id": "res-portfolio",
+            "label": "Portfolio",
+            "href": "https://www.hyperlinkinfosystem.com/our-portfolio/",
+            "description": "Witness our magic of technology & services."
+          },
+          {
+            "id": "res-download-brochure",
+            "label": "Download Brochure",
+            "href": "https://www.hyperlinkinfosystem.com/download-brochure",
+            "description": "Enjoy a glimpse of our capabilities."
+          }
+        ]
+      },
+      "children": [
+        {
+          "id": "res-latest-blogs",
+          "label": "Latest Blogs",
+          "href": "https://www.hyperlinkinfosystem.com/blog.html"
+        },
+        {
+          "id": "res-research",
+          "label": "Research",
+          "href": "https://www.hyperlinkinfosystem.com/research.html"
+        },
+        {
+          "id": "res-media-coverage",
+          "label": "Media Coverage",
+          "href": "https://www.hyperlinkinfosystem.com/media-coverage.html"
+        },
+        {
+          "id": "res-press-release",
+          "label": "Press Release",
+          "href": "https://www.hyperlinkinfosystem.com/press-releases.html"
+        },
+        {
+          "id": "res-tech-news",
+          "label": "Tech News",
+          "href": "https://www.hyperlinkinfosystem.com/technews.html"
+        },
+        {
+          "id": "res-articles",
+          "label": "Articles",
+          "href": "https://www.hyperlinkinfosystem.com/articles.html"
+        },
+        {
+          "id": "res-whitepaper",
+          "label": "Whitepaper",
+          "href": "https://www.hyperlinkinfosystem.com/whitepaper.html"
+        },
+        {
+          "id": "res-podcast",
+          "label": "Podcast",
+          "href": "https://www.hyperlinkinfosystem.com/podcast"
+        },
+        {
+          "id": "res-portfolio",
+          "label": "Portfolio",
+          "href": "https://www.hyperlinkinfosystem.com/our-portfolio/"
+        },
+        {
+          "id": "res-download-brochure",
+          "label": "Download Brochure",
+          "href": "https://www.hyperlinkinfosystem.com/download-brochure"
+        }
+      ]
+    }
+  ]
+}

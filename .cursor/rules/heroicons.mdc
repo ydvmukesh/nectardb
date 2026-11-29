@@ -1,0 +1,14 @@
+---
+description: Use Heroicons for UI icons in React components
+globs: src/**/*.tsx
+alwaysApply: true
+---
+
+# Icons — Heroicons
+
+- Use **`@heroicons/react`** for **UI chrome icons** (navigation, buttons, chevrons, menu open/close, form affordances, status).
+- Import from **`@heroicons/react/24/outline`** by default; use **`24/solid`** only when the reference clearly uses filled icons.
+- Size with Tailwind: typically `size-5` or `size-6`; set `aria-hidden` on decorative icons; pair with visible text or `sr-only` labels.
+- Set `className` for `text-brand`, `text-ink`, `text-white`, etc.—do not rely on hardcoded fill in SVGs.
+- **Do not replace** branded or content-driven artwork from JSON/reference: logos, country flags, social network marks, megamenu banners, client logos, awards, and similar stay as `next/image` / assets from the content layer.
+- Do not add other icon libraries (Font Awesome, Bootstrap Icons, inline mystery SVGs for UI) unless the user explicitly requests an exception.
