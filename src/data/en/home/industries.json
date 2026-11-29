@@ -1,6 +1,142 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "slides": []
+  "heading": "The Industry-Specific Software Development Expertise",
+  "body": "In this digital world, our IT team makes sure all the global businesses of almost every industry gets the digital solutions carted based on their custom requirement.",
+  "cta": {
+    "id": "industries-we-serve-cta",
+    "label": "Industries We Serve",
+    "href": "https://www.hyperlinkinfosystem.com/industries"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "slides": [
+    {
+      "id": "industry-0",
+      "title": "Retail &\nEcommerce",
+      "body": "Scale up your retail store to meet the growing demand of future consumers.",
+      "href": "https://www.hyperlinkinfosystem.com/retail-app-development.htm",
+      "image": {
+        "id": "industry-img-retail-ecommerce-jpg",
+        "src": "/assets/img/retail-ecommerce.jpg",
+        "alt": "retail and ecommerce",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-1",
+      "title": "Education &\ne-Learning",
+      "body": "Enhance the learning experience for global learners through tech-driven solutions.",
+      "href": "https://www.hyperlinkinfosystem.com/education-app-development.htm",
+      "image": {
+        "id": "industry-img-education-e-learning-jpg",
+        "src": "/assets/img/education-e-learning.jpg",
+        "alt": "education and e-learning",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-2",
+      "title": "Healthcare &\nFitness",
+      "body": "Leveraging smart technologies like AI, ML, IoT, and more to empower global health organizations.",
+      "href": "https://www.hyperlinkinfosystem.com/healthcare-app-development.htm",
+      "image": {
+        "id": "industry-img-healthcare-fitness-jpg",
+        "src": "/assets/img/healthcare-fitness.jpg",
+        "alt": "healthcare and fitness",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-3",
+      "title": "Logistics &\nDistribution",
+      "body": "Bring your logistic industry-specific development requirements to get unique customer-centric solutions.",
+      "href": "https://www.hyperlinkinfosystem.com/logistic-app-development.htm",
+      "image": {
+        "id": "industry-img-logistics-distribution-jpg",
+        "src": "/assets/img/logistics-distribution.jpg",
+        "alt": "logistics distribution",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-4",
+      "title": "Social Networking",
+      "body": "Build engaging and seasoned social media applications that can offer a unique user experience.",
+      "href": "https://www.hyperlinkinfosystem.com/social-media-app-development.htm",
+      "image": {
+        "id": "industry-img-social-networking-jpg",
+        "src": "/assets/img/social-networking.jpg",
+        "alt": "social networking",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-5",
+      "title": "Real\nEstate",
+      "body": "Get cutting-edge real-estate solutions designed specifically to meet your unique business requirements.",
+      "href": "https://www.hyperlinkinfosystem.com/real-estate",
+      "image": {
+        "id": "industry-img-real-estate-jpg",
+        "src": "/assets/img/real-estate.jpg",
+        "alt": "real estate",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-6",
+      "title": "Travel\n& Hospitality",
+      "body": "Deliver seamless travel experience along with seamless user experience with top-notch features.",
+      "href": "https://www.hyperlinkinfosystem.com/travel-app-development.htm",
+      "image": {
+        "id": "industry-img-travel-hospitality-jpg",
+        "src": "/assets/img/travel-hospitality.jpg",
+        "alt": "travel and hospitality",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-7",
+      "title": "Food\n& Restaurant",
+      "body": "Building innovative solutions for businesses belonging to food and restaurants that can help them scale up.",
+      "href": "https://www.hyperlinkinfosystem.com/app-development-for-restaurant-and-food-services.htm",
+      "image": {
+        "id": "industry-img-food-restaurant-jpg",
+        "src": "/assets/img/food-restaurant.jpg",
+        "alt": "food and restaurant",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-8",
+      "title": "On-Demand\n& Solutions",
+      "body": "Leveraging our development expertise to build astute on-demand solutions.",
+      "href": "https://www.hyperlinkinfosystem.com/ondemand-app-development.htm",
+      "image": {
+        "id": "industry-img-on-demand-solutions-jpg",
+        "src": "/assets/img/on-demand-solutions.jpg",
+        "alt": "on demand solutions",
+        "width": 461,
+        "height": 697
+      }
+    },
+    {
+      "id": "industry-9",
+      "title": "Gaming",
+      "body": "Integrating innovative tech stacks with our development expertise to build interactive gaming solutions.",
+      "href": "https://www.hyperlinkinfosystem.com/gaming-app-development.htm",
+      "image": {
+        "id": "industry-img-gaming-jpg",
+        "src": "/assets/img/gaming.jpg",
+        "alt": "gaming",
+        "width": 461,
+        "height": 697
+      }
+    }
+  ]
 }

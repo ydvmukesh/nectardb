@@ -1,7 +1,7 @@
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { HomeAboutIntro } from "@/types/content/home";
-import { HeroCta } from "./HeroCta";
+import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
 
 type CompanyOverviewIntroProps = {
   intro: HomeAboutIntro;
@@ -12,7 +12,7 @@ export function CompanyOverviewIntro({ intro }: CompanyOverviewIntroProps) {
   return (
     <div className="insight-block w-full overflow-x-clip">
       <Container className="p-tb-80">
-        <div className="grid grid-cols-12 items-center justify-between gap-0">
+        <div className="grid grid-cols-12 items-center justify-between sm:gap-14">
           <div className="col-span-12 mb-8 self-center lg:col-span-6 lg:mb-0 xl:col-span-6">
             <SectionHeading
               id="company-overview-heading"
@@ -28,8 +28,9 @@ export function CompanyOverviewIntro({ intro }: CompanyOverviewIntroProps) {
               </strong>
               {intro.paragraph.afterCompany}
             </p>
-            <HeroCta
-              cta={intro.cta}
+            <ArrowPillCta
+              label={intro.cta.label}
+              href={intro.cta.href}
               arrowSrc={intro.ctaArrowSrc}
               variant="dark"
             />

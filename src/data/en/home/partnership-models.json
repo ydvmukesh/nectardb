@@ -1,5 +1,29 @@
 {
-  "heading": "",
-  "body": "",
-  "cards": []
+  "heading": "Ways To Leverage Our Development Expertise",
+  "body": "Offering a wide range of partnership models to connect with us and leverage our development capabilities to achieve much-anticipated success.",
+  "exploreIconSrc": "/assets/img/explore-icon.svg",
+  "dotsPatternSrc": "/assets/img/dots-pattern.svg",
+  "cards": [
+    {
+      "id": "partnership-fixed-price",
+      "title": "Fixed Price\nModel",
+      "body": "The development team works with a predefined scope of work with its associated cost and a timeline.",
+      "href": "https://www.hyperlinkinfosystem.com/hire-dedicated-developers-india.htm",
+      "stripeClass": "color-stip-1"
+    },
+    {
+      "id": "partnership-hire-dedicated",
+      "title": "Hire Dedicated\nModel",
+      "body": "Hire a dedicated team of developers to work on your unique development requirements and pay them based on an hourly rate.",
+      "href": "https://www.hyperlinkinfosystem.com/hire-dedicated-developers-india.htm",
+      "stripeClass": "color-stip-2"
+    },
+    {
+      "id": "partnership-onsite",
+      "title": "Onsite\nModel",
+      "body": "Hire a team of developers on a contract basis to get additional temporary resources for on-site development support.",
+      "href": "https://www.hyperlinkinfosystem.com/hire-dedicated-developers-india.htm",
+      "stripeClass": "color-stip-3"
+    }
+  ]
 }

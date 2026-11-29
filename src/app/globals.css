@@ -51,29 +51,60 @@
   --breakpoint-nav: 1200px;
 }
 
-/** Reference type scale (rem) — scales with fluid root below 1320px. */
+/**
+ * Reference type scale (`reference/style.css` .title-h* / .desc).
+ * Mobile-first: smaller sizes below 1200px (reference max-width: 1199px rules).
+ */
 @utility text-desc {
   font-size: 1rem;
-  line-height: 2rem;
+  line-height: 1.625rem;
+
+  @media (min-width: 768px) {
+    line-height: 2rem;
+  }
 }
 
 @utility text-title-1 {
-  font-size: 4.5rem;
-  line-height: 1.1;
-}
-
-@utility text-title-4 {
   font-size: 2.25rem;
-  line-height: 1.15;
+  line-height: 1.1;
 
   @media (min-width: 768px) {
+    font-size: 3rem;
+  }
+
+  @media (min-width: 1200px) {
+    font-size: 4.5rem;
+  }
+}
+
+/** .title-h4 — 28px below 1200px, 42px at desktop */
+@utility text-title-4 {
+  font-size: 1.75rem;
+  line-height: 1.15;
+
+  @media (min-width: 1200px) {
     font-size: 2.625rem;
   }
 }
 
+/** .title-h5 — 24px below 1200px, 32px at desktop */
+@utility text-title-5 {
+  font-size: 1.5rem;
+  line-height: normal;
+
+  @media (min-width: 1200px) {
+    font-size: 2rem;
+  }
+}
+
+/** .title-h6 — 20px mobile, 22px tablet+ */
 @utility text-title-6 {
-  font-size: 1.375rem;
+  font-size: 1.25rem;
   line-height: 1.35;
+
+  @media (min-width: 768px) {
+    font-size: 1.375rem;
+  }
 }
 
 /** Mega menu center-column headings (About, Services tabs, AI grid). */

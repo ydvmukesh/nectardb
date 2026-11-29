@@ -1,5 +1,5 @@
 import type { HomeHireDevelopers } from "@/types/content/home";
-import { HeroCta } from "./HeroCta";
+import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
 
 type HireDevelopersSectionProps = {
   content: HomeHireDevelopers;
@@ -24,8 +24,9 @@ export function HireDevelopersSection({ content }: HireDevelopersSectionProps) {
         </h2>
         <p className="mb-4 text-desc text-white">{content.body}</p>
         <div>
-          <HeroCta
-            cta={content.cta}
+          <ArrowPillCta
+            label={content.cta.label}
+            href={content.cta.href}
             arrowSrc={content.ctaArrowSrc}
             variant="white"
             className="capitalize"

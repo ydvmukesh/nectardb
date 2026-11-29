@@ -4,7 +4,7 @@ import type {
   ContentImage,
   HeroSlide as HeroSlideContent,
 } from "@/types/content/home";
-import { HeroCta } from "./HeroCta";
+import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
 import { HeroPartners } from "./HeroPartners";
 
 const accentByTheme: Record<HeroSlideContent["theme"], string> = {
@@ -65,8 +65,9 @@ export function HeroSlide({
                 {slide.rankLine.after}
               </span>
             </p>
-            <HeroCta
-              cta={slide.cta}
+            <ArrowPillCta
+              label={slide.cta.label}
+              href={slide.cta.href}
               arrowSrc="/assets/img/arrow.svg"
               variant="dark"
             />

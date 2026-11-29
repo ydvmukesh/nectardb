@@ -180,6 +180,177 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid servicesSection tab");
     }
   }
+  const deliver = data.deliverProducts;
+  if (
+    !isRecord(deliver) ||
+    typeof deliver.heading !== "string" ||
+    typeof deliver.subheading !== "string" ||
+    !Array.isArray(deliver.categories)
+  ) {
+    throw new Error("Invalid deliverProducts section");
+  }
+  for (const category of deliver.categories) {
+    if (
+      !isRecord(category) ||
+      typeof category.id !== "string" ||
+      typeof category.number !== "string" ||
+      typeof category.title !== "string" ||
+      typeof category.cornerNumber !== "string" ||
+      !Array.isArray(category.tools)
+    ) {
+      throw new Error("Invalid deliverProducts category");
+    }
+    for (const tool of category.tools) {
+      if (
+        !isRecord(tool) ||
+        typeof tool.id !== "string" ||
+        typeof tool.name !== "string" ||
+        typeof tool.tag !== "string" ||
+        typeof tool.logoSrc !== "string" ||
+        typeof tool.scorePercent !== "number"
+      ) {
+        throw new Error("Invalid deliverProducts tool");
+      }
+    }
+  }
+  const aws = deliver.awsBanner;
+  if (aws !== null && (!isRecord(aws) || typeof aws.src !== "string")) {
+    throw new Error("Invalid deliverProducts awsBanner");
+  }
+  const awards = data.awards;
+  if (
+    !isRecord(awards) ||
+    typeof awards.heading !== "string" ||
+    typeof awards.body !== "string" ||
+    typeof awards.backgroundSrc !== "string" ||
+    !Array.isArray(awards.tiles)
+  ) {
+    throw new Error("Invalid awards section");
+  }
+  for (const tile of awards.tiles) {
+    if (!isRecord(tile) || typeof tile.id !== "string" || typeof tile.kind !== "string") {
+      throw new Error("Invalid awards tile");
+    }
+    if (tile.kind === "featured") {
+      if (typeof tile.title !== "string" || typeof tile.body !== "string") {
+        throw new Error("Invalid awards featured tile");
+      }
+    } else if (tile.kind === "badge") {
+      if (!isRecord(tile.image) || typeof tile.image.src !== "string") {
+        throw new Error("Invalid awards badge tile");
+      }
+    } else {
+      throw new Error("Invalid awards tile kind");
+    }
+  }
+  const digital = data.digitalTransform;
+  if (
+    !isRecord(digital) ||
+    typeof digital.heading !== "string" ||
+    typeof digital.body !== "string" ||
+    typeof digital.backgroundSrc !== "string" ||
+    typeof digital.prevArrowSrc !== "string" ||
+    typeof digital.nextArrowSrc !== "string" ||
+    typeof digital.nextCtaLabel !== "string" ||
+    !Array.isArray(digital.slides)
+  ) {
+    throw new Error("Invalid digitalTransform section");
+  }
+  for (const slide of digital.slides) {
+    if (
+      !isRecord(slide) ||
+      typeof slide.id !== "string" ||
+      typeof slide.title !== "string" ||
+      typeof slide.body !== "string" ||
+      !isRecord(slide.image) ||
+      typeof slide.image.src !== "string"
+    ) {
+      throw new Error("Invalid digitalTransform slide");
+    }
+  }
+  const process = data.process;
+  if (
+    !isRecord(process) ||
+    typeof process.heading !== "string" ||
+    typeof process.body !== "string" ||
+    typeof process.prevArrowSrc !== "string" ||
+    typeof process.nextArrowSrc !== "string" ||
+    !Array.isArray(process.steps)
+  ) {
+    throw new Error("Invalid process section");
+  }
+  for (const step of process.steps) {
+    if (
+      !isRecord(step) ||
+      typeof step.id !== "string" ||
+      typeof step.number !== "string" ||
+      typeof step.title !== "string" ||
+      typeof step.body !== "string" ||
+      typeof step.themeClass !== "string" ||
+      typeof step.slideBackgroundSrc !== "string"
+    ) {
+      throw new Error("Invalid process step");
+    }
+  }
+  const partnership = data.partnershipModels;
+  if (
+    !isRecord(partnership) ||
+    typeof partnership.heading !== "string" ||
+    typeof partnership.body !== "string" ||
+    typeof partnership.exploreIconSrc !== "string" ||
+    typeof partnership.dotsPatternSrc !== "string" ||
+    !Array.isArray(partnership.cards)
+  ) {
+    throw new Error("Invalid partnershipModels section");
+  }
+  for (const card of partnership.cards) {
+    if (
+      !isRecord(card) ||
+      typeof card.id !== "string" ||
+      typeof card.title !== "string" ||
+      typeof card.body !== "string" ||
+      typeof card.href !== "string" ||
+      typeof card.stripeClass !== "string"
+    ) {
+      throw new Error("Invalid partnershipModels card");
+    }
+  }
+
+  const industries = data.industries;
+  if (
+    !isRecord(industries) ||
+    typeof industries.heading !== "string" ||
+    typeof industries.body !== "string" ||
+    typeof industries.ctaArrowSrc !== "string" ||
+    !Array.isArray(industries.slides)
+  ) {
+    throw new Error("Invalid industries section");
+  }
+  if (industries.cta != null) {
+    if (
+      !isRecord(industries.cta) ||
+      typeof industries.cta.id !== "string" ||
+      typeof industries.cta.label !== "string" ||
+      typeof industries.cta.href !== "string"
+    ) {
+      throw new Error("Invalid industries cta");
+    }
+  }
+  for (const slide of industries.slides) {
+    if (
+      !isRecord(slide) ||
+      typeof slide.id !== "string" ||
+      typeof slide.title !== "string" ||
+      typeof slide.body !== "string" ||
+      typeof slide.href !== "string" ||
+      !isRecord(slide.image) ||
+      typeof slide.image.id !== "string" ||
+      typeof slide.image.src !== "string" ||
+      typeof slide.image.alt !== "string"
+    ) {
+      throw new Error("Invalid industries slide");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {

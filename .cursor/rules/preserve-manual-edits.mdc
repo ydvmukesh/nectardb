@@ -1,0 +1,14 @@
+---
+description: Do not revert or overwrite the user's manual local edits
+alwaysApply: true
+---
+
+When implementing phases, fixes, or refactors:
+
+1. **Read before write** — Open the target file and respect what is already there (including uncommitted or in-progress edits).
+2. **Minimal diff** — Change only lines required for the stated task. Do not “clean up” or realign files the user has been tuning by hand (e.g. `ServicesTabs.tsx`, `globals.css`, section spacing).
+3. **Extraction scripts** — Running `scripts/extract-*.mjs` overwrites JSON. Do not re-run on a file the user has edited manually unless they ask, or merge extracted output by hand.
+4. **No blind restore** — Do not replace whole components/CSS with reference ports if the user has diverged on purpose; port missing pieces only.
+5. **If unsure** — Ask, or describe what would change before overwriting a file the user is actively editing.
+
+The user's manual changes take precedence over reference parity or “complete phase” defaults unless they explicitly request a reset to reference.

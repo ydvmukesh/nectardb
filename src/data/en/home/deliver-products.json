@@ -1,5 +1,123 @@
 {
-  "heading": "",
-  "subheading": "",
-  "categories": []
+  "heading": "Deliver Products 10X Faster with Smarter Development",
+  "subheading": "Launch Your Minimum Viable Product in 15 Days with AI-Driven Expertise",
+  "categories": [
+    {
+      "id": "category-01",
+      "number": "01 · Productivity",
+      "title": "AI Productivity\nTools",
+      "cornerNumber": "01",
+      "tools": [
+        {
+          "id": "category-01-tool-0",
+          "name": "ChatGPT",
+          "tag": "OpenAI · General",
+          "logoSrc": "/assets/img/ai/chatgpt.png",
+          "scorePercent": 91
+        },
+        {
+          "id": "category-01-tool-1",
+          "name": "Claude",
+          "tag": "Anthropic · Reasoning",
+          "logoSrc": "/assets/img/ai/claude-ai.png",
+          "scorePercent": 87
+        },
+        {
+          "id": "category-01-tool-2",
+          "name": "Gemini",
+          "tag": "Google · Multimodal",
+          "logoSrc": "/assets/img/ai/gemini.png",
+          "scorePercent": 85
+        }
+      ]
+    },
+    {
+      "id": "category-02",
+      "number": "02 · Automation",
+      "title": "AI Automation\nTools",
+      "cornerNumber": "02",
+      "tools": [
+        {
+          "id": "category-02-tool-0",
+          "name": "Zapier AI",
+          "tag": "No-code · Actions",
+          "logoSrc": "/assets/img/ai/zapier.png",
+          "scorePercent": 91
+        },
+        {
+          "id": "category-02-tool-1",
+          "name": "n8n",
+          "tag": "Open-source · Flows",
+          "logoSrc": "/assets/img/ai/n8n.png",
+          "scorePercent": 82
+        },
+        {
+          "id": "category-02-tool-2",
+          "name": "LangChain",
+          "tag": "Agents · CrewAI",
+          "logoSrc": "/assets/img/ai/langchain.png",
+          "scorePercent": 83
+        }
+      ]
+    },
+    {
+      "id": "category-03",
+      "number": "03 · Coding",
+      "title": "AI-Powered\nCoding Assistants",
+      "cornerNumber": "03",
+      "tools": [
+        {
+          "id": "category-03-tool-0",
+          "name": "Cursor AI",
+          "tag": "IDE · Multi-model",
+          "logoSrc": "/assets/img/ai/cursor.png",
+          "scorePercent": 94
+        },
+        {
+          "id": "category-03-tool-1",
+          "name": "Copilot",
+          "tag": "GitHub · VS Code",
+          "logoSrc": "/assets/img/ai/github.png",
+          "scorePercent": 90
+        },
+        {
+          "id": "category-03-tool-2",
+          "name": "Claude Code",
+          "tag": "Anthropic · Terminal",
+          "logoSrc": "/assets/img/ai/claude-ai.png",
+          "scorePercent": 91
+        }
+      ]
+    },
+    {
+      "id": "category-04",
+      "number": "04 · Agents",
+      "title": "Agents\nfor MVPs",
+      "cornerNumber": "04",
+      "tools": [
+        {
+          "id": "category-04-tool-0",
+          "name": "Bolt",
+          "tag": "StackBlitz · Fullstack",
+          "logoSrc": "/assets/img/ai/bolt.png",
+          "scorePercent": 89
+        },
+        {
+          "id": "category-04-tool-1",
+          "name": "Vercel v0",
+          "tag": "UI · Deploy",
+          "logoSrc": "/assets/img/ai/vercel.png",
+          "scorePercent": 86
+        },
+        {
+          "id": "category-04-tool-2",
+          "name": "Lovable AI",
+          "tag": "GPT Engineer · SaaS",
+          "logoSrc": "/assets/img/ai/lovable.png",
+          "scorePercent": 87
+        }
+      ]
+    }
+  ],
+  "awsBanner": null
 }

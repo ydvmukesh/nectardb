@@ -1,6 +1,91 @@
 {
-  "heading": "",
-  "body": "",
-  "tiles": [],
+  "heading": "Acclaimed by Pioneers, Chosen by You!",
+  "body": "Hyperlink InfoSystem's trail of awards is an example of our championing excellence and innovations that emit volumes.",
+  "backgroundSrc": "/assets/img/awards-and-recognition.jpg",
+  "tiles": [
+    {
+      "id": "ranked-one",
+      "kind": "featured",
+      "title": "Ranked As #1",
+      "body": "Top App Development Company Since 2014"
+    },
+    {
+      "id": "award-badge-1",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-top-salesforce-company-png",
+        "src": "/assets/img/top-salesforce-company.png",
+        "alt": "top salesforce company",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-2",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-top-app-dev-company-png",
+        "src": "/assets/img/top-app-dev-company.png",
+        "alt": "top app development companies",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-3",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-topitcompanies-png",
+        "src": "/assets/img/topitcompanies.png",
+        "alt": "top it companies",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-4",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-top-software-developers-png",
+        "src": "/assets/img/top-software-developers.png",
+        "alt": "top software companies",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-5",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-app-development-companies-png",
+        "src": "/assets/img/app-development-companies.png",
+        "alt": "app development companies",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-6",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-top-app-development-companies-png",
+        "src": "/assets/img/top-app-development-companies.png",
+        "alt": "top app development companies",
+        "width": 120,
+        "height": 120
+      }
+    },
+    {
+      "id": "award-badge-7",
+      "kind": "badge",
+      "image": {
+        "id": "award-img-top-web-development-companies-png",
+        "src": "/assets/img/top-web-development-companies.png",
+        "alt": "top web development companies",
+        "width": 120,
+        "height": 120
+      }
+    }
+  ],
   "awsBanner": null
 }

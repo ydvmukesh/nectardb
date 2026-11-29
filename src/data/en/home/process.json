@@ -1,5 +1,56 @@
 {
-  "heading": "",
-  "body": "",
-  "steps": []
+  "heading": "Offering Exclusive Edge Following Custom Software Development Lifecycle",
+  "body": "Customizing and delivering cutting-edge solutions employing the custom software development lifecycle to help businesses meet their future demands",
+  "prevArrowSrc": "/assets/img/sn-prev-arrow.svg",
+  "nextArrowSrc": "/assets/img/sn-nxt-arrow.svg",
+  "steps": [
+    {
+      "id": "process-ideation",
+      "number": "01",
+      "title": "Ideation",
+      "body": "Brainstorm creative ideas to ideate them and come up with a plan to turn them into a successful smart solution.",
+      "themeClass": "requirement-gathering",
+      "slideBackgroundSrc": "/assets/img/requirement-gathering.jpg"
+    },
+    {
+      "id": "process-plan",
+      "number": "02",
+      "title": "Plan",
+      "body": "Define the project goals, create a timeline & milestones, and build a team based on your development requirements.",
+      "themeClass": "ui-ux-design",
+      "slideBackgroundSrc": "/assets/img/ui-ux-design.jpg"
+    },
+    {
+      "id": "process-design",
+      "number": "03",
+      "title": "Design",
+      "body": "Build interactive prototypes based on sketches and wireframes to illustrate and visualize the interface of the solution.",
+      "themeClass": "app-prototype",
+      "slideBackgroundSrc": "/assets/img/app-prototype.jpg"
+    },
+    {
+      "id": "process-implement",
+      "number": "04",
+      "title": "Implement",
+      "body": "Choose the most suited tools and technologies to build the product based on the defined timeline, project score, and more.",
+      "themeClass": "dedicated-developments",
+      "slideBackgroundSrc": "/assets/img/dedicated-developments.jpg"
+    },
+    {
+      "id": "process-test",
+      "number": "05",
+      "title": "Test",
+      "body": "Perform product testing through the best possible manual and automated testing methods to deploy thoroughly tested and bug-free solutions.",
+      "themeClass": "quality-assurance",
+      "slideBackgroundSrc": "/assets/img/quality-assurance.jpg"
+    },
+    {
+      "id": "process-deploy",
+      "number": "06",
+      "title": "Deploy",
+      "body": "Deployment and launching the product that meets all the predefined criteria to make it accessible to the target audience.",
+      "themeClass": "deployment",
+      "slideBackgroundSrc": "/assets/img/deployment.jpg"
+    }
+  ]
 }

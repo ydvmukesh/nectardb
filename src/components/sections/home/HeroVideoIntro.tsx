@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
 import type { HomeHero } from "@/types/content/home";
-import { HeroCta } from "./HeroCta";
+import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
 import { HeroPartners } from "./HeroPartners";
 import { HeroRotatingCategories } from "./HeroRotatingCategories";
 
@@ -43,8 +43,9 @@ export function HeroVideoIntro({ hero, show }: HeroVideoIntroProps) {
                 </span>
               </span>
             </p>
-            <HeroCta
-              cta={hero.cta}
+            <ArrowPillCta
+              label={hero.cta.label}
+              href={hero.cta.href}
               arrowSrc={hero.ctaArrowSrc}
               variant="white"
             />

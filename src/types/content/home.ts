@@ -235,47 +235,106 @@ export interface HomeServicesSection {
   tabs: HomeServiceTab[];
 }
 
+export interface HomeDeliverProductTool {
+  id: string;
+  name: string;
+  tag: string;
+  logoSrc: string;
+  scorePercent: number;
+}
+
+export interface HomeDeliverProductCategory {
+  id: string;
+  number: string;
+  title: string;
+  cornerNumber: string;
+  tools: HomeDeliverProductTool[];
+}
+
 export interface HomeDeliverProducts {
   heading: string;
   subheading: string;
-  categories: Array<{
-    id: string;
-    number: string;
-    title: string;
-    tools: Array<{ id: string; name: string; tag: string; logoSrc: string }>;
-  }>;
+  categories: HomeDeliverProductCategory[];
+  awsBanner: (ContentImage & { srcWebp?: string }) | null;
 }
+
+export type HomeAwardTile =
+  | {
+      id: string;
+      kind: "featured";
+      title: string;
+      body: string;
+    }
+  | {
+      id: string;
+      kind: "badge";
+      image: ContentImage;
+    };
 
 export interface HomeAwards {
   heading: string;
   body: string;
-  tiles: Array<{ id: string; title: string; body: string }>;
+  backgroundSrc: string;
+  tiles: HomeAwardTile[];
+  /** Unused on homepage (AWS banner lives under deliver products). */
   awsBanner: ContentImage | null;
 }
 
 export interface HomeDigitalTransform {
   heading: string;
   body: string;
+  backgroundSrc: string;
+  prevArrowSrc: string;
+  nextArrowSrc: string;
+  nextCtaLabel: string;
   slides: Array<{ id: string; title: string; body: string; image: ContentImage }>;
+}
+
+export interface HomeProcessStep {
+  id: string;
+  number: string;
+  title: string;
+  body: string;
+  themeClass: string;
+  slideBackgroundSrc: string;
 }
 
 export interface HomeProcess {
   heading: string;
   body: string;
-  steps: Array<{ id: string; number: string; title: string; body: string }>;
+  prevArrowSrc: string;
+  nextArrowSrc: string;
+  steps: HomeProcessStep[];
+}
+
+export interface HomePartnershipModelCard {
+  id: string;
+  title: string;
+  body: string;
+  href: string;
+  stripeClass: string;
 }
 
 export interface HomePartnershipModels {
   heading: string;
   body: string;
-  cards: Array<{ id: string; title: string; body: string; href: string }>;
+  exploreIconSrc: string;
+  dotsPatternSrc: string;
+  cards: HomePartnershipModelCard[];
 }
 
 export interface HomeIndustries {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  slides: Array<{ id: string; title: string; body: string; href: string; image: ContentImage }>;
+  ctaArrowSrc: string;
+  slides: Array<{
+    id: string;
+    title: string;
+    body: string;
+    href: string;
+    image: ContentImage;
+  }>;
 }
 
 export interface HomeCaseStudies {

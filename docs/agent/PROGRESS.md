@@ -24,11 +24,17 @@
 | Phase 7: company overview | Done | `CompanyOverviewSection`; `about-intro.json` + `about-stats.json` (en) |
 | Phase 8: hire dedicated developers | Done | `HireDevelopersSection`; `hire-developers.json` (en); wired in `CompanyAboutUsSection` |
 | Phase 9: all services (tabs) | Done | `ServicesSection`, `ServicesTabs`; `services-section.json`; 19 assets in `public/assets/img/services/` |
+| Phase 10: deliver products | Done | `DeliverProductsSection`, `DeliverProductsRings`; `deliver-products.json`; `scripts/extract-deliver-products.mjs`; AI logos + AWS banner in `public/assets/img/` |
+| Phase 11: awards | Done | `AwardsSection`; `awards.json`; `extract-awards-section.mjs`; badge PNGs + `awards-and-recognition.jpg` in `public/assets/img/` |
+| Phase 12: digital transform (EDT) | Done | `DigitalTransformSection`, `DigitalTransformSlider`; `digital-transform.json`; Swiper config from reference `custom.js`; assets in `public/assets/img/` |
+| Phase 13: process we follow | Done | `ProcessWeFollowSection`, `ProcessWeFollowSlider`; `process.json`; slide BGs + nav arrows in `public/assets/img/` |
+| Phase 14: partnership models | Done | `PartnershipModelsSection`; `partnership-models.json`; card hover CSS + `explore-icon.svg` / `dots-pattern.svg` |
+| Phase 15: industries we serve | Done | `IndustriesSection`, `IndustriesSlider`; `industries.json`; `extract-industries.mjs`; 10 industry JPGs; autoplay + `.industries-pag` |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Next:** Deliver Products (`deliver-products.json`) and remaining `HOME_SECTION_FILES` stubs.
+**Next:** Case studies (`caseStudies.json`) carousel and remaining `HOME_SECTION_FILES` stubs.
 
 ## Session handoff — 2026-11-28 Phase 3
 

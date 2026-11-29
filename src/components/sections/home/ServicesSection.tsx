@@ -1,7 +1,7 @@
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import type { HomeServicesSection } from "@/types/content/home";
-import { HeroCta } from "./HeroCta";
+import { ArrowPillCta } from "@/components/ui/ArrowPillCta";
 import { ServicesTabs } from "./ServicesTabs";
 
 type ServicesSectionProps = {
@@ -23,8 +23,9 @@ export function ServicesSection({ content }: ServicesSectionProps) {
           <div className="col-span-12 xl:col-span-6 2xl:col-span-5">
             <p className="mb-4 text-desc text-ink">{content.body}</p>
             {content.cta ? (
-              <HeroCta
-                cta={content.cta}
+              <ArrowPillCta
+                label={content.cta.label}
+                href={content.cta.href}
                 arrowSrc={content.ctaArrowSrc}
                 variant="dark"
               />

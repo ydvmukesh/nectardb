@@ -7,8 +7,14 @@ import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { ClientLogosSection } from "@/components/sections/home/ClientLogosSection";
+import { DigitalTransformSection } from "@/components/sections/home/DigitalTransformSection";
 import { CompanyOverviewSection } from "@/components/sections/home/CompanyOverviewSection";
 import { HeroSection } from "@/components/sections/home/HeroSection";
+import { AwardsSection } from "@/components/sections/home/AwardsSection";
+import { DeliverProductsSection } from "@/components/sections/home/DeliverProductsSection";
+import { IndustriesSection } from "@/components/sections/home/IndustriesSection";
+import { PartnershipModelsSection } from "@/components/sections/home/PartnershipModelsSection";
+import { ProcessWeFollowSection } from "@/components/sections/home/ProcessWeFollowSection";
 import { ServicesSection } from "@/components/sections/home/ServicesSection";
 
 type PageProps = {
@@ -55,6 +61,30 @@ export default async function HomePage({ params }: PageProps) {
         hireDevelopers={home.hireDevelopers}
       />
       <ServicesSection content={home.servicesSection} />
+      <DeliverProductsSection content={home.deliverProducts} />
+      <AwardsSection content={home.awards} />
+      <Suspense
+        fallback={
+          <section className="min-h-[24rem] w-full" aria-hidden />
+        }
+      >
+        <DigitalTransformSection content={home.digitalTransform} />
+      </Suspense>
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <ProcessWeFollowSection content={home.process} />
+      </Suspense>
+      <PartnershipModelsSection content={home.partnershipModels} />
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <IndustriesSection content={home.industries} />
+      </Suspense>
     </main>
   );
 }

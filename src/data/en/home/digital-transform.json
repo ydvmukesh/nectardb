@@ -1,5 +1,106 @@
 {
-  "heading": "",
-  "body": "",
-  "slides": []
+  "heading": "Delivering Excellence to Transform Businesses",
+  "body": "Are you wondering what sets us apart as the leading global IT development company? It's our unwavering commitment to our core values that truly make a difference.",
+  "backgroundSrc": "/assets/img/emp-digital-trans.png",
+  "prevArrowSrc": "/assets/img/arrow-left.svg",
+  "nextArrowSrc": "/assets/img/arrow.svg",
+  "nextCtaLabel": "Next",
+  "slides": [
+    {
+      "id": "edt-slide-0",
+      "title": "Data Backups",
+      "body": "We carefully maintain our client's project backups to make sure to minimize the chances of data misfortunes.",
+      "image": {
+        "id": "edt-img-data-backups-jpg",
+        "src": "/assets/img/data-backups.jpg",
+        "alt": "data backups",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-1",
+      "title": "Data Protection",
+      "body": "We apply best-in-class data security measures to provide top-tier security to your data and keep your project idea unique and confidential.",
+      "image": {
+        "id": "edt-img-data-protection-jpg",
+        "src": "/assets/img/data-protection.jpg",
+        "alt": "data protection",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-2",
+      "title": "Quality Deliverance",
+      "body": "We believe in delivering quality products to our clients by leveraging our development experience.",
+      "image": {
+        "id": "edt-img-quality-deliverance-jpg",
+        "src": "/assets/img/quality-deliverance.jpg",
+        "alt": "quality deliverance",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-3",
+      "title": "Enhancement",
+      "body": "Our technical team is always there to receive your suggestions and edits to deliver solutions that deliver the utmost satisfaction.",
+      "image": {
+        "id": "edt-img-enhancement-jpg",
+        "src": "/assets/img/enhancement.jpg",
+        "alt": "enhancement",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-4",
+      "title": "Client Centric Development",
+      "body": "We craft the client's needs on web, mobile, and blockchain to tailor the solutions and enhance the growth of the businesses.",
+      "image": {
+        "id": "edt-img-client-centric-development-jpg",
+        "src": "/assets/img/client-centric-development.jpg",
+        "alt": "client centric development",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-5",
+      "title": "Agile Development",
+      "body": "We follow the Agile Development process that helps us to deliver the project with utmost reliability and scalability.",
+      "image": {
+        "id": "edt-img-agile-development-jpg",
+        "src": "/assets/img/agile-development.jpg",
+        "alt": "agile development",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-6",
+      "title": "Dedicated Development Team",
+      "body": "Our skilled team makes sure to leverage their years of experience to their full potential to get the best out of the development requirements.",
+      "image": {
+        "id": "edt-img-dedicated-development-team-jpg",
+        "src": "/assets/img/dedicated-development-team.jpg",
+        "alt": "dedicated development team",
+        "width": 326,
+        "height": 216
+      }
+    },
+    {
+      "id": "edt-slide-7",
+      "title": "Excellent Support",
+      "body": "We are always there to assist our clients in every possible way to meet client's expectations and end needs.",
+      "image": {
+        "id": "edt-img-excellent-support-jpg",
+        "src": "/assets/img/excellent-support.jpg",
+        "alt": "excellent support",
+        "width": 326,
+        "height": 216
+      }
+    }
+  ]
 }
