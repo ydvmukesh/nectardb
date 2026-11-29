@@ -179,29 +179,60 @@ export interface HomeClientLogos {
 
 export interface HomeAboutIntro {
   heading: string;
-  body: string;
-  cta: ContentLink | null;
+  paragraph: {
+    beforeCompany: string;
+    companyName: string;
+    afterCompany: string;
+  };
+  cta: ContentLink;
+  ctaArrowSrc: string;
 }
 
+export interface HomeAboutStatItem {
+  id: string;
+  value: string;
+  label: string;
+  icon: ContentImage;
+}
+
+/** Phase 8 — hire card (`about-counter`) content. */
+export interface HomeHireDevelopers {
+  eyebrow: string;
+  heading: string;
+  body: string;
+  cta: ContentLink;
+  ctaArrowSrc: string;
+}
+
+/** @deprecated Use {@link HomeHireDevelopers} */
+export type HomeAboutHireBlock = HomeHireDevelopers;
+
 export interface HomeAboutStats {
-  stats: Array<{ id: string; value: string; label: string; iconSrc: string }>;
+  stats: HomeAboutStatItem[];
   banner: ContentImage | null;
-  hireCta: ContentLink | null;
   image: ContentImage | null;
+}
+
+export interface HomeServiceTab {
+  id: string;
+  themeClass: string;
+  titlePrimary: string;
+  titleSecondary: string;
+  icon: ContentImage;
+  tabBackgroundSrc: string;
+  panelTitle: string;
+  panelHref: string;
+  body: string;
+  linkColumns: ContentLink[][];
 }
 
 export interface HomeServicesSection {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  tabs: Array<{
-    id: string;
-    label: string;
-    title: string;
-    description: string;
-    href: string;
-    links: ContentLink[];
-  }>;
+  ctaArrowSrc: string;
+  panelBackgroundSrc: string;
+  tabs: HomeServiceTab[];
 }
 
 export interface HomeDeliverProducts {
@@ -385,6 +416,7 @@ export interface HomePageContent {
   clientLogos: HomeClientLogos;
   aboutIntro: HomeAboutIntro;
   aboutStats: HomeAboutStats;
+  hireDevelopers: HomeHireDevelopers;
   servicesSection: HomeServicesSection;
   deliverProducts: HomeDeliverProducts;
   awards: HomeAwards;

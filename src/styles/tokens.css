@@ -33,6 +33,7 @@
   --footer-edge: #202020;
 
   /* ── Layout (non-color) ── */
+  /** Fixed content column; fluid scaling applies to viewport/root only (see fluid-scale.css). */
   --layout-max-width: 1320px;
 
   /* ── Elevation ── */

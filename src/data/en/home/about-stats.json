@@ -1,6 +1,90 @@
 {
-  "stats": [],
-  "banner": null,
-  "hireCta": null,
-  "image": null
+  "image": {
+    "id": "about-us-photo",
+    "src": "/assets/img/about-us-2.jpg",
+    "alt": "Hyperlink InfoSystem team collaboration",
+    "width": 800,
+    "height": 900
+  },
+  "stats": [
+    {
+      "id": "years-experience",
+      "value": "14+",
+      "label": "Years of Experience",
+      "icon": {
+        "id": "years-of-experience-icn",
+        "src": "/assets/img/about/years-of-experience-icn.svg",
+        "alt": "years of experience",
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "mobile-apps",
+      "value": "4500+",
+      "label": "Mobile Apps Developed",
+      "icon": {
+        "id": "mobile-apps-developed-icn",
+        "src": "/assets/img/about/mobile-apps-developed-icn.svg",
+        "alt": "mobile apps developed",
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "websites",
+      "value": "2200+",
+      "label": "Websites Developed",
+      "icon": {
+        "id": "websites-developed-icn",
+        "src": "/assets/img/about/websites-developed-icn.svg",
+        "alt": "websites developed",
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "clutch-rating",
+      "value": "4.9",
+      "label": "Ratings on Clutch.co",
+      "icon": {
+        "id": "ratings-on-clutch-icn",
+        "src": "/assets/img/about/ratings-on-clutch-icn.svg",
+        "alt": "ratings on clutch",
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "app-downloads",
+      "value": "110M",
+      "label": "App Downloads",
+      "icon": {
+        "id": "app-downloads-icn",
+        "src": "/assets/img/about/app-downloads-icn.svg",
+        "alt": "app downloads",
+        "width": 55,
+        "height": 55
+      }
+    },
+    {
+      "id": "dedicated-developers",
+      "value": "1200+",
+      "label": "Dedicated Developers",
+      "icon": {
+        "id": "dedicated-developers-icn",
+        "src": "/assets/img/about/dedicated-developers-icn.svg",
+        "alt": "dedicated developers",
+        "width": 55,
+        "height": 55
+      }
+    }
+  ],
+  "banner": {
+    "id": "cmmi-ml3",
+    "src": "/assets/img/cmmi-ml3-banner.jpg",
+    "alt": "CMMI ML3 certification",
+    "width": 400,
+    "height": 160
+  }
 }

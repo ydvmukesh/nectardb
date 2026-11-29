@@ -52,7 +52,7 @@ export function NewsletterForm({ newsletter }: NewsletterFormProps) {
         <h5 id={`${formId}-heading`} className="sr-only">
           {newsletter.heading}
         </h5>
-        <div className="flex w-full flex-col gap-2 rounded-[14px] bg-footer p-[5px] sm:flex-row sm:items-stretch xl:w-[90%]">
+        <div className="flex w-full flex-col gap-2 rounded-[0.875rem] bg-footer p-[0.3125rem] sm:flex-row sm:items-stretch xl:w-[90%]">
           <label className="sr-only" htmlFor={`${formId}-email`}>
             {newsletter.placeholder}
           </label>
@@ -75,11 +75,11 @@ export function NewsletterForm({ newsletter }: NewsletterFormProps) {
             }}
             aria-invalid={Boolean(error)}
             aria-describedby={error ? errorId : undefined}
-            className="h-12 min-w-0 flex-1 border-0 bg-transparent px-3 text-base text-footer-foreground placeholder:text-sm placeholder:text-neutral-999 focus:ring-0 focus:outline-none sm:h-[60px] sm:px-4 sm:text-[15px]"
+            className="h-12 min-w-0 flex-1 border-0 bg-transparent px-3 text-base text-footer-foreground placeholder:text-sm placeholder:text-neutral-999 focus:ring-0 focus:outline-none sm:h-[3.75rem] sm:px-4 sm:text-sm"
           />
           <button
             type="submit"
-            className="h-12 w-full shrink-0 rounded-[14px] bg-accent px-4 text-center text-base font-medium text-accent-foreground transition-opacity hover:opacity-95 sm:h-[60px] sm:w-auto sm:min-w-[7.5rem] sm:text-[15px] sm:font-normal xl:w-[185px] xl:px-0"
+            className="h-12 w-full shrink-0 rounded-[0.875rem] bg-accent px-4 text-center text-base font-medium text-accent-foreground transition-opacity hover:opacity-95 sm:h-[3.75rem] sm:w-auto sm:min-w-[7.5rem] sm:text-sm sm:font-normal xl:w-[11.5625rem] xl:px-0"
           >
             {newsletter.submitLabel}
           </button>

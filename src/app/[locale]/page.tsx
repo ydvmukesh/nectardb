@@ -7,7 +7,9 @@ import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import { ClientLogosSection } from "@/components/sections/home/ClientLogosSection";
+import { CompanyOverviewSection } from "@/components/sections/home/CompanyOverviewSection";
 import { HeroSection } from "@/components/sections/home/HeroSection";
+import { ServicesSection } from "@/components/sections/home/ServicesSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -47,6 +49,12 @@ export default async function HomePage({ params }: PageProps) {
       >
         <ClientLogosSection content={home.clientLogos} />
       </Suspense>
+      <CompanyOverviewSection
+        intro={home.aboutIntro}
+        stats={home.aboutStats}
+        hireDevelopers={home.hireDevelopers}
+      />
+      <ServicesSection content={home.servicesSection} />
     </main>
   );
 }

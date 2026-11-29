@@ -1,5 +1,14 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null
+  "heading": "Top Mobile Application development, Software Development & IT Consulting Company, Building Smart Solutions For A Smarter World.",
+  "paragraph": {
+    "beforeCompany": "Founded in the year 2011, ",
+    "companyName": "Hyperlink InfoSystem",
+    "afterCompany": " is a leading Mobile App, Software Development and Web development company helping global businesses to bring digital transformation. Being a true technological companion, Hyperlink InfoSystem helps startups to enterprise-level businesses to be the industry leaders."
+  },
+  "cta": {
+    "id": "about-us",
+    "label": "About Us",
+    "href": "/who-we-are.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg"
 }

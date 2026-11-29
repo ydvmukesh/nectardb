@@ -39,7 +39,7 @@ export function HeroRotatingCategories({
   return (
     <span
       className={[
-        "hero-animate-txt inline-block h-11 overflow-hidden text-[2rem] font-bold leading-[1.5] text-accent",
+        "hero-animate-txt inline-block h-11 overflow-hidden text-3xl font-bold leading-normal text-accent",
         animating ? "hero-animate-txt-out" : "hero-animate-txt-in",
       ].join(" ")}
     >

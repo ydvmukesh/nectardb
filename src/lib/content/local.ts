@@ -41,6 +41,7 @@ export async function loadHomePageFromDisk(locale: AppLocale): Promise<HomePageC
     clientLogos: merged["client-logos"] as HomePageContent["clientLogos"],
     aboutIntro: merged["about-intro"] as HomePageContent["aboutIntro"],
     aboutStats: merged["about-stats"] as HomePageContent["aboutStats"],
+    hireDevelopers: merged["hire-developers"] as HomePageContent["hireDevelopers"],
     servicesSection: merged["services-section"] as HomePageContent["servicesSection"],
     deliverProducts: merged["deliver-products"] as HomePageContent["deliverProducts"],
     awards: merged.awards as HomePageContent["awards"],

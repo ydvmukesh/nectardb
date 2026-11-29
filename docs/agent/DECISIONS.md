@@ -23,6 +23,10 @@
 | D27 | Done 2026-11-28 | Hero content in `src/data/en/home/hero.json`; `HomeHero` typed slides + video phase timer | English-only; API-ready shape |
 | D28 | Done 2026-11-28 | Swiper 14 `Autoplay` + `loop`; pause control for a11y (reference had no visible controls) | `prefers-reduced-motion` skips video phase |
 | D29 | Done 2026-11-28 | Client logos: server `ClientLogosSection` + client `ClientLogosSlider`; `Suspense` on homepage for PPR | Matches reference `swiper-client-logos` config |
+| D31 | Done 2026-11-29 | Fluid REM from 768px (`100vw/82.5`, device ref 1320px); container fixed `--layout-max-width: 1320px`; px `@theme` breakpoints; no `transform: scale` / `zoom` | 1300/1320 user notes = viewport/device, not container width |
+| D32 | Done 2026-11-29 | Company overview = `insight-block` + `about-us` stats/banner; content in `about-intro` + `about-stats` JSON | Reference copy/stats in JSON; English-only `en` |
+| D33 | Done 2026-11-29 | Phase 8 hire card: `HireDevelopersSection` + `hire-developers.json`; composed inside `CompanyAboutUsSection` (reference has no standalone homepage block) | Matches `about-counter` in `reference/index.html` ~L1988–1996; CTA href = reference external URL |
+| D34 | Done 2026-11-29 | Phase 9 services: `ServicesSection` + client `ServicesTabs`; `services-section.json` from `extract-services-section.mjs`; tab/panel CSS in `reference-parity.css` | Reference `our-services` / Bootstrap tabs → React state; assets under `public/assets/img/services/` |
 | D18 | Done 2026-11-28 | Header client boundary in `Header.tsx`; data via async `SiteHeaderLoader` | Sticky scroll, mobile drawer, hover megas |
 | D19 | Done 2026-11-28 | Desktop nav at Tailwind `xl` (1280px); mobile below | Differs from reference 1200px xl |
 | D20 | Done 2026-11-28 | `LanguageSwitcher` = `LocaleSwitcher`; mobile drawer + foundation page | Query preserved on locale change |

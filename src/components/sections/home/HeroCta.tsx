@@ -18,14 +18,14 @@ export function HeroCta({
   const borderClass = isWhite ? "border-white" : "border-ink";
   const textClass = isWhite ? "text-white" : "text-ink";
   const hoverWidth = isWhite
-    ? "group-hover:w-[265px] motion-reduce:group-hover:w-[42px]"
-    : "group-hover:w-52 motion-reduce:group-hover:w-[42px]";
+    ? "group-hover:w-[16.5625rem] motion-reduce:group-hover:w-[2.625rem]"
+    : "group-hover:w-52 motion-reduce:group-hover:w-[2.625rem]";
 
   return (
     <a
       href={cta.href}
       className={[
-        "group relative inline-flex items-center py-2 pl-[25px] pr-0 text-lg font-normal",
+        "group relative inline-flex items-center py-2 pl-[1.5625rem] pr-0 text-lg font-normal",
         textClass,
         className,
       ]
@@ -35,7 +35,7 @@ export function HeroCta({
       <span
         aria-hidden
         className={[
-          "pointer-events-none absolute left-0 top-1/2 h-[42px] w-[42px] -translate-y-1/2 rounded-full border-2 transition-[width] duration-500 ease-in-out",
+          "pointer-events-none absolute left-0 top-1/2 h-[2.625rem] w-[2.625rem] -translate-y-1/2 rounded-full border-2 transition-[width] duration-500 ease-in-out",
           hoverWidth,
           borderClass,
         ].join(" ")}

@@ -1,5 +1,55 @@
 # Validation and regression log
 
+## 2026-11-29 — Phase 9 all services
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| Production build | **Pass** | `npm run build` |
+| Content extract | **Pass** | `node scripts/extract-services-section.mjs` → 8 tabs + links |
+| Assets | **Pass** | 19 files under `public/assets/img/services/` |
+| Playwright / viewports | **Not run** | Manual QA deferred |
+
+**Notes:** Client boundary only for tab switching (`ServicesTabs`). Panel bg uses single `panelBackgroundSrc` like reference default CSS (not per-tab swap).
+
+## 2026-11-29 — Phase 8 hire dedicated developers
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| Production build | **Pass** | `npm run build` |
+| Reference boundary | **Verified** | Only `about-counter` card in `reference/index.html` (no separate homepage section; no category grid on page body) |
+| Locales mn/bn-BD | **N/A** | English-only per D24 / `AGENTS.md` |
+| Multi-viewport / Playwright | **Not run** | Manual pass deferred |
+| Hire mega tabs | **Out of scope** | Header `hire-res-menu` only |
+
+**Notes:** Content in `src/data/en/home/hire-developers.json`; CTA uses reference external URL (not invented internal route).
+
+## 2026-11-29 — Phase 7 company overview
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` (after extract script cleanup) |
+| Production build | **Pass** | `npm run build` |
+| Assets | **Pass** | `public/assets/img/about-us-2.jpg`, `cmmi-ml3-banner.jpg`, 6 SVG icons in `about/` |
+| Locales mn/bn-BD | **N/A** | English-only (`routing.locales: ["en"]`) |
+| Multi-viewport / Playwright | **Not run** | Manual pass deferred |
+| AOS / counter animation | **Omitted** | Reference stats are static; no counter JS in slice |
+
+**Notes:** Hire card split to Phase 8 (`hire-developers.json`). Copy/stats are reference extract — rebrand separately.
+
+## 2026-11-29 — Global fluid REM scaling
+
+Environment: Windows; Tailwind `4.3.3`, Next `16.4.6`.
+
+| Check | Status | Command / evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| Production build | **Pass** | `npm run build` |
+| Multi-viewport / browser zoom matrix | **Not run** | Manual + Playwright deferred; see D31 / `src/styles/fluid-scale.css` for zoom caveat |
+
+**Notes:** Reference 1320px @ 16px via `100vw/82.5` from `768px`. Mobile `<768px` fixed `16px` root. Tailwind breakpoints pinned to px in `globals.css` `@theme`. Hero/footer arbitrary px converted to rem in touched components.
+
 ## 2026-11-28 — Phase 6 client logos
 
 Environment: Windows; `swiper@14.5.0`; English-only (`src/data/en`).

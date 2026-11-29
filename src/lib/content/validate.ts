@@ -19,6 +19,7 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
     "clientLogos",
     "aboutIntro",
     "aboutStats",
+    "hireDevelopers",
     "servicesSection",
     "deliverProducts",
     "awards",
@@ -109,6 +110,74 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       typeof item.alt !== "string"
     ) {
       throw new Error("Invalid client logo item");
+    }
+  }
+  const aboutIntro = data.aboutIntro;
+  if (
+    !isRecord(aboutIntro) ||
+    typeof aboutIntro.heading !== "string" ||
+    !isRecord(aboutIntro.paragraph) ||
+    typeof aboutIntro.paragraph.beforeCompany !== "string" ||
+    typeof aboutIntro.paragraph.companyName !== "string" ||
+    typeof aboutIntro.paragraph.afterCompany !== "string" ||
+    !isRecord(aboutIntro.cta) ||
+    typeof aboutIntro.ctaArrowSrc !== "string"
+  ) {
+    throw new Error("Invalid aboutIntro section");
+  }
+  const aboutStats = data.aboutStats;
+  if (!isRecord(aboutStats) || !Array.isArray(aboutStats.stats)) {
+    throw new Error("Invalid aboutStats section");
+  }
+  for (const stat of aboutStats.stats) {
+    if (
+      !isRecord(stat) ||
+      typeof stat.id !== "string" ||
+      typeof stat.value !== "string" ||
+      typeof stat.label !== "string" ||
+      !isRecord(stat.icon) ||
+      typeof stat.icon.src !== "string"
+    ) {
+      throw new Error("Invalid aboutStats item");
+    }
+  }
+  const hireDevelopers = data.hireDevelopers;
+  if (
+    !isRecord(hireDevelopers) ||
+    typeof hireDevelopers.eyebrow !== "string" ||
+    typeof hireDevelopers.heading !== "string" ||
+    typeof hireDevelopers.body !== "string" ||
+    !isRecord(hireDevelopers.cta) ||
+    typeof hireDevelopers.cta.id !== "string" ||
+    typeof hireDevelopers.cta.label !== "string" ||
+    typeof hireDevelopers.cta.href !== "string" ||
+    typeof hireDevelopers.ctaArrowSrc !== "string"
+  ) {
+    throw new Error("Invalid hireDevelopers section");
+  }
+  const services = data.servicesSection;
+  if (
+    !isRecord(services) ||
+    typeof services.heading !== "string" ||
+    typeof services.body !== "string" ||
+    typeof services.ctaArrowSrc !== "string" ||
+    typeof services.panelBackgroundSrc !== "string" ||
+    !Array.isArray(services.tabs)
+  ) {
+    throw new Error("Invalid servicesSection");
+  }
+  for (const tab of services.tabs) {
+    if (
+      !isRecord(tab) ||
+      typeof tab.id !== "string" ||
+      typeof tab.themeClass !== "string" ||
+      typeof tab.panelTitle !== "string" ||
+      typeof tab.panelHref !== "string" ||
+      typeof tab.body !== "string" ||
+      !isRecord(tab.icon) ||
+      !Array.isArray(tab.linkColumns)
+    ) {
+      throw new Error("Invalid servicesSection tab");
     }
   }
 }

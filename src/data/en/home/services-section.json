@@ -1,6 +1,399 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "tabs": []
+  "heading": "Amplifying Business Progress Through Smart Solutions",
+  "body": "Obtain robust software solutions, modernize systems, and leverage futuristic technologies for growth opportunities with the capabilities of a leading development company.",
+  "cta": {
+    "id": "explore-services",
+    "label": "Explore Services",
+    "href": "https://www.hyperlinkinfosystem.com/services.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "panelBackgroundSrc": "/assets/img/services/mobile-app-dev-serv-bg.jpg",
+  "tabs": [
+    {
+      "id": "mobile-app-development-tab",
+      "themeClass": "mobile-app-dev-tab",
+      "titlePrimary": "Mobile App",
+      "titleSecondary": "Development",
+      "icon": {
+        "id": "icon-mobile-app-development-tab",
+        "src": "/assets/img/services/mobile-app-development-services.svg",
+        "alt": "Mobile App",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/mobile-app-dev-tab.jpg",
+      "panelTitle": "Mobile App Development",
+      "panelHref": "https://www.hyperlinkinfosystem.com/mobile-app-development.htm",
+      "body": "We specialize in augmenting the mobile experience for users of different niches, industries, products, and more that can help businesses enhance their value with futuristic mobile applications.",
+      "linkColumns": [
+        [
+          {
+            "id": "mobile-app-development-tab-link-0",
+            "label": "Android App",
+            "href": "https://www.hyperlinkinfosystem.com/android-app-development-india.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-1",
+            "label": "iPhone App",
+            "href": "https://www.hyperlinkinfosystem.com/iphone-application-development-india.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-2",
+            "label": "Flutter",
+            "href": "https://www.hyperlinkinfosystem.com/flutter-app-development.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-3",
+            "label": "Swift",
+            "href": "https://www.hyperlinkinfosystem.com/swift-development"
+          }
+        ],
+        [
+          {
+            "id": "mobile-app-development-tab-link-4",
+            "label": "React Native",
+            "href": "https://www.hyperlinkinfosystem.com/react-native-app-development.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-5",
+            "label": "Kotlin",
+            "href": "https://www.hyperlinkinfosystem.com/kotlin-app-development.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-6",
+            "label": "Ionic",
+            "href": "https://www.hyperlinkinfosystem.com/ionic-app-development.htm"
+          },
+          {
+            "id": "mobile-app-development-tab-link-7",
+            "label": "Xamarin",
+            "href": "https://www.hyperlinkinfosystem.com/xamarin-app-development"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "website-development-tab",
+      "themeClass": "web-dev-tab",
+      "titlePrimary": "Website",
+      "titleSecondary": "Development",
+      "icon": {
+        "id": "icon-website-development-tab",
+        "src": "/assets/img/services/website-development-services.svg",
+        "alt": "Website",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/web-dev-tab.jpg",
+      "panelTitle": "Web Development",
+      "panelHref": "https://www.hyperlinkinfosystem.com/web-development.html",
+      "body": "Explore our web development expertise to maximize your web presence which can help you captivate the audience by delivering unparalleled web experience.",
+      "linkColumns": [
+        [
+          {
+            "id": "website-development-tab-link-0",
+            "label": "PHP",
+            "href": "https://www.hyperlinkinfosystem.com/php-web-application-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-1",
+            "label": "WordPress",
+            "href": "https://www.hyperlinkinfosystem.com/wordpress-development-india.htm"
+          },
+          {
+            "id": "website-development-tab-link-2",
+            "label": "Joomla",
+            "href": "https://www.hyperlinkinfosystem.com/joomla-website-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-3",
+            "label": "Drupal",
+            "href": "https://www.hyperlinkinfosystem.com/drupal-development-india.htm"
+          },
+          {
+            "id": "website-development-tab-link-4",
+            "label": "AngularJs",
+            "href": "https://www.hyperlinkinfosystem.com/angularjs-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-5",
+            "label": "NodeJs",
+            "href": "https://www.hyperlinkinfosystem.com/nodejs-development.htm"
+          }
+        ],
+        [
+          {
+            "id": "website-development-tab-link-6",
+            "label": "CodeIgniter",
+            "href": "https://www.hyperlinkinfosystem.com/codeigniter-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-7",
+            "label": "CakePHP",
+            "href": "https://www.hyperlinkinfosystem.com/cakephp-development-india.htm"
+          },
+          {
+            "id": "website-development-tab-link-8",
+            "label": "Laravel",
+            "href": "https://www.hyperlinkinfosystem.com/laravel-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-9",
+            "label": "ReactJs",
+            "href": "https://www.hyperlinkinfosystem.com/reactjs-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-10",
+            "label": "Python",
+            "href": "https://www.hyperlinkinfosystem.com/python-web-development.htm"
+          },
+          {
+            "id": "website-development-tab-link-11",
+            "label": "TypeScript",
+            "href": "https://www.hyperlinkinfosystem.com/typescript"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "ecommerce-development-tab",
+      "themeClass": "ecommerce-dev-tab",
+      "titlePrimary": "E-commerce",
+      "titleSecondary": "Development",
+      "icon": {
+        "id": "icon-ecommerce-development-tab",
+        "src": "/assets/img/services/e-commerce-development-services.svg",
+        "alt": "E-commerce",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/ecommerce-dev-tab.jpg",
+      "panelTitle": "eCommerce Development",
+      "panelHref": "https://www.hyperlinkinfosystem.com/ecommerce-development",
+      "body": "Delivering perfect and top-notch customer satisfaction through smoothly functioning, secure, and integrated e-commerce solutions that help businesses boost sales, expand user engagement, and enhance business ROI.",
+      "linkColumns": [
+        [
+          {
+            "id": "ecommerce-development-tab-link-0",
+            "label": "Magento",
+            "href": "https://www.hyperlinkinfosystem.com/magento-development-india.htm"
+          },
+          {
+            "id": "ecommerce-development-tab-link-1",
+            "label": "Bigcommerce",
+            "href": "https://www.hyperlinkinfosystem.com/bigcommerce.htm"
+          },
+          {
+            "id": "ecommerce-development-tab-link-2",
+            "label": "Ubercart",
+            "href": "https://www.hyperlinkinfosystem.com/ubercart-development-india.htm"
+          },
+          {
+            "id": "ecommerce-development-tab-link-3",
+            "label": "Prestashop",
+            "href": "https://www.hyperlinkinfosystem.com/prestashop.htm"
+          },
+          {
+            "id": "ecommerce-development-tab-link-4",
+            "label": "Virtuemart",
+            "href": "https://www.hyperlinkinfosystem.com/virtuemart-development-india.htm"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "blockchain-development-tab",
+      "themeClass": "blockchain-dev-tab",
+      "titlePrimary": "Blockchain",
+      "titleSecondary": "Development",
+      "icon": {
+        "id": "icon-blockchain-development-tab",
+        "src": "/assets/img/services/blockchain-development-services.svg",
+        "alt": "Blockchain",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/blockchain-dev-tab.jpg",
+      "panelTitle": "Blockchain Development",
+      "panelHref": "https://www.hyperlinkinfosystem.com/blockchain-development.htm",
+      "body": "Get the decentralized blockchain solution that can bring innovation through cutting-edge technologies to power up, revolutionize, and transform the business and operations.",
+      "linkColumns": [
+        [
+          {
+            "id": "blockchain-development-tab-link-0",
+            "label": "Ethereum",
+            "href": "https://www.hyperlinkinfosystem.com/ethereum-app-development.htm"
+          },
+          {
+            "id": "blockchain-development-tab-link-1",
+            "label": "Hyperledger",
+            "href": "https://www.hyperlinkinfosystem.com/hyperledger-blockchain-development.htm"
+          },
+          {
+            "id": "blockchain-development-tab-link-2",
+            "label": "Smart Contracts",
+            "href": "https://www.hyperlinkinfosystem.com/smart-contracts-development.htm"
+          },
+          {
+            "id": "blockchain-development-tab-link-3",
+            "label": "Private Blockchains",
+            "href": "https://www.hyperlinkinfosystem.com/private-blockchain-development.htm"
+          },
+          {
+            "id": "blockchain-development-tab-link-4",
+            "label": "NFT Marketplace",
+            "href": "https://www.hyperlinkinfosystem.com/nft-marketplace-development-company"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "game-development-tab",
+      "themeClass": "game-dev-tab",
+      "titlePrimary": "Game",
+      "titleSecondary": "Development",
+      "icon": {
+        "id": "icon-game-development-tab",
+        "src": "/assets/img/services/game-development-services.svg",
+        "alt": "Game",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/game-dev-tab.jpg",
+      "panelTitle": "Game Development",
+      "panelHref": "https://www.hyperlinkinfosystem.com/game-development-company",
+      "body": "Turn your simple game development requirements into amazing high-quality 2D & 3D interactive gaming solutions with stunning graphics, smooth gameplay, engaging storylines, and more!",
+      "linkColumns": [
+        [
+          {
+            "id": "game-development-tab-link-0",
+            "label": "Unity 3D",
+            "href": "https://www.hyperlinkinfosystem.com/unity3d-game-development.htm"
+          },
+          {
+            "id": "game-development-tab-link-1",
+            "label": "Augmented Reality",
+            "href": "https://www.hyperlinkinfosystem.com/augmented-reality-app-development-company.htm"
+          },
+          {
+            "id": "game-development-tab-link-2",
+            "label": "Virtual Reality",
+            "href": "https://www.hyperlinkinfosystem.com/virtual-reality-mobile-game-application-development-company-oculus-vr.htm"
+          },
+          {
+            "id": "game-development-tab-link-3",
+            "label": "Casual Games",
+            "href": "https://www.hyperlinkinfosystem.com/casual-game-development.htm"
+          },
+          {
+            "id": "game-development-tab-link-4",
+            "label": "Metaverse",
+            "href": "https://www.hyperlinkinfosystem.com/metaverse-development-company"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "salesforce-solutions-tab",
+      "themeClass": "salesforce-dev-tab",
+      "titlePrimary": "Salesforce",
+      "titleSecondary": "Solutions",
+      "icon": {
+        "id": "icon-salesforce-solutions-tab",
+        "src": "/assets/img/services/salesforce-development-services.svg",
+        "alt": "Salesforce",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/salesforce-dev-tab.jpg",
+      "panelTitle": "Salesforce Solution",
+      "panelHref": "https://www.hyperlinkinfosystem.com/salesforce-development.htm",
+      "body": "Unlock the full potential of the Salesforce development that enables the business to address all the business complications and streamline the business operations with intelligence.",
+      "linkColumns": [
+        [
+          {
+            "id": "salesforce-solutions-tab-link-0",
+            "label": "Salesforce Consulting",
+            "href": "https://www.hyperlinkinfosystem.com/salesforce-consulting.htm"
+          },
+          {
+            "id": "salesforce-solutions-tab-link-1",
+            "label": "Salesforce Implementations",
+            "href": "https://www.hyperlinkinfosystem.com/salesforce-implementation.htm"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "al-ml-solutions-tab",
+      "themeClass": "ai-ml-dev-tab",
+      "titlePrimary": "AI & ML",
+      "titleSecondary": "Solutions",
+      "icon": {
+        "id": "icon-al-ml-solutions-tab",
+        "src": "/assets/img/services/ai-ml-development-services.svg",
+        "alt": "AI & ML",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/ai-ml-dev-tab.jpg",
+      "panelTitle": "AI & ML",
+      "panelHref": "https://www.hyperlinkinfosystem.com/artificial-intelligence.htm",
+      "body": "Offering end-to-end Artificial Intelligence development services to create custom and domain-specific AI solutions tailored to your unique business requirements.",
+      "linkColumns": [
+        [
+          {
+            "id": "al-ml-solutions-tab-link-0",
+            "label": "Text To Speech",
+            "href": "https://www.hyperlinkinfosystem.com/text-to-speech"
+          },
+          {
+            "id": "al-ml-solutions-tab-link-1",
+            "label": "Business Intelligence",
+            "href": "https://www.hyperlinkinfosystem.com/business-intelligence"
+          },
+          {
+            "id": "al-ml-solutions-tab-link-2",
+            "label": "Data Forecasting",
+            "href": "https://www.hyperlinkinfosystem.com/data-forecasting"
+          },
+          {
+            "id": "al-ml-solutions-tab-link-3",
+            "label": "Natural Language Processing",
+            "href": "https://www.hyperlinkinfosystem.com/natural-language-processing"
+          },
+          {
+            "id": "al-ml-solutions-tab-link-4",
+            "label": "Data Analytics",
+            "href": "https://www.hyperlinkinfosystem.com/data-analytics"
+          },
+          {
+            "id": "al-ml-solutions-tab-link-5",
+            "label": "Alexa Skills Development",
+            "href": "https://www.hyperlinkinfosystem.com/alexa-skills-development.htm"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "iot-embedded-solutions-tab",
+      "themeClass": "iot-dev-tab",
+      "titlePrimary": "IoT & Embedded",
+      "titleSecondary": "Solutions",
+      "icon": {
+        "id": "icon-iot-embedded-solutions-tab",
+        "src": "/assets/img/services/iot-embedded-development-services.svg",
+        "alt": "IoT & Embedded",
+        "width": 30,
+        "height": 30
+      },
+      "tabBackgroundSrc": "/assets/img/services/iot-dev-tab.jpg",
+      "panelTitle": "",
+      "panelHref": "",
+      "body": "",
+      "linkColumns": [
+        []
+      ]
+    }
+  ]
 }

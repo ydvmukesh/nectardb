@@ -177,7 +177,7 @@ function MobileMenuPanel({
       {depth > 0 && (
         <button
           type="button"
-          className="flex h-[50px] w-full shrink-0 items-center gap-1 border-b border-border px-5 text-left text-sm text-ink"
+          className="flex h-[3.125rem] w-full shrink-0 items-center gap-1 border-b border-border px-5 text-left text-sm text-ink"
           onClick={onBack}
         >
           <ChevronLeftIcon className="size-4 shrink-0 text-ink-muted" aria-hidden />
@@ -191,7 +191,7 @@ function MobileMenuPanel({
             {navItemHasMobilePanel(item) ? (
               <button
                 type="button"
-                className="flex h-[50px] w-full items-center justify-between gap-3 px-5 text-left text-sm text-ink"
+                className="flex h-[3.125rem] w-full items-center justify-between gap-3 px-5 text-left text-sm text-ink"
                 onClick={() => onDrill(item)}
               >
                 <span className="min-w-0 truncate">{item.label}</span>
@@ -203,13 +203,13 @@ function MobileMenuPanel({
             ) : item.href ? (
               <a
                 href={item.href}
-                className="block h-[50px] truncate px-5 leading-[50px] text-sm text-ink"
+                className="block h-[3.125rem] truncate px-5 leading-[3.125rem] text-sm text-ink"
                 onClick={onClose}
               >
                 {item.label}
               </a>
             ) : (
-              <span className="block h-[50px] truncate px-5 leading-[50px] text-sm text-ink">
+              <span className="block h-[3.125rem] truncate px-5 leading-[3.125rem] text-sm text-ink">
                 {item.label}
               </span>
             )}

@@ -16,7 +16,7 @@ export function Footer({ data }: FooterProps) {
     <footer className="bg-black text-footer-foreground">
       <Container
         padding="header"
-        className="border-x border-footer-edge pt-12 pb-2 md:pt-20 xl:px-3"
+        className="border-x border-footer-edge pt-12 pb-2 md:pt-20"
       >
         <div className="grid gap-6 border-b border-footer-edge px-4 pb-8 md:gap-10 md:px-5 md:pb-12 lg:grid-cols-2 lg:gap-8 lg:px-8">
           <div className="mb-2 md:mb-6 lg:mb-0">

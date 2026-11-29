@@ -1,0 +1,50 @@
+/**
+ * Global fluid REM scaling — single source for proportional desktop UI.
+ *
+ * Reference **device viewport** width: 1320px @ 16px root (divisor 82.5 = 1320 / 16).
+ * Page container max-width stays 1320px in tokens (`--layout-max-width`) — not scaled with rem.
+ * Below 768px (`md`): fixed 16px root — standard mobile-first layouts.
+ * From 768px upward: root = clamp(14px, 100vw / 82.5, 16px) — scales down only; never above 16px (typography reference).
+ *
+ * Tailwind spacing/typography utilities use rem → they scale with this root.
+ * Breakpoints are defined in px in globals `@theme` so layout switches stay stable.
+ *
+ * Limitation: viewport-based root sizing interacts with browser zoom; native zoom
+ * still works but combined sizing may differ from zoom-only. Minimum 14px root
+ * guards readability between md and ~1155px where the raw formula would go lower.
+ */
+
+:root {
+  --fluid-vw-divisor: 82.5;
+  --fluid-reference-width-px: 1320;
+  --fluid-reference-root-px: 16px;
+  --fluid-min-root-px: 14px;
+  /** Unitless ratio at current viewport (md+); 1 @ 1320px when unconstrained. */
+  --fluid-scale: 1;
+}
+
+html {
+  font-size: var(--fluid-reference-root-px);
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: clamp(
+      var(--fluid-min-root-px),
+      calc(100vw / var(--fluid-vw-divisor)),
+      var(--fluid-reference-root-px)
+    );
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fluid-scale: calc(
+      clamp(
+          var(--fluid-min-root-px),
+          100vw / var(--fluid-vw-divisor),
+          var(--fluid-reference-root-px)
+        ) / var(--fluid-reference-root-px)
+    );
+  }
+}

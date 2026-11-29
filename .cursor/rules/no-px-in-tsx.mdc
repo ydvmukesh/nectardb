@@ -1,0 +1,55 @@
+---
+description: No pixel arbitrary values in TSX — use Tailwind rem utilities and design tokens
+globs: **/*.{tsx,jsx}
+alwaysApply: false
+---
+
+# No `px` in component class names
+
+Project uses **fluid rem scaling** (`src/styles/fluid-scale.css`). Sizing in **pixels inside `className` (or inline styles in components)** does not scale.
+
+## Do not use
+
+- Tailwind arbitrary **pixel** utilities: `text-[15px]`, `w-[265px]`, `h-[50px]`, `max-w-[300px]`, `pl-[25px]`, `rounded-[14px]`, `leading-[50px]`, etc.
+- Inline styles with `px` units for layout or typography.
+
+```tsx
+// ❌ BAD
+<h1 className="text-[56px] md:text-[42px]">...</h1>
+<a className="pl-[25px] max-w-[180px]">...</a>
+```
+
+## Use instead
+
+1. **Default Tailwind scale** (rem-based): `text-sm`, `text-base`, `text-4xl`, `p-4`, `gap-6`, `h-12`, `w-full`, `max-w-md`, `rounded-xl`, etc.
+2. **Project type utilities** in `globals.css`: `text-desc`, `text-title-4`, `text-title-6`, `text-mega-title`, `max-w-layout`.
+3. **Nearest utility** when the reference is between steps (1–2px diff is OK per AGENTS.md).
+4. **New shared token** (preferred over one-off): add `@utility` in `src/app/globals.css` or a token in `src/styles/tokens.css` — still use **rem**, not px, unless the exception below applies.
+
+```tsx
+// ✅ GOOD
+<h1 className="text-4xl md:text-title-4 lg:text-6xl">...</h1>
+<p className="text-desc">...</p>
+<span className="text-sm leading-7">...</span>
+```
+
+## Allowed exceptions (not in arbitrary `px` classes)
+
+| Case | Where |
+|------|--------|
+| `width` / `height` on `next/image` (intrinsic size) | TSX props — numbers mean px in API |
+| Fixed **layout column** `1320px`, fluid root `14px`/`16px` | `tokens.css`, `fluid-scale.css`, `globals.css` only |
+| **1px hairlines** | `border`, `border-t`, `divide-y` — not `border-[2px]` unless no utility fits |
+| **Hex / brand colors** | `text-[#ce6fbb]` only when no theme token exists; prefer `tokens.css` + `@theme` |
+| Third-party libs (e.g. Swiper `breakpoints: { 640: ... }`) | Numeric keys are viewport px, not CSS classes |
+
+## When converting reference CSS
+
+- Convert target size to **rem** mentally (`16px → 1rem`) then pick the **closest Tailwind step** or existing `text-title-*` utility.
+- Do not paste reference `px` values into JSX.
+
+## Review checklist
+
+- [ ] No `-[Npx]` in any `className` in the edited file
+- [ ] No `style={{ ... 'px' }}` for spacing/type (animations/transform exceptions OK)
+- [ ] Typography uses Tailwind or `text-desc` / `text-title-*`

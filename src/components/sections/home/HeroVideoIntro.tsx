@@ -25,20 +25,20 @@ export function HeroVideoIntro({ hero, show }: HeroVideoIntroProps) {
       />
       <Container
         padding="header"
-        className="relative z-[1] flex min-h-[100svh] flex-col pl-4 xl:px-3"
+        className="relative z-[1] flex min-h-[100svh] flex-col"
       >
         <div className="flex flex-1 flex-col justify-center pt-20">
           <div className="mt-5 w-full text-left xl:max-w-1/2">
-            <h1 className="text-balance mb-0 pt-3 text-[2.375rem] font-semibold capitalize leading-tight text-white min-[768px]:text-5xl min-[1200px]:max-[1399px]:text-[2.625rem] min-[1400px]:text-[3.5rem]">
+            <h1 className="text-balance mb-0 pt-3 text-4xl font-semibold capitalize leading-tight text-white md:text-title-4 lg:text-6xl">
               {hero.headline}
             </h1>
-            <p className="my-3 flex max-w-xl font-medium text-white min-[1400px]:mb-12 min-[1400px]:max-w-[75%]">
-              <span className="shrink-0 self-center text-[2.375rem] font-semibold leading-tight min-[768px]:text-5xl min-[1200px]:max-[1399px]:text-[2.625rem] min-[1400px]:text-[3.5rem]">
+            <p className="my-3 flex max-w-xl font-medium text-white lg:mb-12 lg:max-w-[75%]">
+              <span className="shrink-0 self-center text-4xl font-semibold leading-tight md:text-title-4 lg:text-6xl">
                 #1
               </span>
               <span className="ms-3 flex flex-col self-center">
                 <HeroRotatingCategories categories={hero.rotatingCategories} />
-                <span className="text-[1.375rem] font-normal leading-normal">
+                <span className="text-title-6 font-normal leading-normal">
                   {hero.categorySubline}
                 </span>
               </span>
@@ -50,7 +50,7 @@ export function HeroVideoIntro({ hero, show }: HeroVideoIntroProps) {
             />
           </div>
         </div>
-        <div className="mb-5 mt-4 w-full text-left min-[1400px]:mt-0 min-[768px]:max-w-2/3 min-[992px]:max-w-1/2 min-[1200px]:max-w-5/12 min-[1400px]:max-w-1/3">
+        <div className="mb-5 mt-4 w-full text-left md:max-w-2/3 lg:max-w-1/2 xl:max-w-5/12 2xl:mt-0 2xl:max-w-1/3">
           <HeroPartners
             label={hero.partnersLabel}
             partners={hero.partners}

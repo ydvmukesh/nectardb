@@ -13,6 +13,8 @@
 | 2026-11-28 | Foundation + global header/footer on `[locale]` layout | `layout.tsx`, `components/layout/*` | Hero on `page.tsx`; sections after hero still stub |
 | 2026-11-28 | Phase 5 hero: video → 18s → Swiper (5 slides); header phase context | `HeroSection.tsx`, `hero.json`, `HeaderToneContext.tsx` | Particles omitted (D14) |
 | 2026-11-28 | Phase 6 client logos after hero; 17 logos; autoplay 2s loop | `client-logos.json`, `ClientLogosSection.tsx` | Homepage `Suspense` required for build |
+| 2026-11-29 | Fluid REM from 768px (device ref 1320px); container max **1320px** fixed px | `fluid-scale.css`, `tokens.css` | Viewport scaling ≠ container width |
+| 2026-11-29 | Phase 7 company overview after client logos on homepage | `CompanyOverviewSection`, `about-intro.json`, `about-stats.json` | Content file names not `company-overview.json` (merged at loader) |
 | 2026-11-28 | Reference: `reference/index.html`, `reference/style.css` only | `reference/` | No local assets or JS |
 | 2026-11-28 | HTML does not link `style.css`; uses remote `home.css` + `home_pg.css` | `index.html` L26–27 | `style.css` is supporting extract, not runtime bundle |
 | 2026-11-28 | ~461 unique absolute URLs in HTML; 3 relative `assets/img/*` paths missing locally | regex inventory | Asset mirror pass required before production |

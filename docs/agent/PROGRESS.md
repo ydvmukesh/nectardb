@@ -21,11 +21,14 @@
 | Footer + homepage sections | Partial | Footer done; hero live; remaining `HOME_SECTION_FILES` stubs |
 | Phase 5: hero section | Done | `HeroSection` + Swiper slider; `hero.json`; assets mirrored |
 | Phase 6: client logos | Done | `ClientLogosSection`, `client-logos.json`, 17 PNGs in `public/assets/img/clients/` |
+| Phase 7: company overview | Done | `CompanyOverviewSection`; `about-intro.json` + `about-stats.json` (en) |
+| Phase 8: hire dedicated developers | Done | `HireDevelopersSection`; `hire-developers.json` (en); wired in `CompanyAboutUsSection` |
+| Phase 9: all services (tabs) | Done | `ServicesSection`, `ServicesTabs`; `services-section.json`; 19 assets in `public/assets/img/services/` |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Phase 7+:** Company Overview (`about-intro`) and remaining homepage sections per `HOME_SECTION_FILES`—not started.
+**Next:** Deliver Products (`deliver-products.json`) and remaining `HOME_SECTION_FILES` stubs.
 
 ## Session handoff — 2026-11-28 Phase 3
 

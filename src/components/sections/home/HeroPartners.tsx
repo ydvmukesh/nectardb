@@ -31,14 +31,14 @@ export function HeroPartners({
         {partners.map((partner) => (
           <li
             key={partner.id}
-            className="flex min-h-[55px] items-center justify-start"
+            className="flex min-h-[3.4375rem] items-center justify-start"
           >
             <Image
               src={partner.src}
               alt={partner.alt}
               width={partner.width ?? 160}
               height={partner.height ?? 55}
-              className="h-[40px] w-auto max-w-[10.5rem] object-contain object-left sm:max-w-[12.5rem]"
+              className="h-10 w-auto max-w-[10.5rem] object-contain object-left sm:max-w-[12.5rem]"
               sizes="(max-width: 640px) 45vw, 160px"
             />
           </li>

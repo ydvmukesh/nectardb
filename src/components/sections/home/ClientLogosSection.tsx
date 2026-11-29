@@ -5,6 +5,7 @@ type ClientLogosSectionProps = {
   content: HomeClientLogos;
 };
 
+/** Reference: `<div class="container-fluid pt-5">` */
 export function ClientLogosSection({ content }: ClientLogosSectionProps) {
   return (
     <section

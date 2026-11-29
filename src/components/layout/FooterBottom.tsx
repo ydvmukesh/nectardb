@@ -6,7 +6,7 @@ type FooterBottomProps = {
 
 export function FooterBottom({ copyright }: FooterBottomProps) {
   return (
-    <div className="my-4 px-4 pb-6 text-center text-xs leading-5 text-footer-foreground sm:text-sm md:px-5 md:pb-4 md:text-[15px] md:leading-normal">
+    <div className="my-4 px-4 pb-6 text-center text-xs leading-5 text-footer-foreground sm:text-sm md:px-5 md:pb-4 md:text-sm md:leading-normal">
       <span>
         ©{copyright.year}{" "}
         <a

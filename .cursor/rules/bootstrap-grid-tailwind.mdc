@@ -1,0 +1,97 @@
+---
+description: Map reference Bootstrap rows/cols to Tailwind 12-column grid utilities
+globs: **/*.{tsx,jsx}
+alwaysApply: false
+---
+
+# Bootstrap grid → Tailwind (reference conversion)
+
+Reference HTML uses Bootstrap 5 **12-column** rows. In TSX use **Tailwind grid**, not invented spans or a generic `lg:grid-cols-2` when the reference names specific `col-*` classes.
+
+## Workflow
+
+1. Open the matching block in `reference/index.html`.
+2. Copy **row** and **col-*** classes for that section only.
+3. Translate with the table below; keep **the same breakpoint prefix** (`lg`, `xl`, `2xl` ≈ Bootstrap `lg`, `xl`, `xxl`).
+4. Copy **spacing from the same nodes** — do not add a default section gap.
+5. Match **reference CSS** in `reference/style.css` for shared classes (`p-tb-80`, `pe-12`, `ps-12`, `bg-light`, `about-us`, `title-h*`, `desc`) via `src/styles/reference-parity.css` + `tokens.css` — do not invent shadows/margins (e.g. `.about-us .card` overlap) when `reference/index.html` uses a different node (e.g. `bg-light`).
+
+## Root cause of layout drift (gaps)
+
+Bootstrap rows do **not** use one global `gap-*` per section. Spacing comes from:
+
+- **`g-0`** on the row → no grid gutter (`gap-0`); use **`pe-*` / `ps-*`** on columns (`pe-12`, `ps-12`).
+- **Row without `g-0`** → horizontal gutter is **column padding**, not an extra Tailwind `gap-6` on every row. Prefer **`col-start-*` + `justify-between`** or column **`px-*`** from reference, not a invented `gap-x`.
+- **Vertical space** → **`mb-*` / `mt-*` / `my-*` on columns** (`mb-4`, `mb-md-5`, `mt-4`), or section **`p-tb-80`**, not blanket `gap-y-8` on the grid.
+
+**Do not** add `gap-4` / `gap-6` / `gap-y-8` unless the reference row has **`g-*`** or you have measured equivalent gutter on that exact row.
+
+## Breakpoint alignment (this project)
+
+| Bootstrap | Tailwind | Theme |
+|-----------|----------|--------|
+| `sm` (≥576) | `sm:` | 640px |
+| `md` (≥768) | `md:` | 768px |
+| `lg` (≥992) | `lg:` | 1024px |
+| `xl` (≥1200) | `xl:` | 1280px |
+| `xxl` (≥1400) | `2xl:` | 1536px |
+
+## Column mapping (12-column grid)
+
+Parent: `grid grid-cols-12` — set **`gap-0` unless reference `g-*` says otherwise**.
+
+| Bootstrap | Tailwind |
+|-----------|----------|
+| `col-12` | `col-span-12` |
+| `col-6` | `col-span-6` |
+| `col-md-4` | `md:col-span-4` |
+| `col-lg-5` | `lg:col-span-5` |
+| `col-lg-6` | `lg:col-span-6` |
+| `col-lg-7` | `lg:col-span-7` |
+| `col-xl-5` | `xl:col-span-5` |
+| `col-xl-6` | `xl:col-span-6` |
+| `col-xl-7` | `xl:col-span-7` |
+| `col-xxl-6` | `2xl:col-span-6` |
+
+## Row utility mapping
+
+| Bootstrap | Tailwind |
+|-----------|----------|
+| `row` | `grid grid-cols-12 gap-0` (then add spacing per reference) |
+| `g-0` | `gap-0` — spacing via `pe-*` / `ps-*` / margins on cols |
+| `g-2` … `g-5` | Only that row: `gap-2` … `gap-8` (map `g-4` ≈ `gap-6`) |
+| `justify-content-between` | Unequal cols (e.g. 6+5): `lg:col-start-8 lg:col-span-5` for one empty track — **no extra `gap-x`** |
+| `align-self-center` | `items-center` on row + `self-center` on col if needed |
+| `text-end` | `text-right` |
+| `container` | `Container` / `max-w-layout` |
+| `container-fluid` | full width + horizontal padding (`px-4` / `lg:px-8`) |
+
+Column margins from reference (`mb-4`, `mb-md-5`, `mt-4`) → same Tailwind utilities on the column element.
+
+## Example (company overview intro)
+
+Reference:
+
+```html
+<div class="row justify-content-between">
+  <div class="col-12 col-lg-6 col-xl-6">...</div>
+  <div class="col-12 col-lg-6 col-xl-5">...</div>
+</div>
+```
+
+```tsx
+<div className="grid grid-cols-12 items-center gap-0">
+  <div className="col-span-12 mb-8 lg:mb-0 lg:col-span-6 xl:col-span-6">...</div>
+  <div className="col-span-12 lg:col-span-5 lg:col-start-8 xl:col-span-5 xl:col-start-8">...</div>
+</div>
+```
+
+(`mb-8` only for stacked mobile spacing if reference visually separates blocks — tune to reference, not a default `gap-y-8` on the grid.)
+
+## Do not
+
+- Apply a **default `gap-6` / `gap-y-8`** on every section or row.
+- Stack **`gap-x` + `col-start-8` + `justify-between`** (double spacing).
+- Replace explicit `col-xl-5` / `col-lg-7` with uniform `grid-cols-2`.
+- Skip `col-span-12` on mobile.
+- Use Bootstrap class names in JSX.

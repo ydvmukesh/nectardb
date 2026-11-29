@@ -1,21 +1,21 @@
 # Architecture
 
-**Status (verified 2026-11-28):** Phase 3 header + Phase 4 footer on locale layout. English-only `src/data/en`. Homepage body sections not built.
+**Status (verified 2026-11-29):** Header/footer wired; homepage Hero → Client Logos → Company Overview (incl. hire card). English-only `src/data/en`.
 
 ## As-implemented
 
 ```
 src/
   app/layout.tsx                 # passes through children
-  app/[locale]/layout.tsx        # Poppins, HeaderToneProvider, ViewportScaleShell, header/footer Suspense
-  app/[locale]/page.tsx          # HeroSection + ClientLogosSection
-  app/globals.css                # Tailwind v4 @theme bridge
-  styles/tokens.css              # colors, shadows, radii (see COLOR_TOKENS.md)
+  app/[locale]/layout.tsx        # Poppins, HeaderToneProvider, header/footer Suspense
+  app/[locale]/page.tsx          # Hero → ClientLogos → CompanyOverview → Services
+  app/globals.css                # Tailwind v4 @theme, px breakpoints, utilities
+  styles/{tokens,fluid-scale,reference-parity}.css # tokens, fluid root, reference/style.css parity utilities
   proxy.ts                       # next-intl middleware (Next.js 16)
   i18n/{routing,request,navigation}.ts
   lib/content/{sections,local,repository,validate}.ts
   types/content/home.ts          # NavItem, MegaPanel, HomeNavigation, HomeContactBar
-  data/<locale>/home/*.json      # 24 section files × 3 locales
+  data/en/home/*.json            # 24 section files (English-only)
   components/ui/{LocaleSwitcher,LanguageSwitcher}.tsx
   components/layout/
     SiteHeaderLoader.tsx         # async server: loads home contactBar + navigation
@@ -24,7 +24,6 @@ src/
     DesktopNavigation.tsx        # client: hover megas (xl+)
     MegaMenu.tsx                 # client: about | grid | tabs | simple panels
     MobileNavigation.tsx         # client: drawer, stack, scroll lock
-    ViewportScaleShell.tsx       # client: scale vw/1320 when viewport < 1320px
     Footer.tsx, FooterLinks, FooterContact, SocialLinks, NewsletterForm, FooterBottom
     SiteFooterLoader.tsx         # async server: footer from home.footer
 messages/en.json

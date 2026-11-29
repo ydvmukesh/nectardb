@@ -49,14 +49,14 @@ export function ClientLogosSlider({ content }: ClientLogosSliderProps) {
       a11y={{ enabled: true }}
     >
       {items.map((logo) => (
-        <SwiperSlide key={logo.id} className="flex items-center justify-center">
+        <SwiperSlide key={logo.id} className="flex items-center justify-center px-2 py-2">
           <Image
             src={logo.src}
             alt={logo.alt}
-            width={logo.width ?? 120}
-            height={logo.height ?? 60}
-            className="mx-auto h-auto w-auto max-w-[180px] object-contain"
-            sizes="120px"
+            width={logo.width ?? 160}
+            height={logo.height ?? 80}
+            className="mx-auto h-auto max-h-16 w-auto max-w-60 object-contain sm:max-h-[4.5rem] sm:max-w-64"
+            sizes="(max-width: 640px) 45vw, 16rem"
             loading="lazy"
           />
         </SwiperSlide>

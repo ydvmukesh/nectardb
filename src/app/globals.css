@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
+@import "../styles/fluid-scale.css";
+@import "../styles/reference-parity.css";
 
 /*
  * Bootstrap vs Tailwind Preflight (verified for implementation):
@@ -40,9 +42,16 @@
   --shadow-card-sm: var(--shadow-card-sm);
   --shadow-card: var(--shadow-card);
 
-  --breakpoint-nav: 75rem;
+  /* Px breakpoints: stable when `html` font-size is fluid (see fluid-scale.css). */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+  --breakpoint-nav: 1200px;
 }
 
+/** Reference type scale (rem) — scales with fluid root below 1320px. */
 @utility text-desc {
   font-size: 1rem;
   line-height: 2rem;
@@ -84,7 +93,9 @@
 }
 
 @utility max-w-layout {
+  width: 100%;
   max-width: var(--layout-max-width);
+  box-sizing: border-box;
 }
 
 @layer base {
@@ -169,15 +180,15 @@ footer :is(
 .hero-slide-shell::before {
   content: "";
   position: absolute;
-  bottom: 310px;
-  right: -140px;
+  bottom: 19.375rem;
+  right: -8.75rem;
   z-index: 0;
-  height: 750px;
-  width: 800px;
+  height: 46.875rem;
+  width: 50rem;
   transform: rotate(-50deg);
-  border-top-left-radius: 100px;
-  border-bottom-left-radius: 100px;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  border-top-left-radius: 6.25rem;
+  border-bottom-left-radius: 6.25rem;
+  box-shadow: 0 0 1.25rem rgba(0, 0, 0, 0.2);
   pointer-events: none;
 }
 
@@ -203,10 +214,10 @@ footer :is(
 
 @media (max-width: 767px) {
   .hero-slide-shell::before {
-    bottom: 180px;
-    height: 420px;
-    width: 520px;
-    right: -200px;
+    bottom: 11.25rem;
+    height: 26.25rem;
+    width: 32.5rem;
+    right: -12.5rem;
     opacity: 0.85;
   }
 }

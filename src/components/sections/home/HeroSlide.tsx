@@ -35,13 +35,13 @@ export function HeroSlide({
       className="hero-slide-shell relative min-h-[100svh] overflow-hidden"
       data-theme={slide.theme}
     >
-      <Container padding="header" className="relative z-[1] pl-4 xl:px-3">
+      <Container padding="header" className="relative z-[1]">
         <div className="grid min-h-[100svh] gap-8 pt-20 md:grid-cols-2">
-          <div className="flex min-h-[calc(100svh-5rem)] flex-col justify-center pb-3 pt-8 text-left min-[1400px]:pb-4">
+          <div className="flex min-h-[calc(100svh-5rem)] flex-col justify-center pb-3 pt-8 text-left 2xl:pb-4">
             <h2 className="leading-[0.9]">
               <span
                 className={[
-                  "block w-full text-4xl font-semibold capitalize sm:text-5xl xl:text-[4rem]",
+                  "block w-full text-4xl font-semibold capitalize sm:text-5xl xl:text-6xl",
                   accent,
                 ].join(" ")}
               >
@@ -57,7 +57,7 @@ export function HeroSlide({
                 className="mx-5 hidden h-8 w-px shrink-0 bg-[#ccc] sm:block"
                 aria-hidden
               />
-              <span className="max-w-[300px] text-desc font-normal text-ink">
+              <span className="max-w-[18.75rem] text-desc font-normal text-ink">
                 {slide.rankLine.before}
                 <span className="font-semibold text-accent">
                   {slide.rankLine.emphasis}

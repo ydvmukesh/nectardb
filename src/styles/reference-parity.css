@@ -1,0 +1,261 @@
+/**
+ * Utilities / scopes ported from `reference/style.css` for Tailwind v4 parity.
+ * Class names mirror reference where useful for grep/compare with `reference/index.html`.
+ */
+
+@utility p-tb-80 {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+
+  @media (max-width: 1199px) {
+    padding-top: 3.125rem;
+    padding-bottom: 3.125rem;
+  }
+}
+
+@utility pe-ref-12 {
+  padding-right: 0.75rem;
+
+  @media (max-width: 767px) {
+    padding-right: 0;
+  }
+}
+
+@utility ps-ref-12 {
+  padding-left: 0.75rem;
+
+  @media (max-width: 767px) {
+    padding-left: 0;
+  }
+}
+
+.about-us {
+  padding-left: 1.875rem;
+  padding-right: 1.875rem;
+}
+
+@media (max-width: 767px) {
+  .about-us {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
+@utility bottom-line-big {
+  display: inline-block;
+  width: 6.25rem;
+  border: 1px solid var(--ink);
+  margin-top: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+@utility text-title-5 {
+  font-size: 2rem;
+  line-height: normal;
+
+  @media (max-width: 1199px) {
+    font-size: 1.375rem;
+  }
+}
+
+.about-counter {
+  background-color: var(--brand);
+  height: 100%;
+}
+
+/* reference: .our-services / .all-services-tabs (homepage services block) */
+.bg-light-box {
+  background-color: #f6f6f6;
+}
+
+.our-services .all-services-tabs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.our-services .services-tab-btn {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: 16.875rem;
+  align-items: flex-end;
+  overflow: hidden;
+  border-radius: 0.9375rem;
+  border: 1px solid var(--neutral-eded) !important;
+  background-color: #fff !important;
+  background-size: cover;
+  background-position: center;
+  padding: 1rem;
+  color: #fff;
+  text-align: left;
+  transition: ease-in-out 0.7s;
+}
+
+.our-services .services-tab-btn::before {
+  content: "";
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 1;
+  height: 0.9375rem;
+  width: 1.25rem;
+  background-image: url("/assets/img/services/active-tab-arrow.svg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  filter: invert(1);
+  transition: opacity 0.3s ease;
+}
+
+.our-services .services-tab-btn[aria-selected="true"] {
+  background-image: url("/assets/img/services/tab-active-bg.jpg") !important;
+  background-size: cover;
+  background-position: center;
+}
+
+.our-services .services-tab-btn[aria-selected="true"]::before {
+  opacity: 1;
+}
+
+.our-services .services-tab-btn.mobile-app-dev-tab {
+  background-image: url("/assets/img/services/mobile-app-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.web-dev-tab {
+  background-image: url("/assets/img/services/web-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.ecommerce-dev-tab {
+  background-image: url("/assets/img/services/ecommerce-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.blockchain-dev-tab {
+  background-image: url("/assets/img/services/blockchain-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.game-dev-tab {
+  background-image: url("/assets/img/services/game-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.salesforce-dev-tab {
+  background-image: url("/assets/img/services/salesforce-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.ai-ml-dev-tab {
+  background-image: url("/assets/img/services/ai-ml-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.iot-dev-tab {
+  background-image: url("/assets/img/services/iot-dev-tab.jpg");
+}
+
+.our-services .services-tab-btn.mobile-app-dev-tab:hover,
+.our-services .services-tab-btn.web-dev-tab:hover,
+.our-services .services-tab-btn.ecommerce-dev-tab:hover,
+.our-services .services-tab-btn.blockchain-dev-tab:hover,
+.our-services .services-tab-btn.game-dev-tab:hover,
+.our-services .services-tab-btn.salesforce-dev-tab:hover,
+.our-services .services-tab-btn.ai-ml-dev-tab:hover,
+.our-services .services-tab-btn.iot-dev-tab:hover {
+  background-size: 140%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.our-services .services-tab-btn.mobile-app-dev-tab:hover::before,
+.our-services .services-tab-btn.web-dev-tab:hover::before,
+.our-services .services-tab-btn.ecommerce-dev-tab:hover::before,
+.our-services .services-tab-btn.blockchain-dev-tab:hover::before,
+.our-services .services-tab-btn.game-dev-tab:hover::before,
+.our-services .services-tab-btn.salesforce-dev-tab:hover::before,
+.our-services .services-tab-btn.ai-ml-dev-tab:hover::before,
+.our-services .services-tab-btn.iot-dev-tab:hover::before {
+  opacity: 1;
+}
+
+.our-services .services-tab-title {
+  font-size: 1.3125rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.our-services .services-tab-sub {
+  font-size: 0.8125rem;
+  letter-spacing: 0.0625rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #fff;
+}
+
+.our-services .services-tab-panel-bg {
+  width: 100%;
+  min-height: 32.8125rem;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-sizing: border-box;
+  padding: 0.5rem;
+}
+
+@media (min-width: 1280px) {
+  .our-services .services-tab-panel-bg {
+    /* reference .tab-content .card min-height 670px — column matches tab grid height */
+    min-height: 41.875rem;
+    height: 100%;
+    align-self: stretch;
+  }
+}
+
+.our-services .services-panel-card {
+  min-height: 38.75rem;
+  height: 100%;
+  background-color: var(--surface);
+  box-sizing: border-box;
+}
+
+@media (min-width: 1280px) {
+  .our-services .services-panel-card {
+    min-height: calc(100% - 0.25rem);
+  }
+}
+
+.our-services .list-gp-circle {
+  margin-bottom: 0;
+  list-style: none;
+  padding-left: 1.875rem;
+}
+
+.our-services .list-gp-circle li {
+  position: relative;
+  margin: 0.3125rem 0;
+}
+
+.our-services .list-gp-circle li::before {
+  content: "";
+  position: absolute;
+  left: -1.875rem;
+  top: 50%;
+  height: 0.9375rem;
+  width: 0.9375rem;
+  transform: translateY(-50%);
+  border-radius: 6.25rem;
+  border: 3px solid var(--ink);
+}
+
+.our-services .list-gp-circle a {
+  font-size: 1rem;
+  line-height: 2rem;
+  color: var(--ink);
+}
+
+.our-services .list-gp-circle a:hover {
+  font-weight: 600;
+  color: var(--brand);
+}
+
+@media (max-width: 1199px) {
+  .our-services .services-panel-card {
+    min-height: auto;
+  }
+}

@@ -7,6 +7,7 @@ export const HOME_SECTION_FILES = [
   "client-logos",
   "about-intro",
   "about-stats",
+  "hire-developers",
   "services-section",
   "deliver-products",
   "awards",

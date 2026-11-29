@@ -46,7 +46,7 @@ function FooterLinkColumn({ column }: { column: LinkColumn }) {
           <li key={link.id} className="mb-3 last:mb-0">
             <a
               href={link.href}
-              className="inline-flex min-h-11 w-full items-center py-1 text-[15px] leading-7 text-footer-foreground hover:text-white/90 md:min-h-0 md:inline-block md:w-auto md:py-0 md:leading-8"
+              className="inline-flex min-h-11 w-full items-center py-1 text-sm leading-7 text-footer-foreground hover:text-white/90 md:min-h-0 md:inline-block md:w-auto md:py-0 md:leading-8"
             >
               {link.label}
             </a>

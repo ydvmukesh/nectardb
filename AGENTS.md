@@ -30,6 +30,8 @@ Update only relevant memory files: PROGRESS for completed/pending work and next 
 
 ## Tailwind CSS v4 — Styling and Conversion Rules
 
+- **No pixel arbitrary values in `*.tsx` class names** — use rem-based Tailwind utilities and project `text-desc` / `text-title-*` tokens (see `.cursor/rules/no-px-in-tsx.mdc`). Fixed px only in global CSS/tokens where documented (e.g. container 1320px).
+- **Bootstrap `row` / `col-*` in reference** — map per `.cursor/rules/bootstrap-grid-tailwind.mdc`; **no default `gap-*` on rows** — use reference `g-0` / `g-*`, column `pe-*`/`ps-*`, and `mb-*`/`mt-*` only.
 - Prefer native Tailwind CSS v4 utilities over arbitrary values and unnecessary custom CSS.
 - Keep the default Tailwind spacing scale.
 - Convert original CSS using computed values rather than Bootstrap class names.
