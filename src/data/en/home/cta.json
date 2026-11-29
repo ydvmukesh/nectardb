@@ -1,6 +1,12 @@
 {
-  "eyebrow": "",
-  "heading": "",
-  "body": "",
-  "cta": null
+  "eyebrow": "2000+ Businesses",
+  "heading": "Let's Create Big Stories Together!",
+  "body": "Share your project details to build your path toward success.",
+  "cta": {
+    "id": "home-cta",
+    "label": "Get A Quote",
+    "href": "https://www.hyperlinkinfosystem.com/contact.html"
+  },
+  "ctaArrowSrc": "/assets/img/arrow-white.svg",
+  "backgroundSrc": "/assets/img/cta-img.jpg"
 }

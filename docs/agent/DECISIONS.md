@@ -41,5 +41,6 @@
 | D24 | Done 2026-11-28 | **English-only** content; `locales: ["en"]`, `localePrefix: "as-needed"`; removed mn/bn-BD data + switcher | User request 2026-11-28 |
 | D25 | Done 2026-11-28 | Footer from `footer.json`; layout components server + `NewsletterForm` client; no subscribe POST | Phase 4; D13 reinforced |
 | D40 | Done 2026-11-29 | Phase 18 testimonials: `TestimonialsSlider` (Swiper 14 autoplay 2500ms, breakpoints from reference `custom.js`); pagination bullets brand-styled; `extract-testimonials.mjs`; thumbs swiper omitted | Reference `.swiper-what-our-clients-say`; JSON hand-filled via extract |
+| D41 | Done 2026-11-29 | Bootstrap padding map in `.cursor/rules/bootstrap-grid-tailwind.mdc`: reference `p-4` → `p-6`, `p-5` / `p-md-5` → `p-12` / `md:p-12` (no custom `@theme` spacers) | Default Tailwind `p-4`/`p-5` are 16px/20px; CTA, awards, hire, services panel updated |
 
 New entries: date, ID, status, decision, alternatives, reason, affected files, evidence. Mark superseded decisions rather than silently deleting them.

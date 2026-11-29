@@ -23,6 +23,8 @@ import { MediaCoverageSection } from "@/components/sections/home/MediaCoverageSe
 import { PresenceStatsSection } from "@/components/sections/home/PresenceStatsSection";
 import { BlogPostsSection } from "@/components/sections/home/BlogPostsSection";
 import { ResearchPostsSection } from "@/components/sections/home/ResearchPostsSection";
+import { PodcastsSection } from "@/components/sections/home/PodcastsSection";
+import { HomeCtaSection } from "@/components/sections/home/HomeCtaSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -109,8 +111,28 @@ export default async function HomePage({ params }: PageProps) {
       </Suspense>
       <MediaCoverageSection content={home.mediaCoverage} />
       <PresenceStatsSection content={home.presenceStats} />
-      <BlogPostsSection content={home.blogPosts} />
-      <ResearchPostsSection content={home.researchPosts} />
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <BlogPostsSection content={home.blogPosts} />
+      </Suspense>
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <ResearchPostsSection content={home.researchPosts} />
+      </Suspense>
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <PodcastsSection content={home.podcasts} />
+      </Suspense>
+      <HomeCtaSection content={home.cta} />
     </main>
   );
 }

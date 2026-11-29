@@ -77,7 +77,7 @@ export function AwardsSection({ content }: AwardsSectionProps) {
         >
           <div className="grid grid-cols-12 justify-between gap-0">
             <div className="col-span-12 mb-4 self-center lg:col-span-5 xl:col-span-4">
-              <div className="p-4 md:p-5">
+              <div className="p-6 md:p-12">
                 <h2
                   id="awards-heading"
                   className="text-title-4 mb-0 font-semibold text-white"

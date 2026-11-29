@@ -14,7 +14,7 @@ export function HireDevelopersSection({ content }: HireDevelopersSectionProps) {
 
   return (
     <div className="about-counter h-full" aria-labelledby={headingId}>
-      <div className="p-4 md:p-5">
+      <div className="p-6 md:p-12">
         <span className="text-white">{content.eyebrow}</span>
         <h2
           id={headingId}

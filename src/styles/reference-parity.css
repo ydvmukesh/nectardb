@@ -1029,3 +1029,94 @@
   padding: 1.5625rem;
   background-color: #fff;
 }
+
+/* Reference: Bootstrap `.border-top` between blog and research (#e2e3df) */
+@utility border-ref-divider {
+  border-color: #e2e3df;
+}
+
+/* Reference: `.our-latest-podcast` — bottom art + cards overlapping */
+.our-latest-podcast {
+  padding-bottom: 11.875rem;
+}
+
+.our-latest-podcast::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--podcast-bg-image, url(/assets/img/pod-bg.jpg));
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.our-latest-podcast .podcast-episode {
+  position: relative;
+  z-index: 1;
+}
+
+.our-latest-podcast .podcast-card.card {
+  padding: 2.1875rem;
+  background-color: #f6f6f6;
+  overflow: visible;
+}
+
+.our-latest-podcast .podcast-bottom-line {
+  display: inline-block;
+  width: 3.125rem;
+  border: 1px solid var(--ink);
+  margin-bottom: 1.25rem;
+}
+
+.our-latest-podcast .podcast-play-row {
+  flex-shrink: 0;
+}
+
+@media (min-width: 1200px) {
+  .our-latest-podcast .podcast-card.card {
+    min-height: 25rem;
+    padding: 1.5625rem;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 1441px) {
+  .our-latest-podcast .podcast-card.card {
+    min-height: 24.25rem;
+  }
+}
+
+@media (min-width: 1750px) {
+  .our-latest-podcast .podcast-card.card {
+    min-height: 25rem;
+  }
+}
+
+@media (min-width: 2210px) {
+  .our-latest-podcast::before {
+    background-position-y: 150%;
+  }
+}
+
+/* Reference: `.cta-section` */
+.cta-section .cta-box {
+  background-image: var(--cta-box-bg, url(/assets/img/cta-img.jpg));
+  background-position: center;
+  background-size: cover;
+}
+
+.cta-section .cta-bottom-line {
+  display: inline-block;
+  width: 6.25rem;
+  border: 1px solid #fff;
+  margin-top: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.cta-section .cta-lbl-box {
+  border-radius: 6.25rem;
+  background-color: #fff;
+  padding: 0.5rem 1.25rem;
+}

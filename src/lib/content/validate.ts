@@ -589,6 +589,68 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid researchPosts item");
     }
   }
+
+  const podcasts = data.podcasts;
+  if (
+    !isRecord(podcasts) ||
+    typeof podcasts.heading !== "string" ||
+    typeof podcasts.body !== "string" ||
+    typeof podcasts.ctaArrowSrc !== "string" ||
+    typeof podcasts.playBtnSrc !== "string" ||
+    typeof podcasts.backgroundSrc !== "string" ||
+    !Array.isArray(podcasts.items)
+  ) {
+    throw new Error("Invalid podcasts section");
+  }
+  if (podcasts.cta != null) {
+    if (
+      !isRecord(podcasts.cta) ||
+      typeof podcasts.cta.id !== "string" ||
+      typeof podcasts.cta.label !== "string" ||
+      typeof podcasts.cta.href !== "string"
+    ) {
+      throw new Error("Invalid podcasts cta");
+    }
+  }
+  for (const item of podcasts.items) {
+    if (
+      !isRecord(item) ||
+      typeof item.id !== "string" ||
+      typeof item.category !== "string" ||
+      typeof item.title !== "string" ||
+      typeof item.body !== "string" ||
+      typeof item.href !== "string" ||
+      typeof item.audioSrc !== "string" ||
+      !isRecord(item.image) ||
+      typeof item.image.id !== "string" ||
+      typeof item.image.src !== "string" ||
+      typeof item.image.alt !== "string"
+    ) {
+      throw new Error("Invalid podcasts item");
+    }
+  }
+
+  const cta = data.cta;
+  if (
+    !isRecord(cta) ||
+    typeof cta.eyebrow !== "string" ||
+    typeof cta.heading !== "string" ||
+    typeof cta.body !== "string" ||
+    typeof cta.ctaArrowSrc !== "string" ||
+    typeof cta.backgroundSrc !== "string"
+  ) {
+    throw new Error("Invalid cta section");
+  }
+  if (cta.cta != null) {
+    if (
+      !isRecord(cta.cta) ||
+      typeof cta.cta.id !== "string" ||
+      typeof cta.cta.label !== "string" ||
+      typeof cta.cta.href !== "string"
+    ) {
+      throw new Error("Invalid cta link");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {

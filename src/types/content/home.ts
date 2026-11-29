@@ -457,19 +457,24 @@ export interface HomeResearchPosts {
   items: HomeResearchPostItem[];
 }
 
+export interface HomePodcastItem {
+  id: string;
+  category: string;
+  title: string;
+  body: string;
+  href: string;
+  image: ContentImage;
+  audioSrc: string;
+}
+
 export interface HomePodcasts {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  items: Array<{
-    id: string;
-    category: string;
-    title: string;
-    body: string;
-    href: string;
-    image: ContentImage;
-    audioSrc: string;
-  }>;
+  ctaArrowSrc: string;
+  playBtnSrc: string;
+  backgroundSrc: string;
+  items: HomePodcastItem[];
 }
 
 export interface HomeCta {
@@ -477,6 +482,8 @@ export interface HomeCta {
   heading: string;
   body: string;
   cta: ContentLink | null;
+  ctaArrowSrc: string;
+  backgroundSrc: string;
 }
 
 export interface FooterOffice {

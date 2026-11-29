@@ -82,7 +82,7 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
                 hidden={hidden}
                 className={hidden ? "hidden" : "block"}
               >
-                <div className="services-panel-card p-4 sm:p-5 2xl:p-10 !bg-transparent">
+                <div className="services-panel-card p-6 sm:p-12 2xl:p-10 !bg-transparent">
                   <a
                     href={tab.panelHref}
                     className="text-title-5 font-semibold capitalize text-ink"

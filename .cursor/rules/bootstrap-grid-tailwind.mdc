@@ -68,6 +68,23 @@ Parent: `grid grid-cols-12` — set **`gap-0` unless reference `g-*` says otherw
 
 Column margins from reference (`mb-4`, `mb-md-5`, `mt-4`) → same Tailwind utilities on the column element.
 
+## Padding (Bootstrap `p-*` ≠ Tailwind `p-*`)
+
+Bootstrap spacer **numbers do not match** default Tailwind spacing. When the reference node has Bootstrap classes like `p-4` or `p-md-5`, **do not** copy them as `p-4` / `md:p-5` in TSX.
+
+| Reference (Bootstrap) | Size | Tailwind in TSX |
+|---------------------|------|-----------------|
+| `p-4` | 1.5rem (24px) | `p-6` |
+| `p-5`, `p-md-5`, `p-sm-5` (responsive) | 3rem (48px) | `p-12`, `md:p-12`, `sm:p-12` (match breakpoint) |
+| `p-4 p-md-5` on one element | 24px → 48px from `md` | `p-6 md:p-12` |
+
+Examples:
+
+- `class="cta-box p-4 p-md-5"` → `className="cta-box p-6 md:p-12"`
+- `px-3 px-md-5` → `px-3 md:px-12` (`px-3` stays Bootstrap/Tailwind 0.75rem)
+
+Use default `p-4` / `p-5` **only** when the reference did **not** use Bootstrap padding classes on that node (layout gutters, arbitrary spacing).
+
 ## Example (company overview intro)
 
 Reference:

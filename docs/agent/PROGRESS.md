@@ -1,6 +1,6 @@
 # Implementation progress
 
-**Status (2026-11-29):** Homepage through Phase 22 research live; podcasts/cta still stub. English-only content (`src/data/en`).
+**Status (2026-11-29):** Homepage body sections complete through CTA (reference `index.html` main). English-only content (`src/data/en`).
 
 | Task | Status | Evidence |
 |---|---|---|
@@ -37,11 +37,13 @@
 | Phase 20: work and presence | Done | `PresenceStatsSection`; `presence-stats.json` (8 stat cards); `extract-presence-stats.mjs --mirror`; `work-and-presence-bg.jpg` + icons |
 | Phase 21: latest blogs | Done | `BlogPostsSection`, `BlogPostsSlider`; `blog-posts.json` (8 items); `extract-blog-posts.mjs --mirror`; Swiper breakpoints from reference `custom.js` |
 | Phase 22: research | Done | `ResearchPostsSection`, `ResearchPostsSlider`; `research-posts.json` (5 items); `extract-research-posts.mjs --mirror`; tall thumbs + author/read-time footer |
+| Phase 23: podcasts | Done | `PodcastsSection`, `PodcastsGrid`; `podcasts.json` (2 items); `extract-podcasts.mjs --mirror`; `pod-bg.jpg` + play/audio assets |
+| Phase 24: homepage CTA | Done | `HomeCtaSection`; `cta.json`; `extract-cta.mjs --mirror`; `cta-img.jpg`; white `ArrowPillCta` |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Next:** Our Latest Podcast (`podcasts.json`), then homepage CTA (`cta.json`).
+**Next:** Homepage polish — parity QA vs reference, remaining asset mirror, header megas; no further `HOME_SECTION_FILES` stubs.
 
 ## Session handoff — 2026-11-28 Phase 3
 

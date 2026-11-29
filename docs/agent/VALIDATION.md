@@ -1,5 +1,28 @@
 # Validation and regression log
 
+## 2026-11-29 — Phase 24 homepage CTA
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| Production build | **Pass** | `npm run build` |
+| Content extract | **Pass** | `node scripts/extract-cta.mjs --mirror` |
+| Assets | **Pass** | `public/assets/img/cta-img.jpg` |
+| Playwright / viewports | **Not run** | Manual QA deferred |
+
+## 2026-11-29 — Phase 23 podcasts
+
+| Check | Status | Evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| TypeScript | **Pass** | `npx tsc --noEmit` |
+| Production build | **Pass** | `npm run build` |
+| Content extract | **Pass** | `node scripts/extract-podcasts.mjs --mirror` → 2 episodes |
+| Assets | **Pass** | `pod-bg.jpg`, play SVG, 2 banners, 2 MP3s |
+| Playwright / viewports | **Not run** | Manual QA deferred |
+
+**Notes:** Native `<audio controls>` instead of green-audio-player; play button toggles player and pauses other episodes.
+
 ## 2026-11-29 — Phase 22 research
 
 | Check | Status | Evidence |

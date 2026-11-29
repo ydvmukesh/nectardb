@@ -1,6 +1,44 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "items": []
+  "heading": "Our Latest Podcast",
+  "body": "Listen to the latest tech news and trends we have discovered.",
+  "cta": {
+    "id": "podcasts-cta",
+    "label": "Listen Podcasts",
+    "href": "https://www.hyperlinkinfosystem.com/podcast"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "playBtnSrc": "/assets/img/podcast/play-btn.svg",
+  "backgroundSrc": "/assets/img/pod-bg.jpg",
+  "items": [
+    {
+      "id": "podcast-is-blockchain-technology-worth-the-hype",
+      "category": "blockchain",
+      "title": "Is BlockChain Technology Worth The H ...",
+      "body": "Unfolds The Revolutionary & Versatility Of  Blockchain Technology ...",
+      "href": "https://www.hyperlinkinfosystem.com/podcast/is-blockchain-technology-worth-the-hype",
+      "image": {
+        "id": "podcast-img-is-blockchain-technology-worth-the-hype",
+        "src": "/assets/upload/podcast/banner_image/1638760117.jpg",
+        "alt": "blockchain tech",
+        "width": 383,
+        "height": 214
+      },
+      "audioSrc": "/assets/upload/podcast/audio_file/1634008816.mp3"
+    },
+    {
+      "id": "podcast-iot-technology-a-future-in-making-or-speculating",
+      "category": "blockchain",
+      "title": "IoT Technology - A Future In Making  ...",
+      "body": "Everything You Need To Know About IoT Technology ...",
+      "href": "https://www.hyperlinkinfosystem.com/podcast/iot-technology-a-future-in-making-or-speculating",
+      "image": {
+        "id": "podcast-img-iot-technology-a-future-in-making-or-speculating",
+        "src": "/assets/upload/podcast/banner_image/1638759714.jpg",
+        "alt": "iot technology - a future in making or speculating",
+        "width": 383,
+        "height": 214
+      },
+      "audioSrc": "/assets/upload/podcast/audio_file/1633579011.mp3"
+    }
+  ]
 }

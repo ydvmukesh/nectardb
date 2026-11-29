@@ -89,7 +89,7 @@ export function CaseStudiesSlider({ content }: CaseStudiesSliderProps) {
                       {item.body}
                     </p>
                   </div>
-                  <div className="tech-icons absolute z-[1] flex items-center justify-between">
+                  <div className=" tech-icons absolute z-[1] hidden sm:flex items-center justify-between ">
                     <span className="align-self-center shrink-0">Technologies</span>
                     <ul className="m-0 flex list-none ps-0">
                       {item.technologies.map((tech) => (

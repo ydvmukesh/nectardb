@@ -15,7 +15,7 @@ export function ResearchPostsSection({ content }: ResearchPostsSectionProps) {
 
   return (
     <section
-      className="research blog w-full min-w-0 overflow-x-clip border-t border-border bg-surface-muted"
+      className="research blog w-full min-w-0 overflow-x-clip border-t border-ref-divider pt-8 sm:pt-10 md:pt-12 lg:pt-14 bg-surface-muted p-b-80"
       aria-labelledby="research-posts-heading"
     >
       <Container className="min-w-0">

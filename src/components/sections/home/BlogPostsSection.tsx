@@ -15,7 +15,7 @@ export function BlogPostsSection({ content }: BlogPostsSectionProps) {
 
   return (
     <section
-      className="blog w-full min-w-0 overflow-x-clip bg-surface-muted"
+      className="blog w-full min-w-0 overflow-x-clip bg-surface-muted p-b-80"
       aria-labelledby="blog-posts-heading"
     >
       <Container className="min-w-0">
