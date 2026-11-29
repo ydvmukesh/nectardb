@@ -23,9 +23,9 @@ export function CompanyOverviewSection({
   hireDevelopers,
 }: CompanyOverviewSectionProps) {
   return (
-    <>
+    <div className="w-full min-w-0 overflow-x-clip">
       <CompanyOverviewIntro intro={intro} />
       <CompanyAboutUsSection stats={stats} hireDevelopers={hireDevelopers} />
-    </>
+    </div>
   );
 }

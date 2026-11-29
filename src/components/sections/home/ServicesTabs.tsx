@@ -23,7 +23,7 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
       <div className="col-span-12 min-h-0 xl:col-span-8 xl:self-stretch">
         <div className="bg-light-box h-full min-h-0 p-2">
           <ul
-            className="all-services-tabs flex h-full flex-nowrap content-center items-stretch overflow-x-auto overflow-y-hidden xl:flex-wrap"
+            className="all-services-tabs -mx-1 flex h-full snap-x snap-mandatory flex-nowrap content-center items-stretch overflow-x-auto overflow-y-hidden overscroll-x-contain px-1 pb-2 [-ms-overflow-style:none] [scrollbar-width:thin] xl:mx-0 xl:flex-wrap xl:snap-none xl:overflow-x-visible xl:pb-0"
             role="tablist"
             aria-label="Service categories"
           >
@@ -32,7 +32,7 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
               return (
                 <li
                   key={tab.id}
-                  className="me-0 shrink-0 basis-[83%] sm:basis-[66%] md:basis-[41%] lg:basis-1/4 xl:mb-2 xl:basis-[calc(25%-0.5rem)] xl:px-1"
+                  className="me-0 shrink-0 snap-start basis-[83%] sm:basis-[66%] md:basis-[41%] lg:basis-1/4 xl:mb-2 xl:basis-[calc(25%-0.5rem)] xl:px-1"
                 >
                   <button
                     type="button"
@@ -66,9 +66,9 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
         </div>
       </div>
 
-      <div className="col-span-12 min-h-0 xl:col-span-4 xl:flex xl:self-stretch">
+      <div className="col-span-12 mt-4 min-h-0 min-w-0 xl:col-span-4 xl:mt-0 xl:flex xl:self-stretch">
         <div
-          className="services-tab-panel-bg tab-content w-full flex-1"
+          className="services-tab-panel-bg tab-content w-full min-w-0 flex-1"
           style={{ backgroundImage: `url(${content.panelBackgroundSrc})` }}
         >
           {content.tabs.map((tab) => {
@@ -82,7 +82,7 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
                 hidden={hidden}
                 className={hidden ? "hidden" : "block"}
               >
-                <div className="services-panel-card p-4 2xl:p-5 !bg-transparent">
+                <div className="services-panel-card p-4 sm:p-5 2xl:p-5">
                   <a
                     href={tab.panelHref}
                     className="text-title-5 font-semibold capitalize text-ink"
@@ -94,14 +94,14 @@ export function ServicesTabs({ content }: ServicesTabsProps) {
                     aria-hidden
                   />
                   <p className="text-desc text-ink">{tab.body}</p>
-                  <div className="my-4 flex flex-wrap md:my-5">
+                  <div className="my-4 flex flex-col gap-4 sm:my-5 sm:flex-row sm:flex-wrap">
                     {tab.linkColumns.map((column, colIndex) => (
                       <ul
                         key={`${tab.id}-col-${colIndex}`}
                         className={[
-                          "list-gp-circle",
+                          "list-gp-circle min-w-0",
                           tab.linkColumns.length > 1
-                            ? "w-1/2 min-w-0 md:w-1/2"
+                            ? "w-full sm:w-1/2"
                             : "w-full",
                         ].join(" ")}
                       >

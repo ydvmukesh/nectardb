@@ -10,10 +10,10 @@ type CompanyOverviewIntroProps = {
 /** Reference: `<div class="container p-tb-80 insight-block">` + `.row.justify-content-between` */
 export function CompanyOverviewIntro({ intro }: CompanyOverviewIntroProps) {
   return (
-    <div className="insight-block w-full">
+    <div className="insight-block w-full overflow-x-clip">
       <Container className="p-tb-80">
-        <div className="grid grid-cols-12 items-center justify-between gap-10">
-          <div className="col-span-12 self-center lg:col-span-6 xl:col-span-6">
+        <div className="grid grid-cols-12 items-center justify-between gap-0">
+          <div className="col-span-12 mb-8 self-center lg:col-span-6 lg:mb-0 xl:col-span-6">
             <SectionHeading
               id="company-overview-heading"
               title={intro.heading}

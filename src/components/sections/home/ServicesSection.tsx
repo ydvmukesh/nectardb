@@ -11,10 +11,10 @@ type ServicesSectionProps = {
 /** Reference: `<!--All Services -->` — `.p-tb-80` + `.our-services` */
 export function ServicesSection({ content }: ServicesSectionProps) {
   return (
-    <div className="our-services w-full bg-transparent p-tb-80">
-      <Container>
+    <div className="our-services w-full min-w-0 overflow-x-clip bg-transparent p-tb-80">
+      <Container className="min-w-0">
         <div className="mb-5 grid grid-cols-12 justify-between gap-0">
-          <div className="col-span-12 self-center xl:col-span-6 2xl:col-span-5">
+          <div className="col-span-12 mb-6 self-center md:mb-0 xl:col-span-6 2xl:col-span-5">
             <SectionHeading
               title={content.heading}
               titleClassName="mb-3 font-semibold capitalize xl:mb-0"

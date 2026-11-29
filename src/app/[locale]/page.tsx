@@ -40,7 +40,7 @@ export default async function HomePage({ params }: PageProps) {
   const home = await contentRepository.getHomePage(locale as AppLocale);
 
   return (
-    <main>
+    <main className="w-full overflow-x-clip">
       <HeroSection hero={home.hero} />
       <Suspense
         fallback={

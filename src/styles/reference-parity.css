@@ -175,9 +175,16 @@
 }
 
 .our-services .services-tab-title {
-  font-size: 1.3125rem;
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 700;
   color: #fff;
+}
+
+@media (min-width: 768px) {
+  .our-services .services-tab-title {
+    font-size: 1.3125rem;
+    font-weight: 600;
+  }
 }
 
 .our-services .services-tab-sub {
@@ -255,7 +262,35 @@
 }
 
 @media (max-width: 1199px) {
+  .our-services .services-tab-btn {
+    min-height: 11.25rem;
+  }
+
+  .our-services .services-tab-panel-bg {
+    min-height: 37.5rem;
+  }
+
   .our-services .services-panel-card {
     min-height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .our-services .services-tab-btn {
+    min-height: 10rem;
+  }
+
+  .our-services .services-tab-panel-bg {
+    min-height: auto;
+    padding: 0.5rem;
+  }
+
+  .our-services .services-panel-card {
+    padding: 1.5625rem;
+  }
+
+  .our-services .list-gp-circle a {
+    font-size: 0.875rem;
+    line-height: 1.625rem;
   }
 }

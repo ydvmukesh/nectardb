@@ -24,12 +24,12 @@ export function CompanyAboutUsSection({
 }: CompanyAboutUsSectionProps) {
   return (
     <section
-      className="about-us w-full overflow-x-clip"
+      className="about-us w-full min-w-0 overflow-x-clip"
       aria-label="About us statistics and hiring"
     >
       <div className="grid grid-cols-12 justify-between gap-0">
         {stats.image ? (
-          <div className="col-span-12 text-right pe-ref-12 lg:col-span-5 xl:col-span-5 2xl:col-span-6">
+          <div className="col-span-12 mb-8 text-right pe-ref-12 lg:mb-0 lg:col-span-5 xl:col-span-5 2xl:col-span-6">
             <div className="relative min-h-80 w-full lg:min-h-[28rem] lg:h-full">
               <Image
                 src={stats.image.src}
