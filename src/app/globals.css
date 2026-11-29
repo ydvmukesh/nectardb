@@ -87,10 +87,30 @@
   }
 }
 
-/** .title-h5 — 24px below 1200px, 32px at desktop */
+/**
+ * .title-h5 — reference: 24px (≤767), 22px (768–1199), 32px (≥1200).
+ */
 @utility text-title-5 {
   font-size: 1.5rem;
   line-height: normal;
+
+  @media (min-width: 768px) {
+    font-size: 1.375rem;
+  }
+
+  @media (min-width: 1200px) {
+    font-size: 2rem;
+  }
+}
+
+/** Who-we-work-with segment headings — same scale as `.title-h5` (32px desktop). */
+@utility text-segment-title {
+  font-size: 1.5rem;
+  line-height: normal;
+
+  @media (min-width: 768px) {
+    font-size: 1.375rem;
+  }
 
   @media (min-width: 1200px) {
     font-size: 2rem;
@@ -255,4 +275,81 @@ footer :is(
     right: -12.5rem;
     opacity: 0.85;
   }
+}
+
+/**
+ * Swiper pagination — shared dash bullets sitewide.
+ * Attach `ref-dash-pagination` to the pagination element; active bullet uses --ink (black).
+ */
+.ref-dash-pagination.swiper-pagination,
+.ref-dash-pagination {
+  --swiper-pagination-bullet-width: 0.8125rem;
+  --swiper-pagination-bullet-height: 0.3125rem;
+  --swiper-pagination-bullet-size: 0.3125rem;
+  --swiper-pagination-bullet-border-radius: 0;
+  --swiper-pagination-bullet-inactive-color: var(--border);
+  --swiper-pagination-bullet-inactive-opacity: 1;
+  --swiper-pagination-bullet-opacity: 1;
+  --swiper-pagination-bullet-horizontal-gap: 0.25rem;
+  position: relative !important;
+  left: inherit !important;
+  width: auto !important;
+  max-width: 100%;
+  bottom: auto !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.25rem;
+  line-height: 0;
+  min-height: 0.3125rem;
+}
+
+.ref-dash-pagination .swiper-pagination-bullet {
+  width: 0.8125rem;
+  height: 0.3125rem;
+  border-radius: 0;
+  margin: 0 !important;
+  background-color: var(--border);
+  opacity: 1;
+  vertical-align: middle;
+  flex-shrink: 0;
+  transition:
+    width 0.25s ease,
+    background-color 0.25s ease,
+    opacity 0.2s ease;
+}
+
+.ref-dash-pagination .swiper-pagination-bullet-active {
+  width: 1.5625rem;
+  background-color: var(--ink);
+  opacity: 1;
+}
+
+/** Non-Swiper controls (e.g. EDT tablist) — same dash shape / colors */
+.ref-swiper-dash-bullet {
+  width: 0.8125rem;
+  height: 0.3125rem;
+  border-radius: 0;
+  border: 0;
+  padding: 0;
+  margin-inline: 0.25rem;
+  background-color: var(--border);
+  opacity: 1;
+  cursor: pointer;
+  transition:
+    width 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.ref-swiper-dash-bullet[aria-selected="true"] {
+  width: 1.5625rem;
+  background-color: var(--ink);
+}
+
+/* External pagination only — hide default in-swiper round bullets */
+.testimonials-slider-stage .swiper-what-our-clients-say > .swiper-pagination,
+.industries-slider-stage .swiper-industries-we-serve > .swiper-pagination,
+.case-study-slider-stage .swiper-case-study > .swiper-pagination {
+  display: none !important;
 }

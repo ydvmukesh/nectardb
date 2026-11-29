@@ -1,3 +1,162 @@
 {
-  "items": []
+  "heading": "What Our Clients Say",
+  "body": "Collection of responses we have got so far by delivering exceptional solutions.",
+  "ratingImageSrc": "/assets/img/rating.svg",
+  "locationLabel": "Country",
+  "items": [
+    {
+      "id": "testimonial-neighbor-shopper-png",
+      "projectName": "Neighbor Shopper",
+      "quote": "\"Hyperlink Infosystem is dependable and responsive to client's request. Always easy and convenient to communicate with them for any issues and support. Gladly recommend them to anyone who wants to build ideas into real products.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "James",
+      "authorRole": "CEO & Founder",
+      "location": "Massachusetts, USA",
+      "flagSrc": "/assets/img/clients-say/us-flag.svg",
+      "avatarSrc": "/assets/img/clients-say/neighbor-shopper.png"
+    },
+    {
+      "id": "testimonial-smyllo-png",
+      "projectName": "Social Media App",
+      "quote": "\"Discovering Hyperlink Infosystem is no doubt one of the highlights of my 2018. They took my idea and brought it to life, beautifully. The team assigned to me was diligent, responsive & patient. They did not try to rush the process so that they could quickly jump onto a new client, instead they treated my app with care as if it was their own. I would highly recommend Hyperlink Infosystem to anyone looking to build something special.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Social Media App",
+      "authorRole": "CEO & Founder",
+      "location": "Kenya",
+      "flagSrc": "/assets/img/clients-say/kenya.svg",
+      "avatarSrc": "/assets/img/clients-say/smyllo.png"
+    },
+    {
+      "id": "testimonial-oh-my-help-png",
+      "projectName": "OhMyHelp",
+      "quote": "\"To the teams of Hyperlink Infosystem - excellent job done with very smooth and responsive communication! The teams are very knowledgeable and had given us lots of valuable advices.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Ivan Lau",
+      "authorRole": "CEO & Founder",
+      "location": "Hong Kong",
+      "flagSrc": "/assets/img/clients-say/hong-kong.svg",
+      "avatarSrc": "/assets/img/clients-say/oh-my-help.png"
+    },
+    {
+      "id": "testimonial-skkyn-png",
+      "projectName": "Skkyn Technologies",
+      "quote": "\"Thoughtfully integrating consumer feedback to improve the UX/UI, Hyperlink InfoSystem has developed a series of consistently improved mobile app iterations. Their competitive pricing structure pairs value with cost savings. The project manager was exceptionally skilled and communicative.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Sujai Soy",
+      "authorRole": "CEO & Founder",
+      "location": "Dubai, UAE",
+      "flagSrc": "/assets/img/clients-say/united-arab-emirates.svg",
+      "avatarSrc": "/assets/img/clients-say/skkyn.png"
+    },
+    {
+      "id": "testimonial-coolcharm-png",
+      "projectName": "Cool Charm Friends",
+      "quote": "\"The founder of Hyperlink Infosystem and the rest of his project team have placed customer service through responsiveness and proper communication above all else, leading to a strong initial product and the opportunity to continue the partnership through multiple iterations and enhancements.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Brendan Buchholz",
+      "authorRole": "CEO & Founder",
+      "location": "Brisbane, Australia",
+      "flagSrc": "/assets/img/clients-say/australia.svg",
+      "avatarSrc": "/assets/img/clients-say/coolcharm.png"
+    },
+    {
+      "id": "testimonial-delviy-png",
+      "projectName": "Fast Food Franchisee",
+      "quote": "\"The client appreciates being able to speak in layman terms to Hyperlink's project manager. Their technical knowledge and suggestions influenced the evolution of the client's vision.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Arhad Khwaja",
+      "authorRole": "CEO & Founder",
+      "location": "New York, USA",
+      "flagSrc": "/assets/img/clients-say/us-flag.svg",
+      "avatarSrc": "/assets/img/clients-say/delviy.png"
+    },
+    {
+      "id": "testimonial-buuurp-png",
+      "projectName": "Buuurp",
+      "quote": "\"Hyperlink InfoSystem has been professional, communicative, and understanding throughout this partnership, and their mobile apps have received very positive feedback from users, who note that it is much nicer and more user friendly than others of its kind.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Matthew Berwick",
+      "authorRole": "CEO & Founder",
+      "location": "UK",
+      "flagSrc": "/assets/img/clients-say/uk-flag.svg",
+      "avatarSrc": "/assets/img/clients-say/buuurp.png"
+    },
+    {
+      "id": "testimonial-jincky-png",
+      "projectName": "Jincky",
+      "quote": "\"Hyperlink InfoSystem was diligent and responsive in solving any issues that came up throughout the development process and still provides excellent support when they are needed. The client feels that Hyperlink has really gone above and beyond with their service.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Omar Boyd",
+      "authorRole": "CEO & Founder",
+      "location": "Canada",
+      "flagSrc": "/assets/img/clients-say/canada.svg",
+      "avatarSrc": "/assets/img/clients-say/jincky.png"
+    },
+    {
+      "id": "testimonial-funcom-png",
+      "projectName": "Fun Com",
+      "quote": "\"Hyperlink InfoSystem was able to communicate effectively with the client, despite the fact that both parties were using a second language, delivering on all project requirements. The client notes that Hyperlink works well as a team and is very responsive.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Sumood Almesallam",
+      "authorRole": "CEO & Founder",
+      "location": "Kuwait",
+      "flagSrc": "/assets/img/clients-say/united-arab-emirates.svg",
+      "avatarSrc": "/assets/img/clients-say/funcom.png"
+    },
+    {
+      "id": "testimonial-todotix-png",
+      "projectName": "Todotix",
+      "quote": "\"Hyperlink InfoSystem met all of the client's requirements for the application and made suggestions for improvement when possible. The client describes Hyperlink as flexible, knowledgeable, and understanding.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Jorge Mealla",
+      "authorRole": "CEO & Founder",
+      "location": "Bolivia",
+      "flagSrc": "/assets/img/clients-say/bolivia.svg",
+      "avatarSrc": "/assets/img/clients-say/todotix.png"
+    },
+    {
+      "id": "testimonial-021-food-png",
+      "projectName": "021 food",
+      "quote": "\"Users have reviewed the app positively. Hyperlink InfoSystem was responsive and provided excellent support. Their follow-up is particularly noteworthy.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Food Ordering App",
+      "authorRole": "CEO & Founder",
+      "location": "UAE",
+      "flagSrc": "/assets/img/clients-say/united-arab-emirates.svg",
+      "avatarSrc": "/assets/img/clients-say/021-food.png"
+    },
+    {
+      "id": "testimonial-auto-cam-png",
+      "projectName": "Auto Cam",
+      "quote": "\"Hyperlink InfoSystem went above and beyond. Their accommodating and adaptable approach supplemented their professional management style. Hyperlink InfoSystem takes scope changes in stride. Customers can expect a flexible and communicative team that delivers on time and within budget.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Motor Video Company",
+      "authorRole": "CEO & Founder",
+      "location": "London, UK",
+      "flagSrc": "/assets/img/clients-say/uk-flag.svg",
+      "avatarSrc": "/assets/img/clients-say/auto-cam.png"
+    },
+    {
+      "id": "testimonial-ay5edmm-png",
+      "projectName": "ay5edmm",
+      "quote": "\"The apps meet high-quality standards and include many robust features. HyperLink is clearly invested in the project's success. The team suggests creative ideas, shares detailed progress reports, and always delivers on time.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Tarek Oraby",
+      "authorRole": "CEO & Founder",
+      "location": "Cairo, Egypt",
+      "flagSrc": "/assets/img/clients-say/egypt.svg",
+      "avatarSrc": "/assets/img/clients-say/ay5edmm.png"
+    },
+    {
+      "id": "testimonial-virtuhunt-png",
+      "projectName": "Virtuhunt",
+      "quote": "\"Hyperlink InfoSystem's team was responsive, professional, and accommodating to concerns. They delivered a high-quality game that surpassed all expectations; it achieved 1,700 downloads on Android in 3 weeks and 500 iOS downloads in only a week without much marketing.\"",
+      "ratingLabel": "5.0 Ratings",
+      "authorName": "Dwayne Van Tonder",
+      "authorRole": "CEO & Founder",
+      "location": "South Africa",
+      "flagSrc": "/assets/img/clients-say/south-africa.svg",
+      "avatarSrc": "/assets/img/clients-say/virtuhunt.png"
+    }
+  ]
 }

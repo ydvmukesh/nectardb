@@ -745,41 +745,7 @@
   border-color: #fff;
 }
 
-/* Reference: `.our-ser-pag`, `.industries-pag`, `.case-study-pag` — rectangular dash bullets */
-.ref-dash-pagination.swiper-pagination,
-.ref-dash-pagination {
-  --swiper-pagination-bullet-width: 20px;
-  --swiper-pagination-bullet-height: 5px;
-  --swiper-pagination-bullet-size: 5px;
-  --swiper-pagination-bullet-border-radius: 0;
-  --swiper-pagination-bullet-inactive-color: #ececec;
-  --swiper-pagination-bullet-inactive-opacity: 1;
-  --swiper-pagination-bullet-opacity: 1;
-  --swiper-pagination-bullet-horizontal-gap: 4px;
-  position: relative !important;
-  left: inherit !important;
-  width: auto !important;
-  bottom: auto !important;
-  display: block;
-  text-align: center;
-  line-height: 0;
-}
-
-.ref-dash-pagination .swiper-pagination-bullet {
-  width: 20px;
-  height: 5px;
-  border-radius: 0;
-  margin: 0 4px !important;
-  background: #ececec;
-  opacity: 1;
-  vertical-align: middle;
-}
-
-.ref-dash-pagination .swiper-pagination-bullet-active {
-  width: 20px;
-  background: #191919;
-  opacity: 1;
-}
+/* Swiper dash pagination: see globals.css `.ref-dash-pagination` */
 
 .industries-slider-stage .industries-pag {
   left: inherit !important;
@@ -988,5 +954,61 @@
 
   .who-we-work-with .who-we-work-with-border-start {
     border-left-width: 0 !important;
+  }
+}
+
+/* Reference: `.swiper-what-our-clients-say` + `.clients-say-sect` */
+.clients-say-section .clients-say-sect,
+.clients-say-section .testimonials-slider-stage {
+  overflow: visible;
+}
+
+.testimonials-slider-stage .swiper-what-our-clients-say {
+  overflow: visible;
+}
+
+.testimonials-slider-stage .swiper-what-our-clients-say .swiper-wrapper {
+  overflow: visible;
+}
+
+.swiper-what-our-clients-say .swiper-slide,
+.swiper-what-our-clients-say .clients-say-slide {
+  height: auto;
+  box-sizing: border-box;
+  padding: 0.75rem 0.25rem;
+}
+
+.clients-say-card {
+  border-radius: 0.375rem;
+  box-shadow: 0 0 0.75rem 0.25rem rgb(0 0 0 / 0.035);
+}
+
+.swiper-what-our-clients-say .clients-say-card h3,
+.swiper-what-our-clients-say .clients-say-card .text-title-6 {
+  font-size: 1.1875rem;
+}
+
+.swiper-what-our-clients-say .rating-txt {
+  font-size: 0.8125rem;
+}
+
+.swiper-what-our-clients-say .qoute-txt::after {
+  content: "";
+  position: absolute;
+  width: 6.25rem;
+  height: 6.25rem;
+  left: 0;
+  top: -1.875rem;
+  background-image: url(/assets/img/clients-say/qoute.svg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .clients-say-card {
+    padding: 2.1875rem !important;
   }
 }

@@ -46,10 +46,11 @@ export function IndustriesSlider({ slides }: IndustriesSliderProps) {
   const bindPagination = (swiper: SwiperType) => {
     const el = paginationRef.current;
     if (!el) return;
-    const pagination = swiper.params.pagination;
-    if (typeof pagination === "boolean" || pagination == null) return;
-    pagination.el = el;
-    pagination.clickable = true;
+    swiper.params.pagination = {
+      el,
+      clickable: true,
+      type: "bullets",
+    };
     swiper.pagination.destroy();
     swiper.pagination.init();
     swiper.pagination.render();
@@ -79,8 +80,6 @@ export function IndustriesSlider({ slides }: IndustriesSliderProps) {
           992: { slidesPerView: 3 },
           1200: { slidesPerView: 4 },
         }}
-        pagination={{ clickable: true }}
-        onBeforeInit={bindPagination}
         onSwiper={bindPagination}
         a11y={{ enabled: true }}
       >

@@ -123,10 +123,7 @@ export function DigitalTransformSlider({ content }: DigitalTransformSliderProps)
               role="tab"
               aria-selected={index === activeIndex}
               aria-label={`Go to slide ${index + 1}`}
-              className={[
-                "edt-swiper-bullet mx-1 h-2.5 w-2.5 rounded-full border-0 p-0",
-                index === activeIndex ? "bg-ink" : "bg-ink/25",
-              ].join(" ")}
+              className="ref-swiper-dash-bullet"
               onClick={() => goTo(index)}
             />
           ))}

@@ -81,6 +81,18 @@ Environment: Windows; `next@16.4.6`, `swiper@14.5.0`; English-only.
 
 **Known visual gaps:** CTA hover pill width vs reference `.a-btn` animation approximate; no `particles-js`; short header flash before hero mounts (`phase` null → solid until `useLayoutEffect`).
 
+## 2026-11-29 — Phase 18 testimonials
+
+Environment: Windows; `next@16.4.6`; English-only (`src/data/en`).
+
+| Check | Status | Command / evidence |
+|---|---|---|
+| ESLint | **Pass** | `npm run lint` |
+| TypeScript | **Pass** | `npx tsc --noEmit` |
+| Production build | **Pass** | `npm run build` |
+| Extract + assets | **Pass** | `node scripts/extract-testimonials.mjs --mirror` → 14 items; `public/assets/img/clients-say/*`, `rating.svg` |
+| Browser / Playwright | **Not run** | — |
+
 ## 2026-11-28 — Phase 4 footer
 
 Environment: Windows; `next@16.4.6`, `next-intl@4.16.2`; English-only (`src/data/en`).

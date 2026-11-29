@@ -428,6 +428,34 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid whoWeWorkWith segment");
     }
   }
+
+  const testimonials = data.testimonials;
+  if (
+    !isRecord(testimonials) ||
+    typeof testimonials.heading !== "string" ||
+    typeof testimonials.body !== "string" ||
+    typeof testimonials.ratingImageSrc !== "string" ||
+    typeof testimonials.locationLabel !== "string" ||
+    !Array.isArray(testimonials.items)
+  ) {
+    throw new Error("Invalid testimonials section");
+  }
+  for (const item of testimonials.items) {
+    if (
+      !isRecord(item) ||
+      typeof item.id !== "string" ||
+      typeof item.projectName !== "string" ||
+      typeof item.quote !== "string" ||
+      typeof item.ratingLabel !== "string" ||
+      typeof item.authorName !== "string" ||
+      typeof item.authorRole !== "string" ||
+      typeof item.location !== "string" ||
+      typeof item.flagSrc !== "string" ||
+      typeof item.avatarSrc !== "string"
+    ) {
+      throw new Error("Invalid testimonials item");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {

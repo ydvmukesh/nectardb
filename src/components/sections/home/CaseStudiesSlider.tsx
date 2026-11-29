@@ -41,10 +41,11 @@ export function CaseStudiesSlider({ content }: CaseStudiesSliderProps) {
   const bindPagination = (instance: SwiperType) => {
     const el = paginationRef.current;
     if (!el) return;
-    const pagination = instance.params.pagination;
-    if (typeof pagination === "boolean" || pagination == null) return;
-    pagination.el = el;
-    pagination.clickable = true;
+    instance.params.pagination = {
+      el,
+      clickable: true,
+      type: "bullets",
+    };
     instance.pagination.destroy();
     instance.pagination.init();
     instance.pagination.render();

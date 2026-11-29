@@ -9,7 +9,7 @@ type WhoWeWorkWithSectionProps = {
 function SegmentTitle({ title }: { title: string }) {
   const lines = title.split("\n");
   return (
-    <h3 className="who-segment-title text-title-5 mb-0 my-2 font-semibold min-[1400px]:my-0">
+    <h3 className="who-segment-title text-segment-title mb-0 my-2 font-semibold min-[1400px]:my-0">
       {lines.map((line, i) => (
         <span key={i}>
           {i > 0 ? <br /> : null}
@@ -22,7 +22,7 @@ function SegmentTitle({ title }: { title: string }) {
 
 function segmentPanelClass(index: number): string {
   const base =
-    "flex flex-col min-[1400px]:flex-row p-3 md:p-5 border-[#ececec]";
+    "flex flex-col min-[1400px]:flex-row p-4 md:p-6 border-[#ececec]";
   if (index === 0 || index === 1) {
     return `${base} border-b`;
   }

@@ -18,6 +18,7 @@ import { PartnershipModelsSection } from "@/components/sections/home/Partnership
 import { ProcessWeFollowSection } from "@/components/sections/home/ProcessWeFollowSection";
 import { ServicesSection } from "@/components/sections/home/ServicesSection";
 import { WhoWeWorkWithSection } from "@/components/sections/home/WhoWeWorkWithSection";
+import { TestimonialsSection } from "@/components/sections/home/TestimonialsSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -95,6 +96,13 @@ export default async function HomePage({ params }: PageProps) {
         <CaseStudiesSection content={home.caseStudies} />
       </Suspense>
       <WhoWeWorkWithSection content={home.whoWeWorkWith} />
+      <Suspense
+        fallback={
+          <section className="min-h-[28rem] w-full" aria-hidden />
+        }
+      >
+        <TestimonialsSection content={home.testimonials} />
+      </Suspense>
     </main>
   );
 }

@@ -375,18 +375,24 @@ export interface HomeWhoWeWorkWith {
   segments: Array<{ id: string; number: string; title: string; body: string }>;
 }
 
+export interface HomeTestimonialItem {
+  id: string;
+  projectName: string;
+  quote: string;
+  ratingLabel: string;
+  authorName: string;
+  authorRole: string;
+  location: string;
+  flagSrc: string;
+  avatarSrc: string;
+}
+
 export interface HomeTestimonials {
-  items: Array<{
-    id: string;
-    projectName: string;
-    quote: string;
-    ratingLabel: string;
-    authorName: string;
-    authorRole: string;
-    location: string;
-    flagSrc: string;
-    avatarSrc: string;
-  }>;
+  heading: string;
+  body: string;
+  ratingImageSrc: string;
+  locationLabel: string;
+  items: HomeTestimonialItem[];
 }
 
 export interface HomeMediaCoverage {
