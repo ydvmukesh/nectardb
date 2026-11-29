@@ -1,6 +1,270 @@
 {
-  "heading": "",
-  "body": "",
-  "cta": null,
-  "items": []
+  "heading": "The Glimpse Of The Solutions We Have Created For Our Global Clients",
+  "body": "Being a leading IT company, we make sure to build innovative and custom solutions. Know about the journey we travel with our clients to turn their ideas into perfect tailored solutions.",
+  "cta": {
+    "id": "case-study-cta",
+    "label": "Our Work",
+    "href": "https://www.hyperlinkinfosystem.com/case-study"
+  },
+  "ctaArrowSrc": "/assets/img/arrow.svg",
+  "prevArrowSrc": "/assets/img/arrow-left.svg",
+  "nextArrowSrc": "/assets/img/arrow.svg",
+  "nextCtaLabel": "Next",
+  "items": [
+    {
+      "id": "case-study-0",
+      "title": "Papa John's Pizza\nDelivery App",
+      "body": "Papa John's on-demand pizza delivery application allows various Papa John's franchises to deliver food to their customer's doorstep.",
+      "href": "https://www.hyperlinkinfosystem.com/case-study/papa-johns-on-demand-food-delivery-app",
+      "textVariant": "light",
+      "logo": {
+        "id": "cs-logo-papa-johns-logo-jpg",
+        "src": "/assets/img/papa-johns-logo.jpg",
+        "alt": "papa johns pizza delivery app",
+        "width": 70,
+        "height": 70
+      },
+      "technologies": [
+        {
+          "id": "cs-tech-android-icon-svg",
+          "src": "/assets/img/android-icon.svg",
+          "alt": "android",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-ios-icon-svg",
+          "src": "/assets/img/ios-icon.svg",
+          "alt": "ios",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-swift-icon-svg",
+          "src": "/assets/img/swift-icon.svg",
+          "alt": "swift",
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "image": {
+        "id": "cs-img-papa-johns-pizza-delivery-app-jpg",
+        "src": "/assets/img/papa-johns-pizza-delivery-app.jpg",
+        "alt": "papa johns pizza delivery app",
+        "width": 1329,
+        "height": 750
+      },
+      "imageMobile": {
+        "id": "cs-img-mobile-papa-johns-pizza-delivery-app-320-jpg",
+        "src": "/assets/img/papa-johns-pizza-delivery-app-320.jpg",
+        "alt": "papa johns pizza delivery app",
+        "width": 540,
+        "height": 750
+      }
+    },
+    {
+      "id": "case-study-1",
+      "title": "Zydus Verify\nPharma App",
+      "body": "Zydus Verify enables users to authenticate the medicine by scanning its scratch code from their smartphone.",
+      "href": "https://www.hyperlinkinfosystem.com/case-study/zydus-cadila-iot-solution-for-counterfeit-medicines",
+      "textVariant": "light",
+      "logo": {
+        "id": "cs-logo-zydus-logo-jpg",
+        "src": "/assets/img/zydus-logo.jpg",
+        "alt": "Zydus Verify",
+        "width": 70,
+        "height": 70
+      },
+      "technologies": [
+        {
+          "id": "cs-tech-android-icon-svg",
+          "src": "/assets/img/android-icon.svg",
+          "alt": "android",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-ios-icon-svg",
+          "src": "/assets/img/ios-icon.svg",
+          "alt": "ios",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-swift-icon-svg",
+          "src": "/assets/img/swift-icon.svg",
+          "alt": "swift",
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "image": {
+        "id": "cs-img-zydus-verify-jpg",
+        "src": "/assets/img/zydus-verify.jpg",
+        "alt": "Zydus Verify\nPharma App",
+        "width": 1329,
+        "height": 750
+      },
+      "imageMobile": {
+        "id": "cs-img-mobile-zydus-verify-320-jpg",
+        "src": "/assets/img/zydus-verify-320.jpg",
+        "alt": "Zydus Verify\nPharma App",
+        "width": 540,
+        "height": 750
+      }
+    },
+    {
+      "id": "case-study-2",
+      "title": "Art Of Living\nMeditation App",
+      "body": "Art of Living is a meditation application that provides courses and content regarding sleep, stress, enhancing focus, and managing anger from meditation and wellness experts.",
+      "href": "https://www.hyperlinkinfosystem.com/case-study/art-of-living-a-meditation-app",
+      "textVariant": "light",
+      "logo": {
+        "id": "cs-logo-art-of-living-logo-png",
+        "src": "/assets/img/art-of-living-logo.png",
+        "alt": "art of living",
+        "width": 70,
+        "height": 70
+      },
+      "technologies": [
+        {
+          "id": "cs-tech-android-icon-svg",
+          "src": "/assets/img/android-icon.svg",
+          "alt": "android",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-ios-icon-svg",
+          "src": "/assets/img/ios-icon.svg",
+          "alt": "ios",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-swift-icon-svg",
+          "src": "/assets/img/swift-icon.svg",
+          "alt": "swift",
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "image": {
+        "id": "cs-img-art-of-living-a-meditation-app-jpg",
+        "src": "/assets/img/art-of-living-a-meditation-app.jpg",
+        "alt": "art of living a meditation app",
+        "width": 1329,
+        "height": 750
+      },
+      "imageMobile": {
+        "id": "cs-img-mobile-art-of-living-a-meditation-app-320-jpg",
+        "src": "/assets/img/art-of-living-a-meditation-app-320.jpg",
+        "alt": "art of living a meditation app",
+        "width": 540,
+        "height": 750
+      }
+    },
+    {
+      "id": "case-study-3",
+      "title": "tata power skill\nDevelopment App",
+      "body": "Tata Power is an e-learning mobile application that offers module training & certification across a broad spectrum of employable skills.",
+      "href": "https://www.hyperlinkinfosystem.com/case-study/tata-power-skill-development-institute",
+      "textVariant": "dark",
+      "logo": {
+        "id": "cs-logo-tata-power-logo-png",
+        "src": "/assets/img/tata-power-logo.png",
+        "alt": "tata power",
+        "width": 70,
+        "height": 70
+      },
+      "technologies": [
+        {
+          "id": "cs-tech-android-icon-svg",
+          "src": "/assets/img/android-icon.svg",
+          "alt": "android",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-ios-icon-svg",
+          "src": "/assets/img/ios-icon.svg",
+          "alt": "ios",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-swift-icon-svg",
+          "src": "/assets/img/swift-icon.svg",
+          "alt": "swift",
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "image": {
+        "id": "cs-img-tata-power-skill-development-institute-app-jpg",
+        "src": "/assets/img/tata-power-skill-development-institute-app.jpg",
+        "alt": "tata power skill development institute app",
+        "width": 1329,
+        "height": 750
+      },
+      "imageMobile": {
+        "id": "cs-img-mobile-tata-power-skill-development-institute-app-320-jpg",
+        "src": "/assets/img/tata-power-skill-development-institute-app-320.jpg",
+        "alt": "tata power skill development institute app",
+        "width": 540,
+        "height": 750
+      }
+    },
+    {
+      "id": "case-study-4",
+      "title": "Astral Adhesives\nloyalty Program App",
+      "body": "Astral Pipes' Resiwood Winners' Circle mobile app is designed to offer users a chance to earn reward points and for the team to carry out their work efficiently.",
+      "href": "https://www.hyperlinkinfosystem.com/case-study/resiwood-winners-circle-loyalty-program-app",
+      "textVariant": "dark",
+      "logo": {
+        "id": "cs-logo-astral-logo-png",
+        "src": "/assets/img/astral-logo.png",
+        "alt": "astral pipes",
+        "width": 70,
+        "height": 70
+      },
+      "technologies": [
+        {
+          "id": "cs-tech-android-icon-svg",
+          "src": "/assets/img/android-icon.svg",
+          "alt": "android",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-ios-icon-svg",
+          "src": "/assets/img/ios-icon.svg",
+          "alt": "ios",
+          "width": 30,
+          "height": 30
+        },
+        {
+          "id": "cs-tech-swift-icon-svg",
+          "src": "/assets/img/swift-icon.svg",
+          "alt": "swift",
+          "width": 30,
+          "height": 30
+        }
+      ],
+      "image": {
+        "id": "cs-img-resiwood-winners-circle-loyalty-program-app-jpg",
+        "src": "/assets/img/resiwood-winners-circle-loyalty-program-app.jpg",
+        "alt": "resiwood winners circle loyalty program app",
+        "width": 1329,
+        "height": 750
+      },
+      "imageMobile": {
+        "id": "cs-img-mobile-resiwood-winners-circle-loyalty-program-app-320-jpg",
+        "src": "/assets/img/resiwood-winners-circle-loyalty-program-app-320.jpg",
+        "alt": "resiwood winners circle loyalty program app",
+        "width": 540,
+        "height": 750
+      }
+    }
+  ]
 }

@@ -30,11 +30,13 @@
 | Phase 13: process we follow | Done | `ProcessWeFollowSection`, `ProcessWeFollowSlider`; `process.json`; slide BGs + nav arrows in `public/assets/img/` |
 | Phase 14: partnership models | Done | `PartnershipModelsSection`; `partnership-models.json`; card hover CSS + `explore-icon.svg` / `dots-pattern.svg` |
 | Phase 15: industries we serve | Done | `IndustriesSection`, `IndustriesSlider`; `industries.json`; `extract-industries.mjs`; 10 industry JPGs; autoplay + `.industries-pag` |
+| Phase 16: case studies | Done | `CaseStudiesSection`, `CaseStudiesSlider`; `case-studies.json`; `extract-case-studies.mjs`; 5 slides + assets; `.case-study-pag` + prev/Next nav |
+| Phase 17: who we work with | Done | `WhoWeWorkWithSection`; `who-we-work-with.json`; `extract-who-we-work-with.mjs`; `who-we-work-with-bg.jpg`; contact card + 2×2 segments |
 | Header hero tone | Done | `HeaderToneContext`; layout `pt` removed for full-bleed hero |
 
 ## Next action
 
-**Next:** Case studies (`caseStudies.json`) carousel and remaining `HOME_SECTION_FILES` stubs.
+**Next:** Testimonials (`testimonials.json`) and remaining `HOME_SECTION_FILES` stubs.
 
 ## Session handoff — 2026-11-28 Phase 3
 

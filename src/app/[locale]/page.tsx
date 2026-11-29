@@ -6,6 +6,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
+import { CaseStudiesSection } from "@/components/sections/home/CaseStudiesSection";
 import { ClientLogosSection } from "@/components/sections/home/ClientLogosSection";
 import { DigitalTransformSection } from "@/components/sections/home/DigitalTransformSection";
 import { CompanyOverviewSection } from "@/components/sections/home/CompanyOverviewSection";
@@ -16,6 +17,7 @@ import { IndustriesSection } from "@/components/sections/home/IndustriesSection"
 import { PartnershipModelsSection } from "@/components/sections/home/PartnershipModelsSection";
 import { ProcessWeFollowSection } from "@/components/sections/home/ProcessWeFollowSection";
 import { ServicesSection } from "@/components/sections/home/ServicesSection";
+import { WhoWeWorkWithSection } from "@/components/sections/home/WhoWeWorkWithSection";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -85,6 +87,14 @@ export default async function HomePage({ params }: PageProps) {
       >
         <IndustriesSection content={home.industries} />
       </Suspense>
+      <Suspense
+        fallback={
+          <section className="min-h-[32rem] w-full" aria-hidden />
+        }
+      >
+        <CaseStudiesSection content={home.caseStudies} />
+      </Suspense>
+      <WhoWeWorkWithSection content={home.whoWeWorkWith} />
     </main>
   );
 }

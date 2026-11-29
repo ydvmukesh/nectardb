@@ -1,11 +1,42 @@
 {
-  "heading": "",
-  "body": "",
+  "heading": "Building Smarter Business through Better Tech Experience",
+  "body": "As a leading app development company in the USA and India, we have worked with 2700+ businesses whether it is a start-up or enterprise, and deliver the best solution in the industry. At Hyperlink InfoSystem, we offer a broad range of IT consulting services based on business requirements.",
+  "backgroundSrc": "/assets/img/who-we-work-with-bg.jpg",
   "contactCard": {
-    "eyebrow": "",
-    "title": "",
-    "body": "",
-    "cta": null
+    "eyebrow": "Contact Us",
+    "title": "Bring Innovation Together!",
+    "body": "Reach out to the team of the most innovative IT transformation Team and bring the transformation you need.",
+    "cta": {
+      "id": "who-contact-cta",
+      "label": "Drop Your Queries",
+      "href": "https://www.hyperlinkinfosystem.com/contact.html"
+    },
+    "ctaArrowSrc": "/assets/img/arrow.svg"
   },
-  "segments": []
+  "segments": [
+    {
+      "id": "who-segment-0",
+      "number": "1.",
+      "title": "Startups\nBusiness",
+      "body": "Have a strict budget and minimum resources? Don't worry, our professionals can give much-needed tech support to turn your dream idea into a reality."
+    },
+    {
+      "id": "who-segment-1",
+      "number": "2.",
+      "title": "Small\nBusiness",
+      "body": "Our proficients can help you build your brand identity blending their development experience well with your development requirements."
+    },
+    {
+      "id": "who-segment-2",
+      "number": "3.",
+      "title": "Enterprise\nBusiness",
+      "body": "We help enterprise-level businesses enhance their business reach and streamline processes with innovative technology."
+    },
+    {
+      "id": "who-segment-3",
+      "number": "4.",
+      "title": "Agency\nBusiness",
+      "body": "Enhance the offering of your Agency business by leveraging our development expertise and trending technologies."
+    }
+  ]
 }

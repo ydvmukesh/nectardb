@@ -337,26 +337,41 @@ export interface HomeIndustries {
   }>;
 }
 
+export interface HomeCaseStudyItem {
+  id: string;
+  title: string;
+  body: string;
+  href: string;
+  /** Reference `c-white` vs `c-black` overlay copy on bright slides */
+  textVariant: "light" | "dark";
+  logo: ContentImage;
+  technologies: ContentImage[];
+  image: ContentImage;
+  imageMobile: ContentImage;
+}
+
 export interface HomeCaseStudies {
   heading: string;
   body: string;
   cta: ContentLink | null;
-  items: Array<{
-    id: string;
-    title: string;
-    body: string;
-    href: string;
-    logo: ContentImage;
-    technologies: ContentImage[];
-    image: ContentImage;
-    imageMobile: ContentImage;
-  }>;
+  ctaArrowSrc: string;
+  prevArrowSrc: string;
+  nextArrowSrc: string;
+  nextCtaLabel: string;
+  items: HomeCaseStudyItem[];
 }
 
 export interface HomeWhoWeWorkWith {
   heading: string;
   body: string;
-  contactCard: { eyebrow: string; title: string; body: string; cta: ContentLink | null };
+  backgroundSrc: string;
+  contactCard: {
+    eyebrow: string;
+    title: string;
+    body: string;
+    cta: ContentLink | null;
+    ctaArrowSrc: string;
+  };
   segments: Array<{ id: string; number: string; title: string; body: string }>;
 }
 

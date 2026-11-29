@@ -803,3 +803,190 @@
     padding: 1.875rem;
   }
 }
+
+/* Reference: `.case-study` portfolio swiper */
+.case-study-slider-stage .swiper-case-study {
+  width: 112.5rem;
+  max-width: none;
+}
+
+.case-study-slider-stage .swiper-case-study .swiper-slide {
+  width: auto;
+}
+
+.case-study-slider-stage .swiper-case-study h3.text-title-4 {
+  margin-top: 2.5rem;
+  margin-bottom: 1.25rem !important;
+}
+
+.case-study-slider-stage .swiper-case-study .text-desc {
+  font-size: 1.125rem;
+}
+
+.case-study-slider-stage .swiper-case-study .content-inner {
+  top: 4.375rem;
+  left: 4.375rem;
+}
+
+.case-study-slider-stage .swiper-case-study .tech-icons {
+  bottom: 4.375rem;
+  left: 4.375rem;
+  max-width: 21.875rem;
+  min-width: 21.875rem;
+  padding: 1.5625rem 1.875rem;
+  border-radius: 6.25rem;
+  background-color: #191919;
+  color: #fff;
+}
+
+.case-study-slider-stage .swiper-case-study .tech-icons ul li {
+  padding: 0 0.9375rem;
+  border-left: 1px solid #585858;
+}
+
+.case-study-slider-stage .swiper-case-study .tech-icons ul li:first-child {
+  border-left: 0;
+}
+
+.case-study-slider-stage .case-study-pag {
+  left: inherit !important;
+  width: initial !important;
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .case-study-slider-stage .swiper-case-study {
+    width: auto;
+  }
+
+  .case-study-slider-stage .swiper-case-study .swiper-slide {
+    width: 100%;
+  }
+
+  .case-study-slider-stage .swiper-case-study .content-inner {
+    top: 2.75rem;
+    left: 2.75rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study .tech-icons {
+    bottom: 2.75rem;
+    left: 2.75rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .case-study-slider-stage .swiper-case-study {
+    width: auto;
+  }
+
+  .case-study-slider-stage .swiper-case-study .swiper-slide {
+    width: 100%;
+  }
+
+  .case-study-slider-stage .swiper-case-study .content-inner {
+    top: 1.5625rem;
+    left: 1.5625rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study .tech-icons {
+    bottom: 1.5625rem;
+    left: 1.5625rem;
+    max-width: 90%;
+    min-width: 0;
+    font-size: 0.875rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study h3.text-title-4 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.3125rem !important;
+    font-size: 1.5rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study .text-desc {
+    font-size: 0.9375rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study img.rounded-full {
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+}
+
+@media (max-width: 991px) {
+  .case-study-slider-stage .swiper-case-study {
+    width: auto;
+  }
+
+  .case-study-slider-stage .swiper-case-study .swiper-slide {
+    width: 100%;
+  }
+
+  .case-study-slider-stage .swiper-case-study .content-inner {
+    top: 2.1875rem;
+    left: 2.1875rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study .tech-icons {
+    bottom: 2.1875rem;
+    left: 2.1875rem;
+    max-width: 90%;
+    min-width: 0;
+  }
+
+  .case-study-slider-stage .swiper-case-study h3.text-title-4 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.3125rem !important;
+    font-size: 1.5rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study .text-desc {
+    font-size: 0.9375rem;
+  }
+
+  .case-study-slider-stage .swiper-case-study img.rounded-full {
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+
+  .case-study-slider-stage .case-study-pag {
+    bottom: 1.0625rem !important;
+  }
+}
+
+/* Reference: `.who-we-work-with` */
+.who-we-work-with .who-contact-card {
+  max-width: 28.75rem;
+  min-height: 28.75rem;
+  padding: 2.5rem;
+}
+
+.who-we-work-with .who-segment-count {
+  min-width: 2.25rem;
+}
+
+.who-we-work-with .who-segment-title {
+  min-width: 12.8125rem;
+}
+
+.who-we-work-with .who-segment-title,
+.who-we-work-with .who-segment-count {
+  margin-inline: 0;
+}
+
+@media (min-width: 1400px) {
+  .who-we-work-with .who-segment-title,
+  .who-we-work-with .who-segment-count {
+    margin-inline: 1rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .who-we-work-with .who-contact-card {
+    max-width: none;
+    min-height: auto;
+    padding: 1.875rem;
+  }
+
+  .who-we-work-with .who-we-work-with-border-start {
+    border-left-width: 0 !important;
+  }
+}

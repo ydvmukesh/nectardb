@@ -351,6 +351,83 @@ export function assertHomePageShape(data: unknown): asserts data is HomePageCont
       throw new Error("Invalid industries slide");
     }
   }
+
+  const caseStudies = data.caseStudies;
+  if (
+    !isRecord(caseStudies) ||
+    typeof caseStudies.heading !== "string" ||
+    typeof caseStudies.body !== "string" ||
+    typeof caseStudies.ctaArrowSrc !== "string" ||
+    typeof caseStudies.prevArrowSrc !== "string" ||
+    typeof caseStudies.nextArrowSrc !== "string" ||
+    typeof caseStudies.nextCtaLabel !== "string" ||
+    !Array.isArray(caseStudies.items)
+  ) {
+    throw new Error("Invalid caseStudies section");
+  }
+  if (caseStudies.cta != null) {
+    if (
+      !isRecord(caseStudies.cta) ||
+      typeof caseStudies.cta.id !== "string" ||
+      typeof caseStudies.cta.label !== "string" ||
+      typeof caseStudies.cta.href !== "string"
+    ) {
+      throw new Error("Invalid caseStudies cta");
+    }
+  }
+  for (const item of caseStudies.items) {
+    if (
+      !isRecord(item) ||
+      typeof item.id !== "string" ||
+      typeof item.title !== "string" ||
+      typeof item.body !== "string" ||
+      typeof item.href !== "string" ||
+      (item.textVariant !== "light" && item.textVariant !== "dark") ||
+      !isRecord(item.logo) ||
+      !isRecord(item.image) ||
+      !isRecord(item.imageMobile) ||
+      !Array.isArray(item.technologies)
+    ) {
+      throw new Error("Invalid caseStudies item");
+    }
+  }
+
+  const who = data.whoWeWorkWith;
+  if (
+    !isRecord(who) ||
+    typeof who.heading !== "string" ||
+    typeof who.body !== "string" ||
+    typeof who.backgroundSrc !== "string" ||
+    !isRecord(who.contactCard) ||
+    typeof who.contactCard.eyebrow !== "string" ||
+    typeof who.contactCard.title !== "string" ||
+    typeof who.contactCard.body !== "string" ||
+    typeof who.contactCard.ctaArrowSrc !== "string" ||
+    !Array.isArray(who.segments)
+  ) {
+    throw new Error("Invalid whoWeWorkWith section");
+  }
+  if (who.contactCard.cta != null) {
+    if (
+      !isRecord(who.contactCard.cta) ||
+      typeof who.contactCard.cta.id !== "string" ||
+      typeof who.contactCard.cta.label !== "string" ||
+      typeof who.contactCard.cta.href !== "string"
+    ) {
+      throw new Error("Invalid whoWeWorkWith contact cta");
+    }
+  }
+  for (const segment of who.segments) {
+    if (
+      !isRecord(segment) ||
+      typeof segment.id !== "string" ||
+      typeof segment.number !== "string" ||
+      typeof segment.title !== "string" ||
+      typeof segment.body !== "string"
+    ) {
+      throw new Error("Invalid whoWeWorkWith segment");
+    }
+  }
 }
 
 export function assertLocaleFilesPresent(locale: AppLocale): void {
